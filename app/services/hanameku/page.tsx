@@ -28,7 +28,7 @@ const faqItems = [
   },
   {
     q: "ハナメクに回数縛りはありますか？解約方法も教えてください。",
-    a: "最低回数の記載はありませんが、公式FAQに「定期1回目（初回）の解約は受け付けておりません」と明記されています。2回目以降はマイページから手続きできます。締切は、公式FAQ・ご利用ガイド・セルフアレンジプランのページでは「お届け予定日の10日前まで」、ライトプランの商品ページでは「お届け予定日の9日前まで解約可能」と記載されています。2024年6月5日のお知らせでは、2024年7月1日からライト・セルフプランの締切を9日前から10日前に変更すると案内しています（2026年11月30日公式確認）。",
+    a: "最低回数の記載はありませんが、公式FAQに「定期1回目（初回）の解約は受け付けておりません」と明記されています。2回目以降はマイページから手続きできます。締切は、公式FAQ・ご利用ガイド・セルフアレンジプランのページでは「お届け予定日の10日前まで」、ライトプランの商品ページでは「お届け予定日の9日前まで解約可能」と記載されています。2024年6月5日のお知らせでは、2024年7月1日からライト・セルフプランの締切を9日前から10日前に変更すると案内しています（2026年12月1日公式確認）。",
   },
   {
     q: "ハナメクのお花はどのように届きますか？",
@@ -59,7 +59,7 @@ export default function HanamekuPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"hanameku（ハナメク）の評判・口コミ・料金プラン\",\"item\":\"https://ohana-delivery.com/services/hanameku/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"hanameku（ハナメク）の評判・口コミ・料金プラン\",\"description\":\"hanameku（ハナメク）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-11-30T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/hanameku/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"hanameku（ハナメク）の評判・口コミ・料金プラン\",\"description\":\"hanameku（ハナメク）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-01T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/hanameku/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <Header />
@@ -132,7 +132,7 @@ export default function HanamekuPage() {
                 <tbody className="text-[#3F443E]">
                   <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] w-1/4 font-bold text-[#1F2420]">運営会社</th><td className="px-4 py-3">and factory株式会社（特定商取引法に基づく表示の販売業者。2026年6月にnarrative株式会社から事業が移管されています）</td></tr>
                   <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">ライトプラン</th><td className="px-4 py-3">1回1,210円（税込・配送料込）。生花（グリーンを含む3〜4本）がポスト投函で届きます。お届けは毎週または14日ごと、水曜日から金曜日の間です。</td></tr>
-                  <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">セルフアレンジプラン</th><td className="px-4 py-3">S 1,958円（1〜8本）・L 3,278円（1〜12本）（税込）。宅配（宅配ボックス可）で土曜日または日曜日に届き、北海道・東北の一部・西日本は送料220〜550円が加わります。</td></tr>
+                  <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">セルフアレンジプラン</th><td className="px-4 py-3">S 1,958円（1〜8本）・L 3,278円（1〜12本）（税込）。宅配（宅配ボックス可）で届き、北海道・東北の一部・西日本は送料220〜550円が加わります。お届け曜日は都道府県により異なり、北海道・青森県・秋田県・和歌山県・中国・四国・九州は日曜日だけ、そのほかの地域は土曜日か日曜日から選べます（公式ご利用ガイド・2026年12月1日確認）。</td></tr>
                   <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">配送地域</th><td className="px-4 py-3">北海道・本州・四国・九州。沖縄県と離島には届きません。</td></tr>
                   <tr><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">解約</th><td className="px-4 py-3">定期1回目（初回）は解約できません。2回目以降の解約・スキップの締切は、公式FAQ・ご利用ガイドではお届け予定日の10日前、ライトプランの商品ページでは「9日前まで解約可能」と記載されています（<a href="#cancellation" className="text-[#2F5B43] underline">解約の手順</a>）。</td></tr>
                 </tbody>
@@ -277,7 +277,7 @@ export default function HanamekuPage() {
                 },
                 {
                   title: "解約・スキップの締切は公式内で10日前と9日前の記載がある",
-                  text: "締切は、公式FAQ・ご利用ガイド・セルフアレンジプランのページでは「お届け予定日の10日前まで」、ライトプランの商品ページでは「お届け予定日の9日前まで解約可能」と記載されています。2024年6月5日のお知らせでは、2024年7月1日からライト・セルフプランの締切を9日前から10日前に変更すると案内しています（2026年11月30日公式確認）。スキップは次回分のみで、連続スキップはできません。",
+                  text: "締切は、公式FAQ・ご利用ガイド・セルフアレンジプランのページでは「お届け予定日の10日前まで」、ライトプランの商品ページでは「お届け予定日の9日前まで解約可能」と記載されています。2024年6月5日のお知らせでは、2024年7月1日からライト・セルフプランの締切を9日前から10日前に変更すると案内しています（2026年12月1日公式確認）。スキップは次回分のみで、連続スキップはできません。",
                 },
                 {
                   title: "花材が重なる、蕾で届くことがある",
@@ -408,7 +408,7 @@ export default function HanamekuPage() {
             <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
               hanameku（ハナメク）の解約手順
             </h2>
-            <p className="text-sm text-[#4A4F49] mb-6">初回（定期1回目）は解約できません。2回目以降の解約・スキップの締切は、公式FAQ・ご利用ガイドではお届け予定日の10日前、ライトプランの商品ページでは9日前と記載されています（2026年11月30日公式確認）。</p>
+            <p className="text-sm text-[#4A4F49] mb-6">初回（定期1回目）は解約できません。2回目以降の解約・スキップの締切は、公式FAQ・ご利用ガイドではお届け予定日の10日前、ライトプランの商品ページでは9日前と記載されています（2026年12月1日公式確認）。</p>
             <div className="bg-white rounded-md p-6 md:p-8">
                 <div className="flex gap-4 items-start mb-4">
                   <div className="bg-[#2F5B43] text-white w-9 h-9 rounded-md flex items-center justify-center font-bold text-sm shrink-0 mt-1">1</div>
