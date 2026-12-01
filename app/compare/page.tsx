@@ -33,6 +33,8 @@ const groups: { heading: string; note: string; items: { href: string; label: str
       { href: "/compare/post-delivery/", label: "ポスト投函できる定期便", desc: "不在時でも受け取れるポスト投函対応のサービスを比較しています。" },
       { href: "/compare/ichirinzashi/", label: "一輪挿しに合う少量プラン", desc: "少量プランの比較と、一輪挿しの飾り方を解説しています。" },
       { href: "/compare/kanyou-shokubutsu/", label: "観葉植物のサブスク", desc: "切り花ではなく、観葉植物の定期便・レンタルを比較しています（選び方は<ガイド>もご参照ください）。" },
+      { href: "/compare/edamono/", label: "枝もの定期便（SiKiTO・FLOWER・青山花茂）", desc: "枝の長さ・1回の料金・クール便や遠隔地の追加料金・解約の締切を3社の公式情報で比較し、1年間の支払額を試算しています。" },
+      { href: "/compare/loss-flower/", label: "ロスフラワーの定期便（タスハナ・FORESTY）", desc: "廃棄されるはずだった花を届ける定期便2社を、送料込みの1回の料金・1本あたりの単価・解約の条件で比較しています。" },
       { href: "/compare/osonae/", label: "仏花・お供えの花（定期便／通販）", desc: "お供え専用商品の有無・白系の花・立て札・価格を、8社の公式情報で比較しています。お盆・お彼岸の準備にもご利用いただけます。" },
     ],
   },

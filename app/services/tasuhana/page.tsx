@@ -130,6 +130,7 @@ const p: ServiceProfile = {
   ],
   related: [
     { href: "/vs/tasuhana-vs-medelu/", label: "タスハナ vs medelu 比較" },
+    { href: "/compare/loss-flower/", label: "ロスフラワーの定期便の比較（タスハナ・FORESTY）" },
     { href: "/compare/post-delivery/", label: "ポスト投函の花のサブスク比較" },
     { href: "/compare/cheap/", label: "安い花のサブスク比較" },
     { href: "/service-guides/tasuhana-kaiyaku/", label: "タスハナの解約方法" },

@@ -115,7 +115,7 @@
   </url>
   <url>
     <loc>https://ohana-delivery.com/compare/</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -669,4 +669,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://ohana-delivery.com/compare/edamono/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ohana-delivery.com/compare/loss-flower/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ohana-delivery.com/services/flower/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
