@@ -184,7 +184,9 @@ export function CompareSection({ s, all, note }: { s: Service; all: Service[]; n
     ["送料", (x) => (x.shippingIncluded ? "込み" : "別（毎回）")],
     ["本数の目安（最安）", (x) => x.cheapest.flowers],
     ["届き方（最安）", (x) => (x.cheapest.postDelivery ? "ポスト投函" : "宅配")],
-    ["回数の縛り", (x) => x.commitmentLabel],
+    // medelu は公式トップに「最低回数縛りなし」と明記（2026-12-03 確認）。hanameku のページは 12/01 修正のため 12/12 以降に反映し、
+    // そのとき services.ts の medelu commitmentLabel を直してこの分岐を外す
+    ["回数の縛り", (x) => (x.id === "medelu" && s.id !== "hanameku" ? "なし（公式に明記）" : x.commitmentLabel)],
   ];
   return (
     <section id="comparison" className="py-12 md:py-16 bg-white">

@@ -36,7 +36,7 @@ const faqItems = [
   },
   {
     q: "medeluのお花はポストに届きますか？",
-    a: "MiniとLiteはポスト投函に対応しています。Lite+とBasicは公式サイトでポスト投函の記載がないため、申込画面でお届け方法を確認してください。お届け日（日付）の指定はできませんが、お届け曜日はコースとサイズごとに決まった候補から選びます（ANYROOMのMiniは火〜木／金〜日、Lite以上は水〜木／金〜土、NATURALは木〜金、MODERNは火〜水。2026年11月22日 公式コース選択ページで確認）。",
+    a: "MiniとLiteはポスト投函に対応しています。箱のサイズは、Miniが縦24cm×横13cm×厚さ2.5cm、Lite（ポスト投函用）が縦30cm×横16cm×厚さ2.5〜5cmです。ポストに入らない場合や、投函すると荷物に支障が出ると配達員が判断した場合は手渡しになり、不在なら不在票が入ります。Liteは手渡しも選べ、Lite+とBasicは手渡しで届きます（2026年12月3日 公式ヘルプで確認）。お届け日（日付）の指定はできませんが、お届け曜日はコースとサイズごとに決まった候補から選びます（ANYROOMのMiniは火〜木／金〜日、Lite以上は水〜木／金〜土、NATURALは木〜金、MODERNは火〜水。2026年11月22日 公式コース選択ページで確認）。",
   },
   {
     q: "medeluのコースの違いは何ですか？",
@@ -44,7 +44,27 @@ const faqItems = [
   },
   {
     q: "スキップはできますか？",
-    a: "公式ヘルプによると、スキップは3回先のお届けまで設定できます。",
+    a: "できます。公式ヘルプによると、スキップは連続して3回先のお届けまで設定できます。長く受け取れない場合は、マイページで一時休止と再開も選べます。どちらも、決済日（お届け週の前週金曜日）の前日・木曜日までに手続きが必要です（2026年12月3日確認）。",
+  },
+  {
+    q: "medeluで届く花の種類や色は選べますか？",
+    a: "花の種類は指定できません。特定の花だけを届ける、特定の花を除くといった希望にも対応していません。選べるのは、雰囲気の異なる3つのコース（ANYROOM・NATURAL・MODERN）とボリュームです。2回目以降は、決済日の前日・木曜日までにマイページでコースを変更できます（2026年12月3日 公式ヘルプで確認）。",
+  },
+  {
+    q: "medeluは受け取り時間を指定できますか？",
+    a: "Lite・Lite+・Basicは、受け取り時間の指定ができます。ただし、北海道・東北へのお届けは速達配送のため時間指定ができません。Miniは時間指定の対象外です。お届け日・曜日の指定は、すべてのコース・ボリュームで受け付けていません（2026年12月3日 公式ヘルプで確認）。",
+  },
+  {
+    q: "medeluは月1回のお届けを選べますか？",
+    a: "お届け頻度は毎週か隔週で、月1回の設定はありません。間隔を空けたい場合は、3回先まで設定できるスキップか、一時休止を使います（2026年12月3日 公式ヘルプで確認）。",
+  },
+  {
+    q: "medeluを1回だけ利用することはできますか？",
+    a: "公式ヘルプには「1回のみのご注文メニューはご用意しておりません」とあり、1回だけの単品注文はありません。一方、公式トップには「お試しで1回だけの利用もOK」「初回お届け後に退会いただくことも可能」と記載されています。定期便として申し込み、次の決済日の前日・木曜日までに解約すれば、1回で終えられます（2026年12月3日確認）。",
+  },
+  {
+    q: "medeluの初回の花はいつ届きますか？",
+    a: "月〜金曜日に申し込むと翌週、土・日曜日に申し込むと翌々週のお届けです。出荷手続きは金曜日に始まり、コースごとに決まった曜日に届きます（2026年12月3日 公式ヘルプで確認）。",
   },
   {
     q: "「mederu」「メデル」の花の定期便は、medeluと同じサービスですか？",
@@ -75,7 +95,7 @@ export default function MedeluPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"medelu（メデル）の評判・口コミ・料金プラン\",\"item\":\"https://ohana-delivery.com/services/medelu/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"medelu（メデル）の評判・口コミ・料金プラン\",\"description\":\"medelu（メデル）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-11-22T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/medelu/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"medelu（メデル）の評判・口コミ・料金プラン\",\"description\":\"medelu（メデル）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-03T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/medelu/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <Header />
@@ -152,13 +172,14 @@ export default function MedeluPage() {
                   <li><a href="#reviews" className="hover:text-[#2F5B43] transition-colors">1. メデルの口コミ・評判（出典付き）</a></li>
                   <li><a href="#overview" className="hover:text-[#2F5B43] transition-colors">2. medeluのサービス概要</a></li>
                   <li><a href="#pricing" className="hover:text-[#2F5B43] transition-colors">3. 料金プラン・コース（公式確認）</a></li>
-                  <li><a href="#pros" className="hover:text-[#2F5B43] transition-colors">4. メリット（良い評判の理由）</a></li>
-                  <li><a href="#cons" className="hover:text-[#2F5B43] transition-colors">5. デメリット（悪い評判の理由）</a></li>
-                  <li><a href="#recommend" className="hover:text-[#2F5B43] transition-colors">6. おすすめできる方・おすすめできない方</a></li>
-                  <li><a href="#comparison" className="hover:text-[#2F5B43] transition-colors">7. 競合サービスとの比較</a></li>
-                  <li><a href="#how-to-start" className="hover:text-[#2F5B43] transition-colors">8. medeluの始め方</a></li>
-                  <li><a href="#faq" className="hover:text-[#2F5B43] transition-colors">9. よくある質問</a></li>
-                  <li><a href="#cancellation" className="hover:text-[#2F5B43] transition-colors">10. 解約手順</a></li>
+                  <li><a href="#delivery" className="hover:text-[#2F5B43] transition-colors">4. 受け取り方（箱のサイズ・時間指定・冬の注意点）</a></li>
+                  <li><a href="#pros" className="hover:text-[#2F5B43] transition-colors">5. メリット（良い評判の理由）</a></li>
+                  <li><a href="#cons" className="hover:text-[#2F5B43] transition-colors">6. デメリット（悪い評判の理由）</a></li>
+                  <li><a href="#recommend" className="hover:text-[#2F5B43] transition-colors">7. おすすめできる方・おすすめできない方</a></li>
+                  <li><a href="#comparison" className="hover:text-[#2F5B43] transition-colors">8. 競合サービスとの比較</a></li>
+                  <li><a href="#how-to-start" className="hover:text-[#2F5B43] transition-colors">9. medeluの始め方</a></li>
+                  <li><a href="#faq" className="hover:text-[#2F5B43] transition-colors">10. よくある質問</a></li>
+                  <li><a href="#cancellation" className="hover:text-[#2F5B43] transition-colors">11. 解約手順</a></li>
                 </ol>
               </nav>
             </div>
@@ -196,7 +217,7 @@ export default function MedeluPage() {
                   ["運営会社", "株式会社medelu（株式会社hanamiの100％出資）"],
                   ["最安プラン", `${S.cheapest.price.toLocaleString()}円/回（${S.cheapest.name}・税込・送料込み）`],
                   ["サイズ", "Mini／Lite／Lite+／Basic"],
-                  ["届き方", "Mini・Liteはポスト投函"],
+                  ["届き方", "Miniはポスト投函、Liteはポスト投函か手渡し、Lite+・Basicは手渡し"],
                   ["お届け日", "日付は指定不可（曜日はコース別の候補から選択）"],
                   ["お届け頻度", "毎週・隔週"],
                   ["支払い方法", "クレジットカードのみ"],
@@ -324,6 +345,51 @@ export default function MedeluPage() {
           </div>
         </section>
 
+        {/* ─── 受け取り方（2026-12-03 公式ヘルプで確認）─── */}
+        <section id="delivery" className="pb-12 md:pb-16 bg-white">
+          <div className="max-w-3xl mx-auto px-4">
+            <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
+              medeluの受け取り方｜箱のサイズ・時間指定・冬の寒冷地の注意点
+            </h2>
+            <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
+              ポスト投函を選べるのはMiniとLiteです。LiteはMiniより箱が大きく、ポストに入らないと手渡しになるため、申し込み前にポストの寸法をご確認ください。
+            </p>
+            <div className="overflow-x-auto mb-3">
+              <table className="w-full text-sm border border-[#DEDAD2]">
+                <caption className="sr-only">medeluのボリューム別の受け取り方（2026年12月3日 公式ヘルプで確認）</caption>
+                <thead className="bg-[#EDF1EC] text-[#1F2420]">
+                  <tr><th className="p-2 text-left">ボリューム</th><th className="p-2 text-left">花の長さ</th><th className="p-2 text-left">受け取り方</th><th className="p-2 text-left">ポスト投函の箱</th><th className="p-2 text-left">時間指定</th></tr>
+                </thead>
+                <tbody>
+                  {[
+                    ["Mini", "15〜20cm", "ポスト投函", "縦24cm×横13cm×厚さ2.5cm", "不可"],
+                    ["Lite", "約30cm", "ポスト投函または手渡し", "縦30cm×横16cm×厚さ2.5〜5cm", "可（北海道・東北は不可）"],
+                    ["Lite+", "約40cm", "手渡し", "対象外", "可（北海道・東北は不可）"],
+                    ["Basic", "約49cm", "手渡し", "対象外", "可（北海道・東北は不可）"],
+                  ].map((r) => (
+                    <tr key={r[0]} className="border-t border-[#DEDAD2] align-top">
+                      {r.map((c, i) => (
+                        <td key={i} className={`p-2 ${i === 0 ? "font-bold text-[#1F2420]" : "text-[#4A4F49]"}`}>{c}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <ul className="text-sm text-[#4A4F49] space-y-2 mb-4">
+              <li>・ ポスト投函を選んでも、ほかの荷物で入らないときや、引越し直後で居住確認が必要なときは手渡しになります。不在の場合は不在票が入り、再配達はご自身での依頼が必要です。</li>
+              <li>・ 受け取れずに保管期限を過ぎて返送された場合、再発送と返金はありません。受け取れない週は、決済日の前日・木曜日までにスキップか一時休止を設定します。</li>
+              <li>・ 日当たりの良い屋外ポストは内部が高温になるため、公式ヘルプは夏の間の手渡しなど他の受け取り方の検討か、投函後の早めの回収を案内しています。</li>
+              <li>・ 北海道・東北・北陸など寒冷地の冬は、屋外ポストで保水容器の水や花が凍結することがあり、Liteの手渡しへの変更や、冬の間の一時休止が案内されています。Miniはポスト投函のみです。</li>
+              <li>・ 北海道・東北6県への配送は、ANYROOMのMiniがヤマト運輸のネコポス、ほかは日本郵便の定形外（速達）です。速達の場合は時間指定・クール便・追跡を利用できません。</li>
+              <li>・ 送料は、ヘルプ「送料はかかりますか？」では販売価格に含まれるとされ、北海道・東北の案内（2026年10月15日更新）では遠隔地送料（Lite 140円・Lite+ 200円・Basic 240円）が加わるとされています。対象の県の方は、申込画面の合計額でご確認ください。</li>
+            </ul>
+            <p className="text-xs text-[#6B6F6A] leading-relaxed">
+              出典：medelu公式ヘルプ「<a href="https://medelu.zendesk.com/hc/ja/articles/6908274570511" target="_blank" rel="noopener noreferrer nofollow" className="underline">ポスト投函について</a>」「<a href="https://medelu.zendesk.com/hc/ja/articles/6850142040207" target="_blank" rel="noopener noreferrer nofollow" className="underline">受取日時の指定はできますか？</a>」「<a href="https://medelu.zendesk.com/hc/ja/articles/6850357191695" target="_blank" rel="noopener noreferrer nofollow" className="underline">北海道・東北エリアの配送・受け取り方法について</a>」「<a href="https://medelu.zendesk.com/hc/ja/articles/6850277110415" target="_blank" rel="noopener noreferrer nofollow" className="underline">お花を受け取れなかった場合どうなりますか？</a>」「<a href="https://medelu.zendesk.com/hc/ja/articles/6848464843151" target="_blank" rel="noopener noreferrer nofollow" className="underline">何本くらいお花が届きますか？</a>」（いずれも2026年12月3日確認）。
+            </p>
+          </div>
+        </section>
+
         {/* ─── Pros Section ─── */}
         <section id="pros" className="py-12 md:py-16 bg-[#F6F4EF]">
           <div className="max-w-3xl mx-auto px-4">
@@ -383,7 +449,7 @@ export default function MedeluPage() {
                 },
                 {
                   title: "お届け日を指定できない",
-                  text: "お届け日（日付）の指定はできません。お届け曜日はコースとサイズごとに決まった候補から選ぶ仕組みで、たとえばANYROOMのMiniは火〜木／金〜日、MODERNは火〜水です（2026年11月22日 公式コース選択ページで確認）。長期不在の予定がある場合は、スキップ機能をご利用ください。",
+                  text: "お届け日（日付）の指定はできません。Lite以上は受け取り時間を指定できますが、北海道・東北は対象外です（2026年12月3日 公式ヘルプで確認）。お届け曜日はコースとサイズごとに決まった候補から選ぶ仕組みで、たとえばANYROOMのMiniは火〜木／金〜日、MODERNは火〜水です（2026年11月22日 公式コース選択ページで確認）。長期不在の予定がある場合は、スキップ機能をご利用ください。",
                 },
                 {
                   title: "不良品は返金のみの対応（交換なし）",
