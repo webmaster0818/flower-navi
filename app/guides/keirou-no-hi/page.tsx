@@ -75,6 +75,7 @@ export default function KeirouNoHiPage() {
             <ul className="space-y-2 text-sm">
               <li><a href="/guides/present/" className="text-[#5E7F66] underline">花のサブスクをプレゼントに贈る方法</a></li>
               <li><a href="/guides/mothers-day/" className="text-[#5E7F66] underline">母の日に贈る花のサブスクおすすめ</a></li>
+              <li><a href="/guides/chichi-no-hi/" className="text-[#5E7F66] underline">父の日に花の定期便を贈る</a></li>
               <li><a href="/compare/cheap/" className="text-[#5E7F66] underline">安い花のサブスクの比較</a></li>
             </ul>
           </section>

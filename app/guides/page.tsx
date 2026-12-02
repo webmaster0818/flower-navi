@@ -4,7 +4,7 @@ import Header from "@/app/components/Header";
 import PageHero from "@/app/components/PageHero";
 
 const TITLE = "花のサブスク・定期便のガイド一覧【2026年】始め方・お手入れ・行事・観葉植物｜flowerデリ";
-const DESC = "当サイトでは、花のサブスク（定期便）の使い方をテーマ別のガイドとして掲載しています。始める前の判断材料、届いた花を長持ちさせる手入れ、贈り物や行事の準備、観葉植物と法人での利用について、23本のガイドから目的に合うものをお選びいただけます。数値は公式サイトで確認した値のみを掲載しています。";
+const DESC = "当サイトでは、花のサブスク（定期便）の使い方をテーマ別のガイドとして掲載しています。始める前の判断材料、届いた花を長持ちさせる手入れ、贈り物や行事の準備、観葉植物と法人での利用について、27本のガイドから目的に合うものをお選びいただけます。数値は公式サイトで確認した値のみを掲載しています。";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -32,6 +32,9 @@ const groups: { heading: string; note: string; items: { href: string; label: str
     items: [
       { href: "/guides/flower-care/", label: "長持ちさせる方法7選", desc: "水切り・水換え・置き場所など、届いた日に行う作業を手順に沿って解説します。" },
       { href: "/guides/nagamochi/", label: "切り花を長持ちさせる方法10選", desc: "栄養剤・温度管理・花瓶の清潔さなど、寿命を延ばす具体的な方法を解説します。" },
+      { href: "/guides/enmeizai/", label: "切り花延命剤の使い方", desc: "メーカー公式の分量と継ぎ足しの目安、花の定期便に延命剤が付くかどうかをまとめています。" },
+      { href: "/guides/haiter/", label: "切り花にハイターは使えるか", desc: "花王の公式の使用方法で確認した用途・薄め方と、酢と混ぜてはいけない注意点を解説します。" },
+      { href: "/guides/hanabasami/", label: "花ばさみの選び方", desc: "アルス・坂源の公式の価格・長さ・重さを比較し、茎の切り方の公式案内をまとめています。" },
       { href: "/guides/kabin/", label: "花瓶の選び方とおすすめ15選", desc: "素材・サイズ・予算別に、届く花の量に合った花瓶の選び方を解説します。" },
       { href: "/guides/seasonal-flowers/", label: "季節の花カレンダー", desc: "月別に届く代表的な花と、季節に合わせた飾り方を紹介します。" },
     ],
@@ -42,6 +45,7 @@ const groups: { heading: string; note: string; items: { href: string; label: str
     items: [
       { href: "/guides/present/", label: "プレゼントに贈る", desc: "ギフトに対応したサービスの比較と、贈り方の手順を解説します。" },
       { href: "/guides/mothers-day/", label: "母の日に贈る", desc: "予算別の選び方と、当日に間に合わせるための注文時期を解説します。" },
+      { href: "/guides/chichi-no-hi/", label: "父の日に贈る", desc: "bloomee の4週分と LIFFT のギフトチケットで、定期便の花を贈る方法と届く時期を解説します。" },
       { href: "/guides/keirou-no-hi/", label: "敬老の日に贈る", desc: "一度きりの花束ではなく、毎月届く形で贈る方法を紹介します。" },
       { href: "/guides/obon/", label: "お盆・新盆（初盆）の花", desc: "お供えに適した花と避けるべき花、月遅れ盆の日程から逆算した注文時期を解説します。" },
       { href: "/guides/ohigan/", label: "お彼岸の花", desc: "秋彼岸の日程と中日、間に合わせるための注文時期を解説します。" },
