@@ -1,0 +1,30 @@
+// 切り花の手入れガイドで使う公式ページ（すべて 2026-12-03 に開いて確認）
+const CK = "https://www.chrysal.com/ja/knowledge";
+const CT = "https://www.chrysal.com/ja/tips";
+export const SRC = {
+  chrysalRose: `${CK}/jinyuenohua/haranoguanlihointo`,
+  chrysalTulip: `${CK}/jinyuenohua/chiyuritsufunoguanlihointo`,
+  chrysalHydrangea: `${CK}/jinyuenohua/ashisainoguanlihointo`,
+  chrysalSunflower: `${CK}/jinyuenohua/himawarinoguanlihointo`,
+  chrysalGerbera: `${CK}/jinyuenohua/kaheranoguanlihointo`,
+  chrysalLisianthus: `${CK}/jinyuenohua/rishiansasunoguanlihointo`,
+  chrysalBentneck: `${CK}/yokuqikiruwenti/haraniqikoruhentonetsukuhahetesukasounaranaiweinitekirukotohahetesuka`,
+  chrysalHome: `${CT}/what-are-best-cut-flower-care-tips-consumers`,
+  chrysalCut: `${CT}/what-best-way-cut-stem`,
+  chrysalWhyCut: `${CT}/why-should-you-cut-stems`,
+  chrysalTemp: `${CT}/should-you-place-flowers-warm-or-cold-water`,
+  chrysalVase: `${CT}/how-do-you-choose-best-vase-your-bouquet`,
+  chrysalLeaves: `${CT}/why-should-you-remove-leaves-vase`,
+  chrysalThorns: `${CT}/should-you-remove-thorns-roses`,
+  hyponex: "https://www.hyponex.co.jp/plantia/plantia-16997/",
+  hyponexProduct: "https://www.hyponex.co.jp/products/products-457/",
+  hibiyaType: "https://www.hibiyakadan.com/home/column/carebytype",
+  hibiyaBasic: "https://www.hibiyakadan.com/home/column/basiccare/",
+  hibiyaBouquet: "https://guide.hibiyakadan.com/page.jsp?id=16017453",
+  hibiyaMother: "https://www.hibiyakadan.com/mother/column/care_bouquet/",
+  hanameku: "https://hanameku.jp/shop/information/taking-care",
+  lifft: "https://lifft.jp/pages/flowersubscription",
+  afmTeiki: "https://www.aoyamaflowermarket.com/ext/teiki.html",
+  afmFff: "https://www.aoyamaflowermarket.com/ext/flowergift.html",
+  nekohana: "https://nekohana.jp/pages/faq-%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%94%E8%B3%AA%E5%95%8F",
+} as const;

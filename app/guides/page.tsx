@@ -4,7 +4,7 @@ import Header from "@/app/components/Header";
 import PageHero from "@/app/components/PageHero";
 
 const TITLE = "花のサブスク・定期便のガイド一覧【2026年】始め方・お手入れ・行事・観葉植物｜flowerデリ";
-const DESC = "当サイトでは、花のサブスク（定期便）の使い方をテーマ別のガイドとして掲載しています。始める前の判断材料、届いた花を長持ちさせる手入れ、贈り物や行事の準備、観葉植物と法人での利用について、27本のガイドから目的に合うものをお選びいただけます。数値は公式サイトで確認した値のみを掲載しています。";
+const DESC = "当サイトでは、花のサブスク（定期便）の使い方をテーマ別のガイドとして掲載しています。始める前の判断材料、届いた花を長持ちさせる手入れ、贈り物や行事の準備、観葉植物と法人での利用について、32本のガイドから目的に合うものをお選びいただけます。数値は公式サイトで確認した値のみを掲載しています。";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -32,6 +32,11 @@ const groups: { heading: string; note: string; items: { href: string; label: str
     items: [
       { href: "/guides/flower-care/", label: "長持ちさせる方法7選", desc: "水切り・水換え・置き場所など、届いた日に行う作業を手順に沿って解説します。" },
       { href: "/guides/nagamochi/", label: "切り花を長持ちさせる方法10選", desc: "栄養剤・温度管理・花瓶の清潔さなど、寿命を延ばす具体的な方法を解説します。" },
+      { href: "/guides/mizuage/", label: "花の水揚げの方法", desc: "水切り・深水・湯揚げの手順と、メーカーによる見解の違いを公式の案内で比較します。" },
+      { href: "/guides/hanataba/", label: "花束をもらったら最初にすること", desc: "包装の外し方、茎を切る長さ、花束に合う花瓶の高さをまとめています。" },
+      { href: "/guides/kabin-mizu/", label: "花瓶の水の量", desc: "基本の割合と、バラ・ガーベラなど10種類の深水・浅水を公式の案内で比較します。" },
+      { href: "/guides/bara/", label: "バラの切り花の手入れ", desc: "茎の切り方、トゲの扱い、花首が曲がるベントネックの予防をまとめています。" },
+      { href: "/guides/tulip/", label: "チューリップの切り花の手入れ", desc: "曲がった茎の直し方と、花瓶の水の量についての案内の違いを解説します。" },
       { href: "/guides/enmeizai/", label: "切り花延命剤の使い方", desc: "メーカー公式の分量と継ぎ足しの目安、花の定期便に延命剤が付くかどうかをまとめています。" },
       { href: "/guides/haiter/", label: "切り花にハイターは使えるか", desc: "花王の公式の使用方法で確認した用途・薄め方と、酢と混ぜてはいけない注意点を解説します。" },
       { href: "/guides/hanabasami/", label: "花ばさみの選び方", desc: "アルス・坂源の公式の価格・長さ・重さを比較し、茎の切り方の公式案内をまとめています。" },

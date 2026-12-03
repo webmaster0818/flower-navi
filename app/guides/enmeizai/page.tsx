@@ -64,7 +64,7 @@ const articleLd = {
   headline: "切り花延命剤の使い方｜メーカー公式の分量と、花の定期便に付く鮮度保持剤",
   description: "切り花延命剤の薄め方・継ぎ足し・使えない花器を、メーカーと花の定期便の公式案内で2026年12月2日に確認してまとめています。",
   datePublished: "2026-12-02T00:00:00+09:00",
-  dateModified: "2026-12-02T00:00:00+09:00",
+  dateModified: "2026-12-03T00:00:00+09:00",
   author: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com/about/" },
   publisher: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://ohana-delivery.com/guides/enmeizai/" },
@@ -218,7 +218,7 @@ export default function EnmeizaiGuidePage() {
               ))}
             </div>
             <p className="mt-6 text-sm text-[#4A4F49] leading-relaxed">
-              水切りや置き場所など、延命剤以外の手入れは<Link href="/guides/nagamochi/" className={a}>切り花を長持ちさせる方法</Link>、花瓶の洗い方と漂白剤の注意は<Link href="/guides/haiter/" className={a}>切り花にハイターは使えるか</Link>、茎を切る道具は<Link href="/guides/hanabasami/" className={a}>花ばさみの選び方</Link>をご覧ください。
+              水切りと深水の手順は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、花瓶に入れる水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、置き場所など延命剤以外の手入れは<Link href="/guides/nagamochi/" className={a}>切り花を長持ちさせる方法</Link>、花瓶の洗い方と漂白剤の注意は<Link href="/guides/haiter/" className={a}>切り花にハイターは使えるか</Link>、茎を切る道具は<Link href="/guides/hanabasami/" className={a}>花ばさみの選び方</Link>をご覧ください。
             </p>
             <p className="mt-8 text-xs text-[#6B6F6A] leading-relaxed">
               本ページで紹介している製品・サービスは、いずれも当サイトの提携先ではありません（申し込み・購入のリンクは設けていません）。掲載内容は{V}に各社の公式サイト・公式資料で確認したものです。製品の表示や案内は変更されることがあります。ご利用前に、製品の表示と各社の公式サイトにて最新情報をご確認ください。
