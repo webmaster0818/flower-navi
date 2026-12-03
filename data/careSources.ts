@@ -28,3 +28,27 @@ export const SRC = {
   afmFff: "https://www.aoyamaflowermarket.com/ext/flowergift.html",
   nekohana: "https://nekohana.jp/pages/faq-%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%94%E8%B3%AA%E5%95%8F",
 } as const;
+
+// 2026-12-04 に開いて確認した公式ページ（guides/ajisai・shakuyaku・himawari・carnation・gerbera で使用）
+const AFM = "https://www.aoyamaflowermarket.com/item/COLUMN_CARE_";
+const HC = "https://www.hibiyakadan.com/ext/column/cl-home";
+export const SRC1204 = {
+  chrysalPeony: `${CK}/jinyuenohua/shaoyaonoguanlihointo`,
+  chrysalEthylene: `${CK}/yokuqikiruwenti/touyatsuteechirenniyoruluobianwofangkemasuka`,
+  chrysalStem: `${CK}/yokuqikiruwenti/toushitejingkabianseshimasukasounaranaiweinitekirukotohahetesuka`,
+  chrysalYellow: `${CK}/yokuqikiruwenti/toushitarayenohuanghuakayizhitekimasuka`,
+  afmHydrangea: `${AFM}025.html`,
+  afmPeony: `${AFM}018.html`,
+  afmSunflower: `${AFM}010.html`,
+  afmCarnation: `${AFM}024.html`,
+  afmGerbera: `${AFM}023.html`,
+  hibiyaHydrangeaAutumn: `${HC}/09-autumn-hydrangea.html`,
+  hibiyaHydrangea: `${HC}/06-hydrangea.html`,
+  hibiyaCarnation: `${HC}/05-carnation.html`,
+  hibiyaMotherBouquet: "https://www.hibiyakadan.com/item/MOTHER_CARE_BOUQUET.html",
+  flowerHydrangea: "https://flowr.is/articles/252",
+  flowerPeony: "https://flowr.is/articles/153",
+  flowerSunflower: "https://flowr.is/articles/296",
+  flowerGerbera: "https://flowr.is/articles/315",
+  pureflowerCut: "https://www.pure-flower.com/care/care10",
+} as const;

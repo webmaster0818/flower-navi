@@ -62,7 +62,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>延命剤の倍率は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花瓶の選び方は<Link href="/guides/kabin/" className={a}>花瓶の選び方</Link>、花束で受け取った花は<Link href="/guides/hanataba/" className={a}>花束をもらったら最初にすること</Link>、生ける前の作業は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>をご覧ください。</>}
+      related={<>花ごとの詳しい手入れは<Link href="/guides/ajisai/" className={a}>紫陽花</Link>・<Link href="/guides/shakuyaku/" className={a}>芍薬</Link>・<Link href="/guides/himawari/" className={a}>ひまわり</Link>・<Link href="/guides/carnation/" className={a}>カーネーション</Link>・<Link href="/guides/gerbera/" className={a}>ガーベラ</Link>の各ページをご覧ください。延命剤の倍率は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花瓶の選び方は<Link href="/guides/kabin/" className={a}>花瓶の選び方</Link>、花束で受け取った花は<Link href="/guides/hanataba/" className={a}>花束をもらったら最初にすること</Link>、生ける前の作業は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>をご覧ください。</>}
       headline="花瓶の水の量はどのくらい？花の種類別の深水・浅水を公式で比較"
       description="花瓶に入れる水の量を、hanameku・日比谷花壇・ハイポネックス・クリザールの公式ページで2026年12月3日に確認しました。基本の割合、バラ・ガーベラ・アジサイなど10種類の深水と浅水、継ぎ足しの目安、会社によって案内が異なる花をまとめています。"
     />

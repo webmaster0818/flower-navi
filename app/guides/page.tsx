@@ -4,7 +4,7 @@ import Header from "@/app/components/Header";
 import PageHero from "@/app/components/PageHero";
 
 const TITLE = "花のサブスク・定期便のガイド一覧【2026年】始め方・お手入れ・行事・観葉植物｜flowerデリ";
-const DESC = "当サイトでは、花のサブスク（定期便）の使い方をテーマ別のガイドとして掲載しています。始める前の判断材料、届いた花を長持ちさせる手入れ、贈り物や行事の準備、観葉植物と法人での利用について、32本のガイドから目的に合うものをお選びいただけます。数値は公式サイトで確認した値のみを掲載しています。";
+const DESC = "当サイトでは、花のサブスク（定期便）の使い方をテーマ別のガイドとして掲載しています。始める前の判断材料、届いた花を長持ちさせる手入れ、贈り物や行事の準備、観葉植物と法人での利用について、37本のガイドから目的に合うものをお選びいただけます。数値は公式サイトで確認した値のみを掲載しています。";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -37,6 +37,11 @@ const groups: { heading: string; note: string; items: { href: string; label: str
       { href: "/guides/kabin-mizu/", label: "花瓶の水の量", desc: "基本の割合と、バラ・ガーベラなど10種類の深水・浅水を公式の案内で比較します。" },
       { href: "/guides/bara/", label: "バラの切り花の手入れ", desc: "茎の切り方、トゲの扱い、花首が曲がるベントネックの予防をまとめています。" },
       { href: "/guides/tulip/", label: "チューリップの切り花の手入れ", desc: "曲がった茎の直し方と、花瓶の水の量についての案内の違いを解説します。" },
+      { href: "/guides/ajisai/", label: "紫陽花の切り花の手入れ", desc: "茎のワタの取り方、水の量、しおれた紫陽花の戻し方を公式の案内でまとめています。" },
+      { href: "/guides/shakuyaku/", label: "芍薬の切り花の手入れ", desc: "つぼみが咲かない原因と、蜜の拭き取り方・ほぐし方を解説します。" },
+      { href: "/guides/himawari/", label: "ひまわりの切り花の手入れ", desc: "花瓶の水を浅くする理由と、茎の切り方についての案内の違いを比較します。" },
+      { href: "/guides/carnation/", label: "カーネーションの切り花の手入れ", desc: "水折りの手順、水の量、エチレンを避ける置き場所をまとめています。" },
+      { href: "/guides/gerbera/", label: "ガーベラの切り花の手入れ", desc: "水の量と、首が下がったときの水揚げの手順を各社の案内で比較します。" },
       { href: "/guides/enmeizai/", label: "切り花延命剤の使い方", desc: "メーカー公式の分量と継ぎ足しの目安、花の定期便に延命剤が付くかどうかをまとめています。" },
       { href: "/guides/haiter/", label: "切り花にハイターは使えるか", desc: "花王の公式の使用方法で確認した用途・薄め方と、酢と混ぜてはいけない注意点を解説します。" },
       { href: "/guides/hanabasami/", label: "花ばさみの選び方", desc: "アルス・坂源の公式の価格・長さ・重さを比較し、茎の切り方の公式案内をまとめています。" },
