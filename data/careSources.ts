@@ -52,3 +52,29 @@ export const SRC1204 = {
   flowerGerbera: "https://flowr.is/articles/315",
   pureflowerCut: "https://www.pure-flower.com/care/care10",
 } as const;
+
+// 2026-12-04（深夜4時の回）に開いて確認した公式ページ（guides/kochouran・torukokikyou・ranunculus・yuri・dahlia で使用）
+export const SRC1204B = {
+  chrysalOrchid: `${CK}/jinyuenohua/rannoguanlihointo`,
+  chrysalLily: `${CK}/jinyuenohua/yurinoguanlihointo`,
+  chrysalPollen: `${CT}/how-remove-pollen-stains-clothing`,
+  chrysalBulbosus: "https://www.chrysal.com/ja/products/chrysal-bulbosus-flowerfood",
+  afmOrchid: `${AFM}030.html`,
+  afmOrchidFeature: "https://www.aoyamaflowermarket.com/item/COLUMN_TODAYS_001.html",
+  afmLisianthus: `${AFM}019.html`,
+  afmRanunculus: `${AFM}016.html`,
+  afmLily: `${AFM}009.html`,
+  afmDahlia: `${AFM}021.html`,
+  hibiyaOrchid: `${HC}/08-orchid.html`,
+  hibiyaLisianthus: `${HC}/09-lisianthus.html`,
+  hibiyaRanunculus: `${HC}/02-ranunculus.html`,
+  hibiyaLily: `${HC}/07-lily.html`,
+  hibiyaDahlia: `${HC}/09-dahlia.html`,
+  flowerRanunculus: "https://flowr.is/articles/150",
+  flowerLisianthus: "https://flowr.is/collections/4140",
+  flowerMix: "https://flowr.is/collections/38265",
+  pureflowerCare: "https://www.pure-flower.com/care/care4",
+  hanamekuLily: "https://hanameku.jp/shop/information/Liliumelegans",
+  naroManual: "https://www.naro.go.jp/publicity_report/publication/files/edcb9923a9466fcdda29000057daa99e.pdf",
+  naroEternity: "https://www.naro.go.jp/publicity_report/press/laboratory/nivfs/136828.html",
+} as const;
