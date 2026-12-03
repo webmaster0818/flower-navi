@@ -192,6 +192,8 @@ export default function RyokinPage() {
                   <li><a href="/services/and-plants/" className="hover:text-[#2F5B43] underline">アンドプランツの口コミ・評判</a></li>
                   <li><a href="/service-guides/bloomee-kaiyaku/" className="hover:text-[#2F5B43] underline">ブルーミーの解約方法</a></li>
                   <li><a href="/service-guides/hanameku-kaiyaku/" className="hover:text-[#2F5B43] underline">ハナメクの解約方法</a></li>
+                  <li><a href="/service-guides/and-plants-kaiyaku/" className="hover:text-[#2F5B43] underline">AND PLANTSの解約方法</a></li>
+                  <li><a href="/service-guides/lifft-kaiyaku/" className="hover:text-[#2F5B43] underline">LIFFTの解約方法</a></li>
                 </ul>
               </div>
             </div>

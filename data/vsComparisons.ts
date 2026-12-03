@@ -55,6 +55,8 @@ export const vsComparisons: VsComparison[] = [
     relatedPaths: [
       { label: "AND PLANTS の詳細", href: "/services/and-plants/" },
       { label: "LIFFT の詳細", href: "/services/lifft/" },
+      { label: "AND PLANTSの解約方法", href: "/service-guides/and-plants-kaiyaku/" },
+      { label: "LIFFTの解約方法", href: "/service-guides/lifft-kaiyaku/" },
       { label: "おしゃれな花のサブスク比較", href: "/guides/oshare/" },
     ],
   },
