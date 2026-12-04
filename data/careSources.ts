@@ -111,3 +111,20 @@ export const SRC1205 = {
   flowerKasumi: "https://flowr.is/collections/40734",
   flowerKasumiRainbow: "https://flowr.is/collections/22641",
 } as const;
+
+// 2026-12-05（深夜4時の回）に開いて確認した公式ページ（guides/gloriosa・keitou・scabiosa・rindou・pansy で使用）
+export const SRC1205B = {
+  hanamekuGloriosa: "https://hanameku.jp/shop/information/Gloriosa",
+  hanamekuScabiosa: "https://hanameku.jp/shop/information/Scabiosa",
+  hanamekuGentiana: "https://hanameku.jp/shop/information/Gentiana",
+  flowerKeitou: "https://flowr.is/collections/55400",
+  flowerKeitouSwag: "https://flowr.is/collections/54074",
+  flowerKeitouMix: "https://flowr.is/collections/17985",
+  flowerScabiosa: "https://flowr.is/collections/44860",
+  flowerScabiosaAndalusia: "https://flowr.is/collections/18860",
+  flowerKusabana: "https://flowr.is/articles/225",
+  flowerRindou: "https://flowr.is/collections/56083",
+  flowerPansy: "https://flowr.is/collections/41969",
+  flowerPansyEgg: "https://flowr.is/collections/29733",
+  hibiyaPansy: `${HC}/02-pansy.html`,
+} as const;
