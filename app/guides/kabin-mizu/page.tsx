@@ -1,10 +1,10 @@
 import Link from "next/link";
 import CareGuide, { CareTable, Src, careLink as a } from "@/app/components/CareGuide";
-import { SRC } from "@/data/careSources";
+import { SRC, SRC1204B as S } from "@/data/careSources";
 
 // 2026-12-03 新設（kwexp 20:00 の回・競合 hanalabo.net の棚卸しから「花瓶 水の量」月472）。
 // 手入れの方法は、延命剤メーカー（クリザール・ハイポネックス）と花の定期便・生花店の公式ページを 2026-12-03 に開いて確認した記載だけを載せる。
-// 花の種類ごとの深水・浅水は日比谷花壇の一覧、割合は hanameku の記載。浅水・深水を cm で示す公式の記載は確認できないため、cm は載せない。
+// 花の種類ごとの深水・浅水は日比谷花壇の一覧、割合は hanameku の記載。cm の目安は FLOWER（ダリア 2〜3cm）だけが示しているため、FLOWER の記載として載せる（2026-12-04 追記）。
 const V = "2026年12月3日";
 
 const faq = [
@@ -20,6 +20,7 @@ export default function Page() {
       path="/guides/kabin-mizu/"
       crumb="花瓶の水の量"
       date="2026-12-03"
+      modified="2026-12-04"
       dateLabel={V}
       h1={["花瓶の水の量はどのくらい？", "花の種類別の深水・浅水を公式で比較"]}
       intro={<>花瓶に入れる水の量は、花の種類によって変わります。当サイトは{V}に、<strong>花の定期便・生花店と延命剤メーカーの公式ページ</strong>で、基本の量と、花の種類ごとの「深水」「浅水」の案内を確認しました。会社によって案内が異なる花もあわせて掲載しています。</>}
@@ -41,8 +42,8 @@ export default function Page() {
           <p>少なめを案内する会社は茎の傷みを防ぐこと、多めを案内する会社は水切れを防ぐことに重点を置いています（当サイトの整理）。花束のように吸水量の多いものは多め、1種類を少ない本数で飾る場合は花に合わせて調整してください。</p>
         </> },
         { title: "花の種類別の深水・浅水", body: <>
-          <p>日比谷花壇は、花の種類ごとに深水・浅水を示しています。hanamekuとクリザールに記載がある花は、その内容を並べました。</p>
-          <CareTable head={["花", "日比谷花壇", "hanameku・クリザールの記載"]} rows={[
+          <p>日比谷花壇は、花の種類ごとに深水・浅水を示しています。hanameku・クリザール・青山フラワーマーケット・FLOWERに記載がある花は、その内容を並べました。</p>
+          <CareTable head={["花", "日比谷花壇", "その他の会社の記載"]} rows={[
             ["バラ", "深水", "クリザール：水に浸かる下葉を取り除き、3分の1以下で足す"],
             ["アジサイ", "深水（葉はできるだけ取る）", "hanameku：花瓶の5〜7割／クリザール：水が好きな花のため水位を注視する"],
             ["チューリップ", "深水", "hanameku：茎が腐りやすいため少なめ"],
@@ -50,11 +51,11 @@ export default function Page() {
             ["スイートピー", "深水", "記載を確認できず"],
             ["ガーベラ", "浅水（水替えの際に花瓶のぬめりを洗う）", "hanameku：少なめ／クリザール：あまり水を必要としない"],
             ["ヒマワリ", "浅水（水替えの際に花瓶のぬめりを洗う）", "hanameku：少なめ／クリザール：汚染に弱く、清潔な花瓶が重要"],
-            ["ダリア", "浅水（茎が柔らかく傷みやすい）", "記載を確認できず"],
-            ["ラナンキュラス", "浅水（茎が細く空洞）", "記載を確認できず"],
+            ["ダリア", "浅水（茎が柔らかく傷みやすい）", "青山フラワーマーケット：浅め（少なめ）／FLOWER：2〜3cmほどの浅水（2026年12月4日確認）"],
+            ["ラナンキュラス", "浅水（茎が細く空洞）", "青山フラワーマーケット：浅め／FLOWER：浅水（2026年12月4日確認）"],
             ["リシアンサス（トルコキキョウ）", "浅水", "クリザール：多くの水分を必要とするため水位に注意（生花店向けの案内）"],
           ]} />
-          <p className="text-xs text-[#6B6F6A]">出典：<Src href={SRC.hibiyaType}>日比谷花壇「お花の特徴に合わせたお手入れ」</Src>／<Src href={SRC.hanameku}>hanameku</Src>／クリザール（<Src href={SRC.chrysalRose}>バラ</Src>・<Src href={SRC.chrysalHydrangea}>アジサイ</Src>・<Src href={SRC.chrysalGerbera}>ガーベラ</Src>・<Src href={SRC.chrysalSunflower}>ヒマワリ</Src>・<Src href={SRC.chrysalLisianthus}>リシアンサス</Src>）。深水・浅水を何cmとするかの記載は、これらのページにはありません。</p>
+          <p className="text-xs text-[#6B6F6A]">出典：<Src href={SRC.hibiyaType}>日比谷花壇「お花の特徴に合わせたお手入れ」</Src>／<Src href={SRC.hanameku}>hanameku</Src>／クリザール（<Src href={SRC.chrysalRose}>バラ</Src>・<Src href={SRC.chrysalHydrangea}>アジサイ</Src>・<Src href={SRC.chrysalGerbera}>ガーベラ</Src>・<Src href={SRC.chrysalSunflower}>ヒマワリ</Src>・<Src href={SRC.chrysalLisianthus}>リシアンサス</Src>）／青山フラワーマーケット（<Src href={S.afmDahlia}>ダリア</Src>・<Src href={S.afmRanunculus}>ラナンキュラス</Src>）／FLOWER（<Src href={S.flowerMix}>ダリア</Src>・<Src href={S.flowerRanunculus}>ラナンキュラス</Src>）。cmで目安を示しているのは、この表ではFLOWERのダリアだけです。</p>
         </> },
         { title: "延命剤を使うときの水の量の決め方", body: <>
           <p>延命剤を使う場合は、水の量を先に決めてから、表示の倍率に合わせて加えます。ハイポネックスの<Src href={SRC.hyponexProduct}>「水あげ名人」</Src>は水で10倍に薄め、水500mLに約50mLです。クリザールは、小〜中くらいの花束には500mL分、大きな花束には2L分のフラワーフードが適していると<Src href={SRC.chrysalVase}>案内しています</Src>。</p>

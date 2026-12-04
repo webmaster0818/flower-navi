@@ -36,6 +36,7 @@ type Props = {
   path: string;
   crumb: string;
   date: string; // 2026-12-03
+  modified?: string; // 公開後に本文を変えた日
   dateLabel: string; // 2026年12月3日
   h1: [string, string];
   intro: ReactNode;
@@ -68,7 +69,7 @@ export default function CareGuide(p: Props) {
       headline: p.headline,
       description: p.description,
       datePublished: iso,
-      dateModified: iso,
+      dateModified: p.modified ? `${p.modified}T00:00:00+09:00` : iso,
       author: { ...org, url: "https://ohana-delivery.com/about/" },
       publisher: { ...org, url: "https://ohana-delivery.com" },
       mainEntityOfPage: { "@type": "WebPage", "@id": url },
