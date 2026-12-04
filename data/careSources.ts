@@ -78,3 +78,18 @@ export const SRC1204B = {
   naroManual: "https://www.naro.go.jp/publicity_report/publication/files/edcb9923a9466fcdda29000057daa99e.pdf",
   naroEternity: "https://www.naro.go.jp/publicity_report/press/laboratory/nivfs/136828.html",
 } as const;
+
+// 2026-12-04（20:00 の回）に開いて確認した公式ページ（guides/sakura・calla・anthurium・sweetpea・delphinium で使用）
+export const SRC1204C = {
+  chrysalCalla: `${CK}/jinyuenohua/karanoguanlihointo`,
+  afmSweetpea: `${AFM}013.html`,
+  afmBranch: `${AFM}022.html`,
+  afmDelphinium: `${AFM}027.html`,
+  afmAnthurium: `${AFM}028.html`,
+  hibiyaSakura: `${HC}/03-sakura.html`,
+  hibiyaSweetpea: "https://www.hibiyakadan.com/home/seasonal_flower/201612/",
+  flowerCalla: "https://flowr.is/collections/11332",
+  flowerCallaTokyo: "https://flowr.is/collections/35003",
+  flowerDelphinium: "https://flowr.is/collections/42799",
+  flowerAnthurium: "https://flowr.is/collections/34879",
+} as const;
