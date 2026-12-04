@@ -93,3 +93,21 @@ export const SRC1204C = {
   flowerDelphinium: "https://flowr.is/collections/42799",
   flowerAnthurium: "https://flowr.is/collections/34879",
 } as const;
+
+// 2026-12-05（深夜2時の回）に開いて確認した公式ページ（guides/kiku・anemone・suisen・stock・kasumisou で使用）
+export const SRC1205 = {
+  chrysalKiku: `${CK}/jinyuenohua/kikunoguanlihointo`,
+  afmMum: `${AFM}020.html`,
+  afmAnemone: `${AFM}031.html`,
+  hibiyaMum: `${HC}/08-mum.html`,
+  flowerMum: "https://flowr.is/collections/38572",
+  flowerMumAntique: "https://flowr.is/collections/24806",
+  flowerAnemone: "https://flowr.is/collections/11149",
+  flowerAnemoneNudie: "https://flowr.is/collections/13861",
+  flowerSuisen: "https://flowr.is/collections/44694",
+  flowerSuisenJapan: "https://flowr.is/collections/27024",
+  flowerStock: "https://flowr.is/collections/43500",
+  flowerStockYellow: "https://flowr.is/collections/13957",
+  flowerKasumi: "https://flowr.is/collections/40734",
+  flowerKasumiRainbow: "https://flowr.is/collections/22641",
+} as const;
