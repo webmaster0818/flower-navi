@@ -5,7 +5,7 @@ import Header from "@/app/components/Header";
 const faqItems = [
   {
     q: "季節ごとに植物を変更できる観葉植物サブスクサービスはありますか？",
-    a: "あります。当サイトの比較対象で、植物の定期交換をプランに定めているのはGOOD GREENです。定額セットプラン・マイグリーン・メンテナンスの各プランが3か月に1回、スタートアッププランが6か月に1回の植物交換に対応し、全プランで枯れた場合は無制限に無料交換されます。ただし公式に「季節ごと」という表現はなく、無料お試しは法人向けの案内で、個人の利用可否は記載がありません。HitoHana Rental Green（法人専用・個人宅は対象外）は月2回の訪問で傷んだ植物を交換しますが、季節ごと・定期の入れ替えは記載なしです。個人で模様替えに合わせて替えたい場合は、CLASのフェイクグリーンのレンタル（返却期限なし・交換可。プランにより配送手数料や12か月未満の解約手数料あり）が選択肢です。AND PLANTSとHitoHanaの観葉植物は単品購入で、観葉植物の定期便は公式に記載なしです（いずれも2026年10月29日公式確認）。",
+    a: "あります。法人（オフィス・店舗）なら、3か月に1回の植物交換をプランに定めているGOOD GREENが該当します。個人宅で生きた観葉植物を定期的に入れ替えるサブスクは、当サイトの比較対象では公式に確認できませんでした（2026年12月5日確認）。当サイトの比較対象で、植物の定期交換をプランに定めているのはGOOD GREENです。定額セットプラン・マイグリーン・メンテナンスの各プランが3か月に1回、スタートアッププランが6か月に1回の植物交換に対応し、全プランで枯れた場合は無制限に無料交換されます。ただし公式に「季節ごと」という表現はなく、無料お試しは法人向けの案内で、個人の利用可否は記載がありません。HitoHana Rental Green（法人専用・個人宅は対象外）は月2回の訪問で傷んだ植物を交換しますが、季節ごと・定期の入れ替えは記載なしです。個人で模様替えに合わせて替えたい場合は、CLASのフェイクグリーンのレンタル（返却期限なし・交換可。プランにより配送手数料や12か月未満の解約手数料あり）が選択肢です。AND PLANTSとHitoHanaの観葉植物は単品購入で、観葉植物の定期便は公式に記載なしです（いずれも2026年10月29日公式確認）。",
   },
   {
     q: "忙しい会社でも管理不要で利用できる観葉植物サブスクリプションサービスを知りたいです。",
@@ -77,7 +77,7 @@ export default function KanyouShokubutsuPage() {
         {/* JSONLD_INJECTED_v1 #0 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"比較\",\"item\":\"https://ohana-delivery.com/compare/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"観葉植物の定期便・サブスク比較\",\"item\":\"https://ohana-delivery.com/compare/kanyou-shokubutsu/\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"観葉植物のサブスク・レンタル比較｜季節の入れ替え・メンテナンス込み（管理不要）で選ぶ\",\"description\":\"季節ごとに植物を入れ替えられる観葉植物サブスク・レンタルと、水やりまで任せられる法人向けのメンテナンス込みレンタルを、公式サイトで確認した月額・交換頻度・訪問回数・契約条件で比較します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-10-29T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/compare/kanyou-shokubutsu/\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"観葉植物のサブスク・レンタル比較｜季節の入れ替え・メンテナンス込み（管理不要）で選ぶ\",\"description\":\"季節ごとに植物を入れ替えられる観葉植物サブスク・レンタルと、水やりまで任せられる法人向けのメンテナンス込みレンタルを、公式サイトで確認した月額・交換頻度・訪問回数・契約条件で比較します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-05T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/compare/kanyou-shokubutsu/\"}}" }} />
         {/* JSONLD_INJECTED_v1 #2 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
     <div className="flex flex-col min-h-screen">
@@ -111,7 +111,7 @@ export default function KanyouShokubutsuPage() {
             </h1>
             <p className="text-sm md:text-base text-[#4A4F49] mb-6 max-w-2xl mx-auto leading-relaxed">
               当サイトでは、<strong>観葉植物を「買って育てる」か「借りて任せる」かを判断するための情報</strong>をまとめています。
-              植物の入れ替え頻度・訪問メンテナンスの回数・月額・契約条件を各社の公式サイトで確認し、確認日を付けて比較しています（最終更新：2026年10月29日）。
+              植物の入れ替え頻度・訪問メンテナンスの回数・月額・契約条件を各社の公式サイトで確認し、確認日を付けて比較しています（最終更新：2026年12月5日）。
             </p>
             <p className="text-xs md:text-sm text-[#4A4F49] max-w-2xl mx-auto leading-relaxed">
               置き場所・日当たり・水やりなど<strong>育て方</strong>を知りたい方は
@@ -135,6 +135,14 @@ export default function KanyouShokubutsuPage() {
                 GOOD GREENは定額セットプラン・マイグリーン・メンテナンスの各プランが3か月に1回、スタートアッププランが6か月に1回の植物交換に対応し、全プランで枯れた場合は無制限に無料交換です。ただし「季節ごと」という表現の記載はなく、無料お試しは法人向けの案内で、個人の利用可否は公式に記載がありません。
                 HitoHana Rental Green（法人専用）は月2回の訪問で傷んだ植物を交換しますが、季節ごと・定期の入れ替えは公式に記載なしです。
                 模様替えに合わせて替えたい個人には、CLASのフェイクグリーンのレンタル（返却期限なし・交換可）があります。AND PLANTSとHitoHanaの観葉植物は単品購入で、観葉植物の定期便や入れ替えの仕組みは公式に記載なしです（いずれも2026年10月29日公式確認）。
+              </p>
+              <ul className="mt-4 space-y-2 text-sm text-[#3F443E] leading-relaxed list-disc pl-5">
+                <li><strong>法人で、生きた植物を定期的に入れ替えたい：</strong>GOOD GREEN（定額セット・マイグリーン・メンテナンスは3か月に1回、スタートアップは6か月に1回の交換。枯れた場合は無制限に無料交換）</li>
+                <li><strong>法人で、入れ替えより水やり・手入れを任せたい：</strong>HitoHana Rental Green（全プラン月2回訪問・傷んだ場合は交換。個人宅は対象外・最低契約期間1年）</li>
+                <li><strong>個人宅で、模様替えに合わせて替えたい：</strong>CLASのフェイクグリーンのレンタル（返却期限なし・交換可）。生きた観葉植物を個人宅向けに定期で入れ替えるサブスクは、当サイトの比較対象では公式に確認できませんでした</li>
+              </ul>
+              <p className="mt-3 text-xs text-[#6B6F6A] leading-relaxed">
+                GOOD GREEN（料金プラン）・HitoHana Rental Green・CLAS（ご利用料金）は2026年12月5日に公式サイトで再確認し、上記の内容に変更はありませんでした。AND PLANTSの公式サイトは2026年12月5日に表示できなかったため、2026年10月29日の確認内容を掲載しています。
               </p>
             </div>
             <p className="text-sm text-[#4A4F49] leading-relaxed mb-10">

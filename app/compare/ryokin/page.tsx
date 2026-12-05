@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/app/components/Header";
 import SiteFooter from "@/app/components/SiteFooter";
-import { SERVICES, minTotal, perStem, type Service } from "@/data/services";
+import { SERVICES, type Service } from "@/data/services";
 
 // 本文の最終更新日（scripts/sync-freshness.mjs が sitemap lastmod に合わせる）。料金の確認日は下の confirmedAt で各サービスの verifiedAt から出す
-const MODIFIED = "2026年11月22日";
+const MODIFIED = "2026年12月5日";
 
 export const metadata: Metadata = {
   title: "花の定期便 料金比較表｜送料込みの総額・最低支払額・1本あたりの単価で比較",
@@ -15,8 +15,19 @@ export const metadata: Metadata = {
   alternates: { canonical: "/compare/ryokin/" },
 };
 
+// 2026-12-05: 表の見出しは「1回総額（送料込）」だが、services.ts の cheapest.price は bloomee だけ送料別（お試しプラン980円＋送料385円）で、
+// 980円のまま表示・並べ替え・最低支払額（×4回）に使っていた。このページでは送料別のサービスに1回あたりの送料を足して出す。
+// bloomee の送料385円（お試し・グリーン）は 2026-12-05 に公式トップの料金表（bloomeelife.com）で確認。他3社は services.ts の shippingNote のとおり送料込み。
+const SHIP_EXTRA: Record<string, number> = { bloomee: 385 };
+const total = (s: Service) => s.cheapest.price + (SHIP_EXTRA[s.id] ?? 0);
+const minTotal = (s: Service) => total(s) * (s.minDeliveries ?? 1);
+function perStem(s: Service) {
+  const m = s.cheapest.flowers.match(/(\d+)/);
+  return Math.round(total(s) / (m ? parseInt(m[1], 10) : 1));
+}
+
 // 安い順（送料込み最安）
-const sorted = [...SERVICES].sort((a, b) => a.cheapest.price - b.cheapest.price);
+const sorted = [...SERVICES].sort((a, b) => total(a) - total(b));
 
 function yen(n: number) {
   return n.toLocaleString("ja-JP");
@@ -40,7 +51,7 @@ export default function RyokinPage() {
     {
       q: "送料込みで最も安い花の定期便はどれですか？",
       a: `送料込みの1回あたりの総額では、${sorted[0].name}の${sorted[0].cheapest.name}（${yen(
-        sorted[0].cheapest.price
+        total(sorted[0])
       )}円）が最安です（${confirmedAt([sorted[0]])}時点・公式確認）。あわせて、最低受取回数や本数もご確認ください。`,
     },
     {
@@ -54,7 +65,7 @@ export default function RyokinPage() {
     "@type": "Article",
     headline: "花の定期便 料金比較表（送料込み総額・最低支払額・1本単価）",
     description: "花のサブスクの料金を、送料込みの総額・最低支払額・1本あたりの単価で比較しています。公式サイトでの確認日を付記しています。",
-    dateModified: "2026-11-22",
+    dateModified: "2026-12-05",
   };
   const faqLd = {
     "@context": "https://schema.org",
@@ -87,12 +98,12 @@ export default function RyokinPage() {
           <p className="text-sm text-[#1F2420] leading-relaxed">
             花のサブスクは、月額ではなく
             <strong>〈送料込みの1回あたりの総額〉〈最低受取回数までの総額〉〈1本あたりの単価〉</strong>で比較することをおすすめします。
-            送料込みの最安は<strong>{sorted[0].name}（{yen(sorted[0].cheapest.price)}円・{sorted[0].cheapest.name}）</strong>です。
+            送料込みの最安は<strong>{sorted[0].name}（{yen(total(sorted[0]))}円・{sorted[0].cheapest.name}）</strong>です。
             まず試してみたい場合は、回数の条件がないサービスをおすすめします（{confirmedAt(noMinimum)}時点・公式確認）。
           </p>
           <p className="text-xs text-[#6B6F6A] leading-relaxed mt-2">
-            このページは複数サービスの横並び比較です。ブルーミー1社の値段（3プランの1回の値段・毎週/隔週の月額の目安・単品購入との差）は
-            <Link href="/services/bloomee/#price" className="text-[#2F5B43] underline">ブルーミーの値段・料金プラン</Link>にまとめています。
+            このページは、4社の料金を送料込みの同じ基準で並べる比較表です。ブルーミー1社の値段（3プランの1回の値段・毎週/隔週の月額の目安・単品購入との差）を知りたい方は、
+            <Link href="/services/bloomee/#price" className="text-[#2F5B43] underline">ブルーミーの値段・料金プラン</Link>をご覧ください。表のブルーミーは、お試しプラン980円に送料385円を足した1回1,365円で比べています（2026年12月5日 公式確認）。
           </p>
         </div>
 
@@ -122,7 +133,10 @@ export default function RyokinPage() {
                   <td className="p-3 border-b border-[#DEDAD2]">
                     {s.cheapest.name}<br /><span className="text-[11px] text-[#6B6F6A]">{s.cheapest.flowers}・{s.shippingNote}</span>
                   </td>
-                  <td className="p-3 border-b border-[#DEDAD2] text-right font-bold text-[#B0694F]">{yen(s.cheapest.price)}円</td>
+                  <td className="p-3 border-b border-[#DEDAD2] text-right font-bold text-[#B0694F]">
+                    {yen(total(s))}円
+                    {SHIP_EXTRA[s.id] && <span className="block text-[11px] font-normal text-[#6B6F6A]">{yen(s.cheapest.price)}円＋送料{yen(SHIP_EXTRA[s.id])}円</span>}
+                  </td>
                   <td className="p-3 border-b border-[#DEDAD2] text-right">約{yen(perStem(s))}円/本</td>
                   <td className="p-3 border-b border-[#DEDAD2]">{s.minDeliveries ? `${s.minDeliveries}回継続` : "回数の条件なし"}</td>
                   <td className="p-3 border-b border-[#DEDAD2] text-right">{yen(minTotal(s))}円</td>
@@ -135,7 +149,7 @@ export default function RyokinPage() {
           </table>
         </div>
         <p className="text-[11px] text-[#6B6F6A] mb-8">
-          ※価格は税込で、各公式サイトで{confirmedAt(sorted)}に確認した最安プランです。送料の扱い・最低受取回数・本数はプランや地域によって異なります。ご利用前に、公式サイトにて最新情報をご確認ください。
+          ※価格は税込で、各公式サイトで{confirmedAt(sorted)}に確認した最安プランです（ブルーミーの料金・送料は2026年12月5日にも公式の料金表で確認）。送料が別にかかるサービスは、1回あたりの送料を足した金額で比べています。送料の扱い・最低受取回数・本数はプランや地域によって異なります。ご利用前に、公式サイトにて最新情報をご確認ください。
           {SERVICES.filter((s) => s.note).map((s) => (
             <span key={s.id} className="block mt-1">・{s.name}：{s.note}</span>
           ))}
