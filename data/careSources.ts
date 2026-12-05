@@ -145,3 +145,20 @@ export const SRC1205C = {
   flowerHabotan: "https://flowr.is/collections/11075",
   flowerTropical: "https://flowr.is/collections/55264",
 } as const;
+
+// 2026-12-06（深夜2時の回）に開いて確認した公式ページ（guides/doudantsutsuji・yukiyanagi・kabin-araikata・edamono-mizuage・margaret で使用）
+export const SRC1206 = {
+  afmBranch: `${AFM}022.html`,
+  flowerDoudanArticle: "https://flowr.is/articles/226",
+  flowerDoudanLong: "https://flowr.is/collections/17316",
+  flowerYukiyanagi: "https://flowr.is/articles/261",
+  flowerMargaret: "https://flowr.is/collections/11610",
+  flowerMargaretArticle: "https://flowr.is/articles/146",
+  flowerVaseCare: "https://flowr.is/articles/37",
+  flowerVaseBrush: "https://flowr.is/collections/54118",
+  hanamekuCare: "https://hanameku.jp/shop/information/taking-care",
+  hanamekuArrived: "https://hanameku.jp/shop/information/flowers-arrived",
+  hyponex: "https://www.hyponex.co.jp/plantia/plantia-16997/",
+  hibiyaBasic: "https://www.hibiyakadan.com/item/HOME_BASICCARE.html",
+  lifftMizuage: "https://lifft.jp/blogs/journal/flower_care",
+} as const;
