@@ -128,3 +128,20 @@ export const SRC1205B = {
   flowerPansyEgg: "https://flowr.is/collections/29733",
   hibiyaPansy: `${HC}/02-pansy.html`,
 } as const;
+
+// 2026-12-05（20:00 の回）に開いて確認した公式ページ（guides/flower-knife・eucalyptus・dracaena・clematis・habotan で使用）
+export const SRC1205C = {
+  afmKnife: `${AFM}008.html`,
+  afmScissors: `${AFM}006.html`,
+  hanamekuEucalyptus: "https://hanameku.jp/shop/information/Eucalyptus",
+  hanamekuDracaena: "https://hanameku.jp/shop/information/Dracaena",
+  hanamekuClematis: "https://hanameku.jp/shop/information/Clematishybrida",
+  hanamekuHabotan: "https://hanameku.jp/shop/information/Brassicaoleracea",
+  flowerEucalyptusAomoji: "https://flowr.is/collections/11606",
+  flowerEucalyptusLong: "https://flowr.is/collections/39322",
+  flowerEucalyptusBabyBlue: "https://flowr.is/collections/17185",
+  flowerClematis: "https://flowr.is/collections/15892",
+  flowerClematis10: "https://flowr.is/collections/55356",
+  flowerHabotan: "https://flowr.is/collections/11075",
+  flowerTropical: "https://flowr.is/collections/55264",
+} as const;
