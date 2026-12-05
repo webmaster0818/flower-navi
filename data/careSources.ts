@@ -162,3 +162,21 @@ export const SRC1206 = {
   hibiyaBasic: "https://www.hibiyakadan.com/item/HOME_BASICCARE.html",
   lifftMizuage: "https://lifft.jp/blogs/journal/flower_care",
 } as const;
+
+// 2026-12-06（深夜4時の回）に開いて確認した公式ページ（guides/matsu・smoketree・fuyu・lilac で使用）
+export const SRC1206B = {
+  afmBranch: `${AFM}022.html`,
+  afmNewYear10: "https://www.aoyamaflowermarket.com/item/COLUMN_SEASON_046.html",
+  afmNewYearDeco: "https://www.aoyamaflowermarket.com/item/COLUMN_SEASON_002.html",
+  flowerNewYear: "https://flowr.is/collections/41772",
+  flowerSmoke: "https://flowr.is/articles/228",
+  flowerSmokeGrower: "https://flowr.is/articles/227",
+  flowerLilac: "https://flowr.is/articles/201",
+  flowerLilacCare: "https://flowr.is/articles/175",
+  hyponex: "https://www.hyponex.co.jp/plantia/plantia-16997/",
+  hibiyaSweetpea: "https://www.hibiyakadan.com/home/seasonal_flower/201612/",
+  hibiyaPansy: "https://www.hibiyakadan.com/home/seasonal_flower/201702/",
+  chrysalHome: "https://www.chrysal.com/ja/tips/what-are-best-cut-flower-care-tips-consumers",
+  chrysalTemp: "https://www.chrysal.com/ja/tips/should-you-place-flowers-warm-or-cold-water",
+  chrysalFactors: "https://www.chrysal.com/ja/tips/what-factors-determine-vase-life-flowers",
+} as const;
