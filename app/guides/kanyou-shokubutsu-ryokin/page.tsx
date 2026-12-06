@@ -6,7 +6,9 @@ import PageHero from "@/app/components/PageHero";
 const UPDATED = "2026年10月28日";
 
 /* 表示する金額は data/services.ts の公式確認値と、下の RENTAL_CHECK（2026-10-19 公式確認）のみを使用する。 */
-const sorted = [...SERVICES].sort((a, b) => a.cheapest.price - b.cheapest.price);
+// 2026-12-06: 送料込みの1回あたり総額の順に並べる。bloomee は花代980円＋送料385円（2026-12-06 公式トップの料金画像で確認）
+const SHIP_EXTRA: Record<string, number> = { bloomee: 385 };
+const sorted = [...SERVICES].sort((a, b) => a.cheapest.price + (SHIP_EXTRA[a.id] ?? 0) - (b.cheapest.price + (SHIP_EXTRA[b.id] ?? 0)));
 
 function yen(n: number) {
   return n.toLocaleString("ja-JP");
@@ -58,7 +60,7 @@ const articleLd = {
   description:
     "月額制の観葉植物レンタルと購入を、AND PLANTS・HitoHana Rental Green・GOOD GREENの公式価格で試算し、損益が入れ替わる月数と月額に含まれる作業を整理します。金額が決まる5つの条件、初期費用と月額の内訳、予算の立て方もまとめています。",
   datePublished: "2026-09-16T00:00:00+09:00",
-  dateModified: "2026-11-22T00:00:00+09:00",
+  dateModified: "2026-12-06T00:00:00+09:00",
   author: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com/about/" },
   publisher: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://ohana-delivery.com/guides/kanyou-shokubutsu-ryokin/" },
@@ -518,6 +520,9 @@ export default function KanyouShokubutsuRyokinPage() {
               プラン別の価格や1本あたりの単価まで比べたい場合は
               <Link href="/compare/ryokin/" className="text-[#2F5B43] underline mx-1">花の定期便 料金比較表</Link>
               に、送料込みの総額と最低支払額をまとめています。
+              法人で、社員向けの福利厚生として花を導入する場合の各社の内容は
+              <Link href="/know-guides/welfare/" className="text-[#2F5B43] underline mx-1">福利厚生として花を導入する方法</Link>
+              にまとめています。
             </p>
             <p className="text-xs text-[#6B6F6A] leading-relaxed mt-4">
               ※ 表の金額・条件はすべて単一のデータソースから出力しており、当サイトが各公式サイトで確認できた値のみを掲載しています。確認日以降に改定されている可能性があるため、申し込み前に各公式サイトで最新の料金をご確認ください。当サイトでは架空の金額・独自の推計値は掲載していません。

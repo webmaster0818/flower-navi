@@ -16,7 +16,7 @@ const faqItems = [
   },
   {
     q: "1,000円以下で花のサブスクを始められますか？",
-    a: "はい、1,000円以下で始められるサービスは複数あります。medeluのMiniプランは748円（税込・送料無料）です。bloomeeのお試しプランは980円（別途送料385円）で、花代のみであれば1,000円以下です。",
+    a: "送料込みで1回1,000円以下になるのは、このページで比べた5サービスのうちmedeluのMiniプラン（748円・税込・送料無料）だけです。bloomeeのお試しプランは花代980円ですが、送料385円を足すと1回1,365円で、最初の4回の合計は5,460円です（2026年12月6日公式確認）。花代だけを見ると1,000円以下でも、送料を含めると1,000円を超える点にご注意ください。",
   },
   {
     q: "送料無料の花のサブスクはありますか？",
@@ -159,9 +159,9 @@ export default function CheapRankingPage() {
         {/* JSONLD_INJECTED_v1 #0 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"比較\",\"item\":\"https://ohana-delivery.com/compare/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"安い花のサブスク比較ランキング\",\"item\":\"https://ohana-delivery.com/compare/cheap/\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"安い花のサブスク比較ランキング\",\"description\":\"花のサブスク各社の最安プランを送料込みの総額で比較し、料金・評判・選び方を解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-11-25T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/compare/cheap/\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"安い花のサブスク比較ランキング\",\"description\":\"花のサブスク各社の最安プランを送料込みの総額で比較し、料金・評判・選び方を解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-06T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/compare/cheap/\"}}" }} />
         {/* JSONLD_INJECTED_v1 #2 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"花のサブスクで一番安いのはどこですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"送料込みの1回あたり総額で比較すると、medelu（メデル）のMiniプランが748円（税込・送料無料）で最も安く、次いでhanameku（ハナメク）のライトプランが1,210円（税込・送料込）です。送料は地域やプランによって異なるため、ご利用前に、公式サイトにて最新情報をご確認ください。\"}},{\"@type\":\"Question\",\"name\":\"1,000円以下で花のサブスクを始められますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい、1,000円以下で始められるサービスは複数あります。medeluのMiniプランは748円（税込・送料無料）です。bloomeeのお試しプランは980円（別途送料385円）で、花代のみであれば1,000円以下です。\"}},{\"@type\":\"Question\",\"name\":\"送料無料の花のサブスクはありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"medeluとAND PLANTSは送料無料です（medeluは北海道・東北へのLite以上に遠隔地送料140〜240円が加算（2026年10月17日公式確認））。medeluは最安のMiniプランを748円（税込）で利用できます。AND PLANTSは送料込みの価格設定のため、追加の送料はかかりません。サービスを比較する際は、送料を含めた総額でご確認ください。\"}},{\"@type\":\"Question\",\"name\":\"安い花のサブスクでも品質に問題はありませんか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"価格が安いことは、品質が劣ることを意味しません。medeluは、生産者と市場から直接仕入れた花を届けると案内しています（2026年10月21日公式確認）。bloomeeやhanamekuにも品質保証制度があり、届いた花が傷んでいた場合は再送対応を受けられます。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクの送料はいくらかかりますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"送料はサービスによって異なります。medeluとAND PLANTSは送料無料です（medeluは北海道・東北へのLite以上に遠隔地送料140〜240円が加算（2026年10月17日公式確認））。bloomeeはお試し・グリーンプランが385円、ベーシックプランが550円です。hanamekuはライトプランが配送料込みで、追加の送料はかかりません。セルフアレンジプランは、北海道・九州で550円、中国・四国で330円、北東北・関西で220円の追加送料がかかります（2026年10月17日に公式サイトで確認）。日本総合園芸はコースとお届け方法（自社配達便・宅配便）によって料金が異なります。送料を含めた総額での比較をおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"安い花のサブスクは何本届きますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"サービスとプランによって異なります。medeluのMiniプランは3〜4本、hanamekuのライトプランは3〜4本（グリーン含む）、bloomeeのお試しプランは4本以上です。一般に低価格のプランほど本数は少なくなりますが、テーブルに飾るには十分な量です。\"}},{\"@type\":\"Question\",\"name\":\"月額で考えるとどのサービスが安いですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"月額は配送頻度によって変わります。隔週（月2回）配送の場合の目安は、medeluのMiniプランが月額約1,496円、hanamekuのライトプランが月額約2,420円（送料込）、bloomeeのお試しプランが月額約2,730円（送料込み）です。毎週配送の場合は、この約2倍になります。\"}},{\"@type\":\"Question\",\"name\":\"受け取り回数の条件なしで安く始められるサービスはどれですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"medeluは受け取り回数の条件がなく、748円から始められるため、試しに利用したい方に適しています。AND PLANTSにも回数の条件はありません。一方、bloomeeには4回の最低受け取り回数があり、4回受け取る前に解約すると残り回数分の料金が発生します。初めて利用する方には、回数の条件がないサービスから始めることをおすすめします。\"}}]}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"花のサブスクで一番安いのはどこですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"送料込みの1回あたり総額で比較すると、medelu（メデル）のMiniプランが748円（税込・送料無料）で最も安く、次いでhanameku（ハナメク）のライトプランが1,210円（税込・送料込）です。送料は地域やプランによって異なるため、ご利用前に、公式サイトにて最新情報をご確認ください。\"}},{\"@type\":\"Question\",\"name\":\"1,000円以下で花のサブスクを始められますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"送料込みで1回1,000円以下になるのは、このページで比べた5サービスのうちmedeluのMiniプラン（748円・税込・送料無料）だけです。bloomeeのお試しプランは花代980円ですが、送料385円を足すと1回1,365円で、最初の4回の合計は5,460円です（2026年12月6日公式確認）。花代だけを見ると1,000円以下でも、送料を含めると1,000円を超える点にご注意ください。\"}},{\"@type\":\"Question\",\"name\":\"送料無料の花のサブスクはありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"medeluとAND PLANTSは送料無料です（medeluは北海道・東北へのLite以上に遠隔地送料140〜240円が加算（2026年10月17日公式確認））。medeluは最安のMiniプランを748円（税込）で利用できます。AND PLANTSは送料込みの価格設定のため、追加の送料はかかりません。サービスを比較する際は、送料を含めた総額でご確認ください。\"}},{\"@type\":\"Question\",\"name\":\"安い花のサブスクでも品質に問題はありませんか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"価格が安いことは、品質が劣ることを意味しません。medeluは、生産者と市場から直接仕入れた花を届けると案内しています（2026年10月21日公式確認）。bloomeeやhanamekuにも品質保証制度があり、届いた花が傷んでいた場合は再送対応を受けられます。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクの送料はいくらかかりますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"送料はサービスによって異なります。medeluとAND PLANTSは送料無料です（medeluは北海道・東北へのLite以上に遠隔地送料140〜240円が加算（2026年10月17日公式確認））。bloomeeはお試し・グリーンプランが385円、ベーシックプランが550円です。hanamekuはライトプランが配送料込みで、追加の送料はかかりません。セルフアレンジプランは、北海道・九州で550円、中国・四国で330円、北東北・関西で220円の追加送料がかかります（2026年10月17日に公式サイトで確認）。日本総合園芸はコースとお届け方法（自社配達便・宅配便）によって料金が異なります。送料を含めた総額での比較をおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"安い花のサブスクは何本届きますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"サービスとプランによって異なります。medeluのMiniプランは3〜4本、hanamekuのライトプランは3〜4本（グリーン含む）、bloomeeのお試しプランは4本以上です。一般に低価格のプランほど本数は少なくなりますが、テーブルに飾るには十分な量です。\"}},{\"@type\":\"Question\",\"name\":\"月額で考えるとどのサービスが安いですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"月額は配送頻度によって変わります。隔週（月2回）配送の場合の目安は、medeluのMiniプランが月額約1,496円、hanamekuのライトプランが月額約2,420円（送料込）、bloomeeのお試しプランが月額約2,730円（送料込み）です。毎週配送の場合は、この約2倍になります。\"}},{\"@type\":\"Question\",\"name\":\"受け取り回数の条件なしで安く始められるサービスはどれですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"medeluは受け取り回数の条件がなく、748円から始められるため、試しに利用したい方に適しています。AND PLANTSにも回数の条件はありません。一方、bloomeeには4回の最低受け取り回数があり、4回受け取る前に解約すると残り回数分の料金が発生します。初めて利用する方には、回数の条件がないサービスから始めることをおすすめします。\"}}]}" }} />
     <div className="flex flex-col min-h-screen">
       <Header />
 
@@ -199,7 +199,7 @@ export default function CheapRankingPage() {
             </h1>
             <p className="text-sm md:text-base text-[#4A4F49] mb-8 max-w-2xl mx-auto leading-relaxed">
               花のサブスクを選ぶ際は、花代だけでなく送料を含めた総額の確認が欠かせません。
-              当サイトでは、人気5サービスの最安プランを送料込みの総額で比較し、安い順にランキング形式で紹介します。料金は各公式サイトで確認した金額です（medelu・hanameku・bloomee・AND PLANTSの料金は2026年10月28日に再確認、bloomeeの送料は10月14日確認）。料金は改定される場合があるため、ご利用前に、公式サイトにて最新情報をご確認ください。
+              当サイトでは、人気5サービスの最安プランを送料込みの総額で比較し、安い順にランキング形式で紹介します。料金は各公式サイトで確認した金額です（medelu・hanameku・AND PLANTSの料金は2026年10月28日に再確認、bloomeeの花代・送料は12月6日に再確認）。料金は改定される場合があるため、ご利用前に、公式サイトにて最新情報をご確認ください。
             </p>
             <div className="bg-white rounded-md p-5 mb-8 max-w-2xl mx-auto text-left border border-[#DEDAD2]">
               <p className="text-sm md:text-base font-bold text-[#1F2420] mb-3">安くておすすめのお花の宅配は？送料込みの1回あたり料金（安い順）</p>
@@ -210,7 +210,8 @@ export default function CheapRankingPage() {
                 <li>4. AND PLANTS Standard <strong className="text-[#2F5B43]">1,980円</strong>（送料込み・6〜8本・宅配・いつでも解約可）</li>
                 <li>5. 日本総合園芸 花瓶・水盤バラエティーコース <strong className="text-[#2F5B43]">2,530円</strong>（宅配便・月3回。自社配達便の地域は1,298円）</li>
               </ol>
-              <p className="text-xs text-[#6B6F6A] leading-relaxed">出典：medelu（medelu.flowers/courses）・hanameku（hanameku.jp）・bloomee（bloomeelife.com）・AND PLANTS（andplants.jp 定期便ページ）の各公式サイト（2026年10月28日確認。bloomeeの送料は10月14日、日本総合園芸は10月17日確認）。hanamekuのセルフアレンジ、medeluの北海道・東北向けLite以上には地域別の追加送料があります。</p>
+              <p className="text-sm text-[#4A4F49] leading-relaxed mb-3">送料込みで1回1,000円以下になるのはmedelu Miniだけです。bloomee お試しは花代980円ですが、送料385円を足すと1,365円になり、最初の4回の合計は5,460円です。</p>
+              <p className="text-xs text-[#6B6F6A] leading-relaxed">出典：medelu（medelu.flowers/courses）・hanameku（hanameku.jp）・bloomee（bloomeelife.com）・AND PLANTS（andplants.jp 定期便ページ）の各公式サイト（2026年10月28日確認。bloomeeの花代・送料は12月6日、日本総合園芸は10月17日確認）。hanamekuのセルフアレンジ、medeluの北海道・東北向けLite以上には地域別の追加送料があります。</p>
             </div>
             <div className="flex flex-wrap justify-center gap-4 md:gap-6">
               <div className="bg-white rounded-md px-5 py-3">
@@ -226,8 +227,8 @@ export default function CheapRankingPage() {
                 <p className="text-xl font-bold text-[#2F5B43]">2サービス</p>
               </div>
               <div className="bg-white rounded-md px-5 py-3">
-                <p className="text-xs text-[#6B6F6A] mb-1">1,000円以下</p>
-                <p className="text-xl font-bold text-[#2F5B43]">2サービス</p>
+                <p className="text-xs text-[#6B6F6A] mb-1">送料込み1,000円以下</p>
+                <p className="text-xl font-bold text-[#2F5B43]">1サービス</p>
               </div>
             </div>
           </div>

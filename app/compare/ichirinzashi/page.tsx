@@ -10,6 +10,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/compare/ichirinzashi/" },
 };
 
+// 2026-12-06: 並び順は送料込みの1回あたり総額。services.ts の cheapest.price は bloomee だけ送料別（お試し980円＋送料385円・2026-12-06 公式トップの料金画像で確認）のため、送料を足して並べる
+const SHIP_EXTRA: Record<string, number> = { bloomee: 385 };
 // 少量プラン（最安プラン）を services.ts（公式確認値）から抽出
 const smallPlans = SERVICES.map((s) => ({
   id: s.id,
@@ -23,7 +25,7 @@ const smallPlans = SERVICES.map((s) => ({
   cancellation: s.cancellation,
   servicePath: s.servicePath,
   verifiedAt: s.verifiedAt,
-})).sort((a, b) => a.price - b.price);
+})).sort((a, b) => a.price + (SHIP_EXTRA[a.id] ?? 0) - (b.price + (SHIP_EXTRA[b.id] ?? 0)));
 
 const faqItems = [
   {
@@ -68,7 +70,7 @@ const articleLd = {
   headline: "一輪挿しに合う花のサブスク比較【2026年最新】",
   description: "一輪挿しで花を楽しみたい方に向けて、少量プランのある花のサブスクを送料込みの実価格で比較しています。飾り方・花瓶の選び方も解説します。",
   datePublished: "2026-07-03T00:00:00+09:00",
-  dateModified: "2026-11-22T00:00:00+09:00",
+  dateModified: "2026-12-06T00:00:00+09:00",
   author: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com/about/" },
   publisher: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://ohana-delivery.com/compare/ichirinzashi/" },

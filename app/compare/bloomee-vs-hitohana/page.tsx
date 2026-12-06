@@ -8,7 +8,7 @@ import PageHero from "@/app/components/PageHero";
 const faqItems = [
   {
     q: "bloomeeとHitoHana、初心者にはどちらがおすすめですか？",
-    a: "手軽さを重視する場合は、bloomeeをおすすめします。ポスト投函で受け取ることができ、980円から始められます。一方、花の色やボリュームを重視する方にはHitoHanaが適しています。HitoHanaは色を選べるため、インテリアに合わせた花を受け取ることができます。",
+    a: "手軽さを重視する場合は、bloomeeをおすすめします。ポスト投函で受け取ることができ、花代980円（送料385円を含めると1回1,365円）から始められます。一方、花の色やボリュームを重視する方にはHitoHanaが適しています。HitoHanaは色を選べるため、インテリアに合わせた花を受け取ることができます。",
   },
   {
     q: "bloomeeとHitoHanaには、最低利用回数の条件がありますか？",
@@ -26,7 +26,7 @@ const faqItems = [
 
 /* ─── Comparison Items ─── */
 const comparisonItems = [
-  { item: "最安プラン", bloomee: "980円/回（お試しプラン）", hitohana: "1,320円/回（Liteサイズ）", winner: "bloomee" },
+  { item: "最安プランの表示額", bloomee: "花代980円/回（お試しプラン・送料別）", hitohana: "1,320円/回（Liteサイズ・通常便は送料なし）", winner: "" },
   { item: "送料", bloomee: "385円〜", hitohana: "無料（通常便）", winner: "hitohana" },
   { item: "総額（最安）", bloomee: "1,365円/回", hitohana: "1,320円/回", winner: "hitohana" },
   { item: "花の本数", bloomee: "4本以上（お試し）／8本以上（ベーシック）", hitohana: "4本〜（サイズによる）", winner: "hitohana" },
@@ -47,9 +47,9 @@ export default function BloomeeVsHitohanaPage() {
         {/* JSONLD_INJECTED_v1 #0 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"比較\",\"item\":\"https://ohana-delivery.com/compare/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"bloomee vs HitoHana 比較\",\"item\":\"https://ohana-delivery.com/compare/bloomee-vs-hitohana/\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"bloomee vs HitoHana 比較\",\"description\":\"bloomeeとHitoHanaの料金・評判・選び方を比較して解説しています。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-10-23T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/compare/bloomee-vs-hitohana/\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"bloomee vs HitoHana 比較\",\"description\":\"bloomeeとHitoHanaの料金・評判・選び方を比較して解説しています。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-06T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/compare/bloomee-vs-hitohana/\"}}" }} />
         {/* JSONLD_INJECTED_v1 #2 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"bloomeeとHitoHana、初心者にはどちらがおすすめですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"手軽さを重視する場合は、bloomeeをおすすめします。ポスト投函で受け取ることができ、980円から始められます。一方、花の色やボリュームを重視する方にはHitoHanaが適しています。HitoHanaは色を選べるため、インテリアに合わせた花を受け取ることができます。\"}},{\"@type\":\"Question\",\"name\":\"bloomeeとHitoHanaには、最低利用回数の条件がありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"bloomeeは最低4回の受け取りが必要で、4回未満で解約する場合は残りの回数分の料金が発生します。HitoHanaには回数の条件がなく、いつでも解約できます。試験的に始めたい方には、HitoHanaのほうが負担の少ない選択肢です。\"}},{\"@type\":\"Question\",\"name\":\"両方同時に利用することはできますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい、併用できます。それぞれ別に申し込むため、料金は両方のサービスにかかります。ただし費用が増えるため、まずはどちらか一方を試してから検討することをおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"品質保証制度はどちらにもありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい、どちらのサービスにも品質保証制度があります。bloomeeの定期便は、到着から2週間以内に連絡すれば返金または交換の対象です（公式・特定商取引法に基づく表記、2026年10月15日確認）。HitoHanaの保証条件は、お申し込み前に公式サイトにてご確認ください。\"}}]}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"bloomeeとHitoHana、初心者にはどちらがおすすめですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"手軽さを重視する場合は、bloomeeをおすすめします。ポスト投函で受け取ることができ、花代980円（送料385円を含めると1回1,365円）から始められます。一方、花の色やボリュームを重視する方にはHitoHanaが適しています。HitoHanaは色を選べるため、インテリアに合わせた花を受け取ることができます。\"}},{\"@type\":\"Question\",\"name\":\"bloomeeとHitoHanaには、最低利用回数の条件がありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"bloomeeは最低4回の受け取りが必要で、4回未満で解約する場合は残りの回数分の料金が発生します。HitoHanaには回数の条件がなく、いつでも解約できます。試験的に始めたい方には、HitoHanaのほうが負担の少ない選択肢です。\"}},{\"@type\":\"Question\",\"name\":\"両方同時に利用することはできますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい、併用できます。それぞれ別に申し込むため、料金は両方のサービスにかかります。ただし費用が増えるため、まずはどちらか一方を試してから検討することをおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"品質保証制度はどちらにもありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい、どちらのサービスにも品質保証制度があります。bloomeeの定期便は、到着から2週間以内に連絡すれば返金または交換の対象です（公式・特定商取引法に基づく表記、2026年10月15日確認）。HitoHanaの保証条件は、お申し込み前に公式サイトにてご確認ください。\"}}]}" }} />
     <div className="flex flex-col min-h-screen">
       <Header />
 
@@ -131,7 +131,7 @@ export default function BloomeeVsHitohanaPage() {
               {[
                 { title: "ポスト投函により不在時も受け取れます", text: "お試しプラン・グリーンプランはポスト投函に対応しています。日中に不在が多い方でも、帰宅後にポストから受け取ることができます。宅配便の時間指定が難しい方に適しています。" },
                 { title: "公式サイトにお届け実績が表記されています", text: "公式サイトでは「お花のお届け実績3,000万本以上（自社調べ）」と表記されています（2026年10月23日公式確認）。" },
-                { title: "花代980円から始められます", text: "お試しプランは花代980円で、始めやすい価格に設定されています。花のある暮らしをまず体験したい初心者の方に適しています。" },
+                { title: "花代980円から始められます", text: "お試しプランは花代980円で、送料385円を含めると1回1,365円です（2026年12月6日公式確認）。花のある暮らしをまず体験したい初心者の方に適しています。" },
               ].map((item, i) => (
                 <div key={i} className="bg-white rounded-md p-5 border border-[#DEDAD2]">
                   <h3 className="text-sm font-bold text-[#1F2420] mb-2">{item.title}</h3>
