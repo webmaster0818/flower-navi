@@ -180,3 +180,21 @@ export const SRC1206B = {
   chrysalTemp: "https://www.chrysal.com/ja/tips/should-you-place-flowers-warm-or-cold-water",
   chrysalFactors: "https://www.chrysal.com/ja/tips/what-factors-determine-vase-life-flowers",
 } as const;
+
+// 2026-12-06（20時の回）に開いて確認した公式ページ（guides/viburnum・hanashobu・ume・kodemari・freesia で使用）
+export const SRC1206C = {
+  afmBranch: `${AFM}022.html`,
+  flowerTinus: "https://flowr.is/collections/12549",
+  flowerCompacta: "https://flowr.is/collections/20352",
+  flowerSnowball: "https://flowr.is/collections/46817",
+  flowerLilacSnowball: "https://flowr.is/collections/47876",
+  flowerHanashobu: "https://flowr.is/collections/47913",
+  flowerHanashobuArticle: "https://flowr.is/articles/101",
+  flowerUme: "https://flowr.is/collections/40683",
+  lifftBranch: "https://lifft.jp/blogs/journal/%E5%AD%A3%E7%AF%80%E3%82%92%E6%84%9F%E3%81%98%E3%82%8B%E6%9E%9D%E3%82%82%E3%81%AE%E9%A3%BE%E3%82%8A%E6%96%B9%E3%82%AC%E3%82%A4%E3%83%89-%E9%95%B7%E6%8C%81%E3%81%A1%E3%81%95%E3%81%9B%E3%82%8B%E6%89%8B%E5%85%A5%E3%82%8C%E3%81%AE%E7%A7%98%E8%A8%A3",
+  flowerKodemari: "https://flowr.is/collections/42737",
+  flowerKodemariArticle: "https://flowr.is/articles/291",
+  flowerFreesiaYellow: "https://flowr.is/collections/41948",
+  flowerFreesiaPink: "https://flowr.is/collections/44703",
+  flowerFreesiaArticle: "https://flowr.is/articles/207",
+} as const;
