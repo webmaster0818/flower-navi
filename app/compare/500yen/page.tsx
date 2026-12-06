@@ -12,7 +12,11 @@ const sv = (id: string) => SERVICES.find((s) => s.id === id)!.cheapest.price;
 const faqItems = [
   {
     q: "本当に500円台でお花の定期便を始められますか？",
-    a: "当サイトが公式サイトで確認した範囲（2026年10月16日）では、花代が500円台の定期便は見つかりませんでした。花代・送料込みの総額とも最も安いのはmedeluのMiniコース748円（送料込み・ポスト投函）でした。花代660円だったタスハナ（+hana）の+actプランは、新規申し込みの受付を終了しています（2026年11月25日公式確認）。",
+    a: "当サイトが公式サイトで確認した範囲（2026年12月6日に4社の最安プランを再確認）では、花代が500円台の定期便は見つかりませんでした。花代・送料込みの総額とも最も安いのはmedeluのMiniコース748円（送料込み・ポスト投函）でした。花代660円だったタスハナ（+hana）の+actプランは、新規申し込みの受付を終了しています（2026年11月13日の公式のお知らせ・2026年12月6日確認）。",
+  },
+  {
+    q: "以前あった「1回500円」の花の定期便は、今も申し込めますか？",
+    a: "bloomeeの定期便は、2016年の開始時（当時の名称は「Bloomee LIFE」）に1回500円と1,000円（いずれも送料別）の2プランだったと報じられています（THE BRIDGE 2016年5月4日の記事）。2026年12月6日に公式サイトで確認した範囲では、bloomeeの最安はお試しプラン980円＋送料385円（1回1,365円）で、500円のプランは掲載されていません。500円台に最も近いのは、送料込み748円のmedelu Miniです。",
   },
   {
     q: "安い花のサブスクでも品質保証はありますか？",
@@ -24,7 +28,7 @@ const faqItems = [
   },
   {
     q: "最安プランで何本くらいの花が届きますか？",
-    a: "公式の表記では、medelu Miniが3〜4本、hanamekuライトプランが3〜4本、bloomeeお試しプランが4本以上（約18〜25cm）、タスハナ+liveが花・葉物合わせて5品目・5本以上です（2026年11月25日公式確認）。",
+    a: "公式の表記では、medelu Miniが3〜4本、hanamekuライトプランが3〜4本、bloomeeお試しプランが4本以上（約18〜25cm）、タスハナ+liveが花・葉物合わせて5品目・5本以上です（2026年12月6日公式確認）。",
   },
   {
     q: "安い花のサブスクに回数の条件はありますか？",
@@ -103,7 +107,7 @@ const rankingData = [
     minOrders: "5回以上の出荷が前提",
     quality: "当サイト未確認",
     url: "/services/tasuhana/",
-    highlight: "花代1,100円＋送料330円で1回1,430円です。5回以上の出荷を前提とした定期便です。花代660円の+actプランは新規申し込みの受付を終了しています（2026年11月25日公式確認）。",
+    highlight: "花代1,100円＋送料330円で1回1,430円です。5回以上の出荷を前提とした定期便です。花代660円の+actプランは新規申し込みの受付を終了しています（2026年11月13日の公式のお知らせ・2026年12月6日確認）。",
     color: "#6B7280",
   },
 ];
@@ -115,11 +119,11 @@ export default function FiveHundredYenPage() {
   return (
     <>
                 {/* COMPARE_ITEMLIST_v1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"花のサブスク最安プラン比較\",\"description\":\"花のサブスク最安プラン比較のサービス一覧\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"url\":\"https://ohana-delivery.com/services/medelu/\",\"name\":\"medelu（メデル）\"},{\"@type\":\"ListItem\",\"position\":2,\"url\":\"https://ohana-delivery.com/services/bloomee/\",\"name\":\"bloomee（ブルーミー）\"},{\"@type\":\"ListItem\",\"position\":3,\"url\":\"https://ohana-delivery.com/services/tasuhana/\",\"name\":\"+hana（タスハナ）\"},{\"@type\":\"ListItem\",\"position\":4,\"url\":\"https://ohana-delivery.com/services/hanameku/\",\"name\":\"hanameku（ハナメク）\"}]}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"花のサブスク最安プラン比較\",\"description\":\"花のサブスク最安プラン比較のサービス一覧\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"url\":\"https://ohana-delivery.com/services/medelu/\",\"name\":\"medelu（メデル）\"},{\"@type\":\"ListItem\",\"position\":2,\"url\":\"https://ohana-delivery.com/services/hanameku/\",\"name\":\"hanameku（ハナメク）\"},{\"@type\":\"ListItem\",\"position\":3,\"url\":\"https://ohana-delivery.com/services/bloomee/\",\"name\":\"bloomee（ブルーミー）\"},{\"@type\":\"ListItem\",\"position\":4,\"url\":\"https://ohana-delivery.com/services/tasuhana/\",\"name\":\"+hana（タスハナ）\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #0 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"比較\",\"item\":\"https://ohana-delivery.com/compare/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"500円台の花のサブスク比較\",\"item\":\"https://ohana-delivery.com/compare/500yen/\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"500円台の花のサブスク比較\",\"description\":\"花のサブスク各社の最安プランを、送料込みの総額で比較・解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-11-25T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/compare/500yen/\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"500円台の花のサブスク比較\",\"description\":\"花のサブスク各社の最安プランを、送料込みの総額で比較・解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-06T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/compare/500yen/\"}}" }} />
         {/* JSONLD_INJECTED_v1 #2 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
     <div className="flex flex-col min-h-screen">
@@ -155,11 +159,11 @@ export default function FiveHundredYenPage() {
             </p>
             <h1 className="text-2xl md:text-4xl font-bold text-[#1F2420] mb-4 leading-tight">
               お花の定期便を500円台で始められるかを検証<br className="hidden md:block" />
-                最安プランを送料込みで比較【2026年10月】
+                最安プランを送料込みで比較【2026年12月】
             </h1>
             <p className="text-sm md:text-base text-[#4A4F49] mb-8 max-w-2xl mx-auto leading-relaxed">
               まずは500円程度の安いプランで試したい方に向けて、当サイトでは
-                4サービスの最安プランを公式サイトで確認し（2026年10月14〜16日。タスハナは2026年11月25日）、送料込みの総額と回数の条件で比較しました。
+                4サービスの最安プランを公式サイトで確認し（2026年12月6日）、送料込みの総額と回数の条件で比較しました。
             </p>
             <div className="flex flex-wrap justify-center gap-4 md:gap-6">
               <div className="bg-white rounded-md px-5 py-3">
@@ -206,7 +210,7 @@ export default function FiveHundredYenPage() {
               500円台で始められるお花の定期便の有無
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
-              当サイトが公式サイトで確認した範囲（2026年10月16日）では、花代が500円台の定期便は見つかりませんでした。花代が最も安いのはmedeluのMiniコースで1回748円（税込・送料込み）です。花代660円だったタスハナ（+hana）の+actプランは、新規申し込みの受付を終了しています（2026年11月25日公式確認）。花代とは別に送料がかかるサービスもあるため、送料を含めた総額で比較することが大切です。
+              当サイトが公式サイトで確認した範囲（2026年12月6日に4社の最安プランを再確認）では、花代が500円台の定期便は見つかりませんでした。花代が最も安いのはmedeluのMiniコースで1回748円（税込・送料込み）です。花代660円だったタスハナ（+hana）の+actプランは、新規申し込みの受付を終了しています（2026年11月13日の公式のお知らせ・2026年12月6日確認）。花代とは別に送料がかかるサービスもあるため、送料を含めた総額で比較することが大切です。
             </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
               例えば、タスハナの+liveプランは花代1,100円に送料330円が毎回かかるため、1回あたりの総額は1,430円になります。一方、花代748円のmedelu Miniは送料込みなので、総額はそのまま748円です。花代だけでは、実際の支出を正確に把握できません。
@@ -304,7 +308,7 @@ export default function FiveHundredYenPage() {
             </div>
 
             <p className="text-xs text-[#6B6F6A] mt-3">
-              ※ 価格はすべて税込。medelu・hanameku・bloomeeは2026年10月14日、タスハナは2026年11月25日に各公式サイトで確認（タスハナの660円の+actプランは新規申し込みの受付を終了）。medeluは北海道・東北のLite以上に遠隔地送料が加わります（Miniは対象外）。
+              ※ 価格はすべて税込。花代・送料・本数・回数の条件は、4社とも2026年12月6日に各公式サイトで確認（タスハナの660円の+actプランは新規申し込みの受付を終了）。medeluは北海道・東北のLite以上に遠隔地送料が加わります（Miniは対象外）。
             </p>
           </div>
         </section>
@@ -556,7 +560,7 @@ export default function FiveHundredYenPage() {
               花代500円台の定期便は、確認した範囲では見つかりませんでした。送料込みの総額で最も安いのは<strong>medelu Miniコース（748円/回・送料込み）</strong>です。公式に最低利用回数の記載がなく、ポストで受け取れます。
             </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4 max-w-2xl mx-auto text-left">
-              タスハナは花代660円の+actの新規受付を終了しており、新規に申し込める<strong>+live（1,100円＋送料330円＝1,430円/回）</strong>は5回以上の出荷が前提です（2026年11月25日公式確認）。初回のみ受け取って試したい場合は、初回の解約ができない<strong>hanameku（1,210円/回）</strong>より、medeluのほうが条件は緩やかです。
+              タスハナは花代660円の+actの新規受付を終了しており、新規に申し込める<strong>+live（1,100円＋送料330円＝1,430円/回）</strong>は5回以上の出荷が前提です（2026年12月6日公式確認）。初回のみ受け取って試したい場合は、初回の解約ができない<strong>hanameku（1,210円/回）</strong>より、medeluのほうが条件は緩やかです。
             </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8 max-w-2xl mx-auto text-left">
               価格だけでなく、花の本数・品質・回数の条件の有無・配送方法などを総合的に判断することが大切です。初めての方には、回数の条件が少ないサービスから試す方法をおすすめします。
@@ -572,13 +576,13 @@ export default function FiveHundredYenPage() {
                 href="/services/hanameku"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
-                3位 hanamekuの詳細を見る
+                2位 hanamekuの詳細を見る
               </a>
               <a
                 href="/services/bloomee"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
-                4位 bloomeeの詳細を見る
+                3位 bloomeeの詳細を見る
               </a>
               <p className="mt-2 text-xs"><a href="/services/bloomee/" className="text-[#2F5B43] underline">ブルーミーの値段・料金プランと口コミの詳細 →</a></p>
             </div>
@@ -629,7 +633,7 @@ export default function FiveHundredYenPage() {
               リンク先のサービスで購入等が行われた場合、当サイトが紹介手数料を受け取ることがあります。
             </p>
             <p className="text-xs text-gray-500 mt-2">
-              掲載情報は2026年10月14〜16日に各公式サイトで確認したものです。ご利用前に、公式サイトにて最新情報をご確認ください。
+              4社の最安プランの花代・送料・本数・回数の条件は、2026年12月6日に各公式サイトで確認したものです。ご利用前に、公式サイトにて最新情報をご確認ください。
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
               <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
