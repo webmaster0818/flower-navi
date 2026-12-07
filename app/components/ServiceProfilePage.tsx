@@ -52,7 +52,8 @@ export type ServiceProfile = {
   steps: Item[];
   recommend: { yes: string[]; no: string[] };
   faq: { q: string; a: string }[];
-  cancel: { lead: string; steps: Item[]; note: string };
+  /** table は任意（2026-12-07 hananohi：旧アプリと新システムの比較表） */
+  cancel: { lead: string; table?: { columns: string[]; rows: string[][] }; steps: Item[]; note: string };
   summaryTitle: string;
   summary: string[];
   related: { href: string; label: string }[];
@@ -393,6 +394,28 @@ export default function ServiceProfilePage({ p }: { p: ServiceProfile }) {
             <div className="max-w-4xl mx-auto px-4">
               <h2 className={h2}>{p.shortName}の解約手順</h2>
               <p className="text-sm text-[#4A4F49] mb-6">{p.cancel.lead}</p>
+              {p.cancel.table && (
+                <div className="overflow-x-auto mb-6">
+                  <table className="w-full text-sm border-collapse bg-white rounded-md overflow-hidden">
+                    <thead>
+                      <tr className="bg-[#2F5B43] text-white">
+                        {p.cancel.table.columns.map((c, i) => (
+                          <th key={i} className="px-4 py-3 font-medium text-left">{c}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="text-[#4A4F49]">
+                      {p.cancel.table.rows.map((r, i) => (
+                        <tr key={i} className={`border-b border-[#DEDAD2] ${i % 2 === 1 ? "bg-[#F6F4EF]" : ""}`}>
+                          {r.map((c, j) => (
+                            <td key={j} className={`px-4 py-3 ${j === 0 ? "font-bold text-[#1F2420]" : ""}`}>{c}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
               <div className="bg-white rounded-md p-6 md:p-8">
                 {p.cancel.steps.map((s, i) => (
                   <div key={i} className="flex gap-4 items-start mb-4">
