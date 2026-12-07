@@ -70,7 +70,7 @@ const articleLd = {
   headline: "一輪挿しに合う花のサブスク比較【2026年最新】",
   description: "一輪挿しで花を楽しみたい方に向けて、少量プランのある花のサブスクを送料込みの実価格で比較しています。飾り方・花瓶の選び方も解説します。",
   datePublished: "2026-07-03T00:00:00+09:00",
-  dateModified: "2026-12-06T00:00:00+09:00",
+  dateModified: "2026-12-07T00:00:00+09:00",
   author: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com/about/" },
   publisher: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://ohana-delivery.com/compare/ichirinzashi/" },
@@ -243,7 +243,7 @@ export default function IchirinzashiPage() {
                 {[
                   { num: "1", title: "1本ずつ分けて生活動線上に置きます", text: "3〜4本届いた場合は、玄関・デスク・洗面所・寝室など、毎日目に入る場所に1本ずつ飾ります。ボリュームで見せる飾り方と異なり、一輪挿しは目に入る回数によって満足度が左右されます。" },
                   { num: "2", title: "花瓶は口径2〜3cm・高さ10〜20cmを基本とします", text: "口が狭い花瓶であれば、1本でも自立して見栄えよく飾れます。サブスクの花は茎が短めのことが多いため、背の低い花瓶が合わせやすい傾向があります。ガラス製は水の濁りが見えて交換の時期がわかりやすく、初心者の方に適しています。詳しくは花瓶の選び方ガイドをご覧ください。" },
-                  { num: "3", title: "毎日の水替えと切り戻しで長持ちさせます", text: "一輪挿しは水量が少なく雑菌が繁殖しやすいため、水替えは毎日行うことが基本です。あわせて2〜3日に1回、茎の先を斜めに1cm切り戻すと吸水が回復します。束のまま大きな花瓶に入れるより、1本ずつのほうが管理しやすく長持ちしやすい点も一輪挿しの利点です。" },
+                  { num: "3", title: "毎日の水替えと切り戻しで長持ちさせます", text: "日比谷花壇は、花瓶の水はできるだけ毎日取り換え、2〜3日に一度は水切りをして切り口を新しくするよう案内しています。hanamekuは、毎日の水換えの際に茎の先を1〜2cmくらいカットすると水の吸い上げがよくなるとしています（いずれも2026年12月7日公式確認）。束のまま大きな花瓶に入れるより、1本ずつのほうが管理しやすく長持ちしやすい点も一輪挿しの利点です。" },
                 ].map((item, i) => (
                   <div key={i} className="bg-[#F6F4EF] rounded-md p-5 border border-[#DEDAD2]">
                     <div className="flex items-start gap-3">
