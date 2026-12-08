@@ -12,7 +12,10 @@ type HeroPhoto = { src: string; alt: string; orientation: string };
 // ファーストビューで切り替える写真（吊り鉢の部屋 → 花瓶の花 → 窓辺の植物 → 花瓶の花 → 植物の棚）
 const FV_PHOTOS = [0, 6, 2, 7, 3].map((i) => (heroPhotos as HeroPhoto[])[i]).filter(Boolean);
 const STRIP_PHOTOS = heroPhotos as HeroPhoto[];
-const COMPARE_ROWS = [...SERVICES].sort((a, b) => a.cheapest.price - b.cheapest.price);
+/** 比較表の並びは送料込みの1回あたり総額（2026-12-08：bloomee お試しの送料385円を公式トップの料金画像で確認） */
+const EXTRA_SHIPPING: Record<string, number> = { bloomee: 385 };
+const totalPrice = (s: (typeof SERVICES)[number]) => s.cheapest.price + (EXTRA_SHIPPING[s.id] ?? 0);
+const COMPARE_ROWS = [...SERVICES].sort((a, b) => totalPrice(a) - totalPrice(b));
 const shortName = (n: string) => n.replace(/（.*）/, "");
 
 /* ─── Diagnosis Logic ─── */
@@ -414,7 +417,7 @@ export default function HomeClient() {
               ))}
             </div>
             <p className="text-xs text-[#6B6F6A] mt-4">
-              ※ 料金はmedelu・bloomee・hanamekuが2026年11月23日、AND PLANTSが10月30日に各社の公式サイトで確認した表示額です。回数の条件は2026年10月14日〜17日に確認した表記です。詳しくは下の比較表をご覧ください。
+              ※ 料金はmedelu・hanamekuが2026年11月23日、bloomeeが12月8日、AND PLANTSが10月30日に各社の公式サイトで確認した表示額です。回数の条件は2026年10月14日〜17日に確認した表記です。詳しくは下の比較表をご覧ください。
             </p>
           </div>
         </section>
@@ -436,7 +439,7 @@ export default function HomeClient() {
                 <thead>
                   <tr>
                     <th className="rounded-tl-2xl">サービス</th>
-                    <th>最安料金</th>
+                    <th>最安料金（送料込み）</th>
                     <th>送料</th>
                     <th>届き方</th>
                     <th>花の本数</th>
@@ -444,16 +447,19 @@ export default function HomeClient() {
                     <th className="rounded-tr-2xl">解約条件</th>
                   </tr>
                 </thead>
-                {/* 単一データソース(services.ts)から生成。価格はすべて公式確認(2026-06-27) */}
+                {/* 単一データソース(services.ts)から生成。並びと料金欄は送料込みの1回あたり総額 */}
                 <tbody>
                   {COMPARE_ROWS.map((s) => (
                     <tr key={s.id}>
                       <td className="font-medium text-[#1F2420]"><a href={s.servicePath} className="underline decoration-[#DEDAD2] underline-offset-4 hover:text-[#B0694F]">{shortName(s.name)}</a></td>
                       <td className={s.cheapest.price === COMPARE_ROWS[0].cheapest.price ? "text-[#B0694F] font-medium" : ""}>
-                        {s.cheapest.price.toLocaleString("ja-JP")}円/回
+                        {totalPrice(s).toLocaleString("ja-JP")}円/回
+                        {EXTRA_SHIPPING[s.id] ? (
+                          <span className="block text-xs text-[#6B6F6A]">花代{s.cheapest.price.toLocaleString("ja-JP")}円＋送料{EXTRA_SHIPPING[s.id].toLocaleString("ja-JP")}円</span>
+                        ) : null}
                       </td>
                       <td className={s.shippingIncluded ? "text-[#6E8B76] font-medium" : ""}>
-                        {s.shippingIncluded ? "込み" : (s.shippingShort ?? "別途")}
+                        {s.shippingIncluded ? "込み" : EXTRA_SHIPPING[s.id] ? `${EXTRA_SHIPPING[s.id]}円（左の料金に含む）` : (s.shippingShort ?? "別途")}
                       </td>
                       <td>{s.cheapest.postDelivery ? "ポスト投函" : "宅配/手渡し"}</td>
                       <td>{s.cheapest.flowers}</td>
@@ -468,7 +474,7 @@ export default function HomeClient() {
             </div>
 
             <p className="text-sm text-[#6B6F6A] mt-6 text-center">
-              ※ 料金はmedelu・bloomee・hanamekuが2026年11月23日、AND PLANTSが10月30日に、お届け頻度・解約条件は2026年10月14日〜17日に各社の公式サイトで確認した表示額・表記です（AND PLANTSは公式ページに税込・税抜の明記がありません）。ご利用前に、公式サイトにて最新の情報をご確認ください。
+              ※ 比較表は、送料込みの1回あたりの総額が安い順です。bloomeeは花代と送料を足した額です（花代・送料は2026年12月8日に公式サイトの料金表示で確認）。料金はmedelu・hanamekuが2026年11月23日、AND PLANTSが10月30日に、お届け頻度・解約条件は2026年10月14日〜17日に各社の公式サイトで確認した表示額・表記です（AND PLANTSは公式ページに税込・税抜の明記がありません）。ご利用前に、公式サイトにて最新の情報をご確認ください。
             </p>
           </div>
         </section>

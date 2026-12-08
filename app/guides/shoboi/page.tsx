@@ -20,7 +20,7 @@ const faqItems = [
   },
   {
     q: "ボリュームに満足できるおすすめのサービスはどれですか？",
-    a: "ボリュームを重視する場合はAND PLANTS（6〜8本（2026年10月17日公式確認）、送料無料）、価格を重視する場合はmedelu（748円〜、送料無料）、鮮度を重視する場合はLIFFT（提携農園から直送（2026年10月17日公式確認）、スタンダード3,300円/月・本州の一部地域ではライト1,480円/回（2026年10月21日公式確認））をおすすめします。AND PLANTSは到着後1日以内の連絡で無料交換、medeluは到着当日中の写真送付で返金（交換なし）と案内しています（2026年10月30日公式確認）。LIFFTの定期便ページには品質保証の記載はありません（2026年10月30日確認）。",
+    a: "ボリュームを重視する場合はAND PLANTS（6〜8本（2026年10月17日公式確認）、送料無料）、価格を重視する場合はmedelu（748円〜、送料無料）、鮮度を重視する場合はLIFFT（提携農園から直送（2026年10月17日公式確認）、スタンダード3,300円/月・ライト1,480円/回（2026年10月21日公式確認。配送は本州が対象で、中国・四国地方は公式内で記載が異なります＝2026年12月8日確認））をおすすめします。AND PLANTSは到着後1日以内の連絡で無料交換、medeluは到着当日中の写真送付で返金（交換なし）と案内しています（2026年10月30日公式確認）。LIFFTの定期便ページには品質保証の記載はありません（2026年10月30日確認）。",
   },
   {
     q: "品質保証制度とは何ですか？",
@@ -28,7 +28,11 @@ const faqItems = [
   },
   {
     q: "花のサブスクをやめた人が多いのはなぜですか？",
-    a: "やめた理由を集計した公的なデータは見当たらないため、当サイトでは理由の割合は示していません。届く本数は料金によって異なるため（例：medelu Mini 3〜4本、AND PLANTSスタンダード 6〜8本、2026年10月30日公式確認）、事前にプラン内容を確認し、お手入れ方法を理解したうえで始めることをおすすめします。事前にプラン内容を確認し、お手入れ方法を理解したうえで始めると、継続しやすくなります。",
+    a: "やめた理由を集計した公的なデータは見当たらないため、当サイトでは理由の割合は示していません。届く本数は料金によって異なるため（例：medelu Mini 3〜4本、AND PLANTSスタンダード 6〜8本、2026年10月30日公式確認）、事前にプラン内容を確認し、お手入れ方法を理解したうえで始めると、継続しやすくなります。",
+  },
+  {
+    q: "花のサブスクに月いくらまでなら払えるという人が多いですか？",
+    a: "農林水産省の委託調査（令和2年度・2020年10〜11月のインターネット調査、1年以内に切り花を買った922人）では、花のサブスクに支払える上限の月額は「1,000円」が18.3%で最も多く、次いで「3,000円」が14.9%でした。当サイト掲載サービスの最安はmedelu Miniの748円/回（送料込み）で、隔週に届くと月2回で約1,496円です。月1,000円を目安にする場合は、1回あたりの料金だけでなく、届く頻度を掛けた月額で比べてください。",
   },
 ];
 
@@ -41,15 +45,15 @@ export default function ShoboboiGuidePage() {
         {/* JSONLD_INJECTED_v1 #0 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ガイド\",\"item\":\"https://ohana-delivery.com/guides/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"花のサブスクが「しょぼい」と言われる理由\",\"item\":\"https://ohana-delivery.com/guides/shoboi/\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"花のサブスクが「しょぼい」と言われる理由\",\"description\":\"花のサブスクが「しょぼい」と言われる理由について、料金・評判・選び方を解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-11-28T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/shoboi/\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"花のサブスクが「しょぼい」と言われる理由\",\"description\":\"花のサブスクが「しょぼい」と言われる理由について、料金・評判・選び方を解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-08T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/shoboi/\"}}" }} />
         {/* JSONLD_INJECTED_v1 #2 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"花のサブスクは本当にしょぼいのですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"「しょぼい」と感じるかどうかは、選ぶプランによって大きく異なります。当サイト掲載サービスでは、medeluのMini（748円）が3〜4本、bloomeeのお試しプラン（980円＋送料385円）が4本以上、AND PLANTSのスタンダード（1,980円）が6〜8本、ラージ（4,980円）が14〜18本です（bloomee・AND PLANTSは2026年10月24日、medeluは10月23日公式確認）。品質保証制度の有無もあわせて確認することをおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"届いた花がすぐ枯れてしまいます。対処法はありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"花が届いたら、すぐに水切り（水中で茎を斜めに切ること）を行い、切り花延命剤を入れた新しい水に生けてください。夏場はこまめな水替え（毎日が理想です）が必要です。また、直射日光やエアコンの風が直接当たる場所を避けることで、花が傷みにくくなります。夏季はクール便を選べるサービス（AND PLANTSはクール便オプション1回550円、2026年10月30日公式確認）を利用する方法もあります。\"}},{\"@type\":\"Question\",\"name\":\"ボリュームに満足できるおすすめのサービスはどれですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ボリュームを重視する場合はAND PLANTS（6〜8本（2026年10月17日公式確認）、送料無料）、価格を重視する場合はmedelu（748円〜、送料無料）、鮮度を重視する場合はLIFFT（提携農園から直送（2026年10月17日公式確認）、スタンダード3,300円/月・本州の一部地域ではライト1,480円/回（2026年10月21日公式確認））をおすすめします。AND PLANTSは到着後1日以内の連絡で無料交換、medeluは到着当日中の写真送付で返金（交換なし）と案内しています（2026年10月30日公式確認）。LIFFTの定期便ページには品質保証の記載はありません（2026年10月30日確認）。\"}},{\"@type\":\"Question\",\"name\":\"品質保証制度とは何ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"届いた花が傷んでいた場合に、無料で再送または返金を受けられる制度です。bloomee、medelu、AND PLANTSなど主要サービスの多くが導入しています。申請の方法と期限はサービスごとに異なります。AND PLANTSの定期便は、到着後1日以内に連絡すると無料で交換します（2026年10月28日公式確認）。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクをやめた人が多いのはなぜですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"やめた理由を集計した公的なデータは見当たらないため、当サイトでは理由の割合は示していません。届く本数は料金によって異なるため（例：medelu Mini 3〜4本、AND PLANTSスタンダード 6〜8本、2026年10月30日公式確認）、事前にプラン内容を確認し、お手入れ方法を理解したうえで始めることをおすすめします。事前にプラン内容を確認し、お手入れ方法を理解したうえで始めると、継続しやすくなります。\"}}]}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"花のサブスクは本当にしょぼいのですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"「しょぼい」と感じるかどうかは、選ぶプランによって大きく異なります。当サイト掲載サービスでは、medeluのMini（748円）が3〜4本、bloomeeのお試しプラン（980円＋送料385円）が4本以上、AND PLANTSのスタンダード（1,980円）が6〜8本、ラージ（4,980円）が14〜18本です（bloomee・AND PLANTSは2026年10月24日、medeluは10月23日公式確認）。品質保証制度の有無もあわせて確認することをおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"届いた花がすぐ枯れてしまいます。対処法はありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"花が届いたら、すぐに水切り（水中で茎を斜めに切ること）を行い、切り花延命剤を入れた新しい水に生けてください。夏場はこまめな水替え（毎日が理想です）が必要です。また、直射日光やエアコンの風が直接当たる場所を避けることで、花が傷みにくくなります。夏季はクール便を選べるサービス（AND PLANTSはクール便オプション1回550円、2026年10月30日公式確認）を利用する方法もあります。\"}},{\"@type\":\"Question\",\"name\":\"ボリュームに満足できるおすすめのサービスはどれですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ボリュームを重視する場合はAND PLANTS（6〜8本（2026年10月17日公式確認）、送料無料）、価格を重視する場合はmedelu（748円〜、送料無料）、鮮度を重視する場合はLIFFT（提携農園から直送（2026年10月17日公式確認）、スタンダード3,300円/月・ライト1,480円/回（2026年10月21日公式確認。配送は本州が対象で、中国・四国地方は公式内で記載が異なります＝2026年12月8日確認））をおすすめします。AND PLANTSは到着後1日以内の連絡で無料交換、medeluは到着当日中の写真送付で返金（交換なし）と案内しています（2026年10月30日公式確認）。LIFFTの定期便ページには品質保証の記載はありません（2026年10月30日確認）。\"}},{\"@type\":\"Question\",\"name\":\"品質保証制度とは何ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"届いた花が傷んでいた場合に、無料で再送または返金を受けられる制度です。bloomee、medelu、AND PLANTSなど主要サービスの多くが導入しています。申請の方法と期限はサービスごとに異なります。AND PLANTSの定期便は、到着後1日以内に連絡すると無料で交換します（2026年10月28日公式確認）。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクをやめた人が多いのはなぜですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"やめた理由を集計した公的なデータは見当たらないため、当サイトでは理由の割合は示していません。届く本数は料金によって異なるため（例：medelu Mini 3〜4本、AND PLANTSスタンダード 6〜8本、2026年10月30日公式確認）、事前にプラン内容を確認し、お手入れ方法を理解したうえで始めると、継続しやすくなります。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクに月いくらまでなら払えるという人が多いですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"農林水産省の委託調査（令和2年度・2020年10〜11月のインターネット調査、1年以内に切り花を買った922人）では、花のサブスクに支払える上限の月額は「1,000円」が18.3%で最も多く、次いで「3,000円」が14.9%でした。当サイト掲載サービスの最安はmedelu Miniの748円/回（送料込み）で、隔週に届くと月2回で約1,496円です。月1,000円を目安にする場合は、1回あたりの料金だけでなく、届く頻度を掛けた月額で比べてください。\"}}]}" }} />
     <div className="flex flex-col min-h-screen">
       <Header />
 
       {/* ─── Head (SEO) ─── */}
-      <title>花のサブスクは「しょぼい」「ひどい」のか｜実際に届く花の内容を検証【2026年】</title>
-      <meta name="description" content="花のサブスクが「しょぼい」「ひどい」と言われる理由を検証しました。当サイトでは、実際に届く花の品質や本数、サービスごとの違いを解説し、プランの選び方をご紹介します。" />
+      <title>花のサブスクは「しょぼい」「ひどい」？届く本数と送料込み料金を検証【2026年】</title>
+      <meta name="description" content="花のサブスクが「しょぼい」と感じやすいのは1回1,000円前後の最安プラン（3〜5本程度）。送料込みの料金と届く本数を5サービスで比べ、農林水産省の調査で見る予算の目安と、不満が生じる原因・選び方を解説します。" />
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}
@@ -81,12 +85,24 @@ export default function ShoboboiGuidePage() {
             </p>
             <h1 className="text-2xl md:text-4xl font-bold text-[#1F2420] mb-4 leading-tight">
               花のサブスクは「しょぼい」「ひどい」のか<br className="hidden md:block" />
-              実際に届く花の内容を検証【2026年】
+              届く本数と送料込み料金を検証【2026年】
             </h1>
             <p className="text-sm md:text-base text-[#4A4F49] mb-3 max-w-2xl mx-auto leading-relaxed">
               当サイトでは、花のサブスク（お花の定期便）が「しょぼい」「ひどい」と評価される背景を整理し、
               プランを選ぶ際の確認事項を解説します。
             </p>
+            <div className="bg-white rounded-md p-5 my-5 text-left border border-[#DEDAD2]">
+              <p className="text-sm md:text-base font-bold text-[#1F2420] mb-2">「しょぼい」と感じやすいのは、1回1,000円前後の最安プランです</p>
+              <p className="text-sm text-[#4A4F49] leading-relaxed mb-3">最安クラスで届くのは3〜5本程度で、花屋の花束と同じボリュームを想定すると少なく感じます。送料込みの1回あたりの料金と本数の目安は、次のとおりです。</p>
+              <ul className="text-sm text-[#4A4F49] space-y-1 mb-3">
+                <li>medelu Mini：748円（送料込み）・3〜4本</li>
+                <li>bloomee お試し：1,365円（花代980円＋送料385円）・4本以上</li>
+                <li>タスハナ +live：1,430円（1,100円＋送料330円）・5本以上</li>
+                <li>AND PLANTS Standard：1,980円（送料込み）・6〜8本</li>
+                <li>LIFFT スタンダード：3,300円/月（送料込み）・9本前後</li>
+              </ul>
+              <p className="text-xs text-[#6B6F6A] leading-relaxed">bloomeeの花代・送料は2026年12月8日、タスハナは11月25日、medelu・AND PLANTS・LIFFTの本数は10月17日に各公式サイトで確認しました。本数を増やしたい場合は、medelu Lite（1,330円・5〜6本）やAND PLANTSなど1つ上の価格帯が目安です。</p>
+            </div>
             <p className="text-sm text-[#4A4F49] mb-8 max-w-2xl mx-auto leading-relaxed">
               このページは不満が生じる原因の検証です。お花の定期便を送料込みの料金・本数・回数の条件で並べた比較は
               <a href="/" className="text-[#2F5B43] underline font-bold">お花の定期便おすすめ5社の比較</a>にまとめています。
@@ -120,6 +136,15 @@ export default function ShoboboiGuidePage() {
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-6">
               「しょぼい」「ひどい」と感じる理由として、<strong>事前の期待とのギャップ</strong>が考えられます。満足度を比べた公的なデータは見当たらないため、当サイトでは割合は示していません。
             </p>
+            <div className="bg-[#F6F4EF] rounded-md p-5 mb-6">
+              <h3 className="text-base font-bold text-[#1F2420] mb-2">公的調査で見る予算と頻度の目安</h3>
+              <p className="text-sm text-[#4A4F49] leading-relaxed">
+                農林水産省の委託調査（令和2年度。2020年10〜11月に、1年以内に切り花を買った922人へのインターネット調査）では、花のサブスクに支払える上限の月額は「1,000円」が18.3%で最も多く、次いで「3,000円」が14.9%でした。
+                利用してみたい形は「月1回・店舗で受け取る」が31.8%、「月2回・自宅に届く」が28.1%で、「毎週・自宅に届く」は10.8%でした。
+                月1,000円の予算では、送料込み748円のmedelu Miniでも隔週に届くと月約1,496円になります。予算に合わせて本数の少ないプランを選ぶと「しょぼい」と感じやすいため、1回の料金ではなく、頻度を掛けた月額と本数をあわせて決めることをおすすめします。
+                出典：<a href="https://www.maff.go.jp/j/seisan/kaki/flower/f_R2itaku/attach/pdf/R2itaku-22.pdf" target="_blank" rel="noopener noreferrer" className="text-[#2F5B43] underline">農林水産省「サブスクニーズ調査結果（調査F）」（PDF）</a>
+              </p>
+            </div>
 
             <div className="space-y-4">
               <div className="bg-[#FFF8F0] rounded-md p-5 border border-[#F0E0D0]">
@@ -247,7 +272,7 @@ export default function ShoboboiGuidePage() {
                   </tr>
                   <tr>
                     <td className="font-medium text-[#1F2420]">LIFFT</td>
-                    <td>スタンダードプラン 3,300円/月（月1回）（2026年10月17日公式確認）。ライト1,480円/回（送料込み・2週間または4週間に1回・5本以上・本州の一部地域のみ）（2026年10月21日公式確認）</td>
+                    <td>スタンダードプラン 3,300円/月（月1回）（2026年10月17日公式確認）。ライト1,480円/回（送料込み・2週間または4週間に1回・5本以上（2026年10月21日公式確認）。配送地域は公式FAQでは本州・四国地方のみ（2026年12月8日確認）、商品ページでは山口・広島・島根・鳥取・岡山の5県を除く本州（10月27日確認）と記載が異なり、北海道・沖縄県・九州地方・離島へは届きません）</td>
                     <td>9本前後（2026年10月17日公式確認）</td>
                     <td>無料</td>
                     <td className="font-bold text-[#2F5B43]">約367円</td>
@@ -454,7 +479,7 @@ export default function ShoboboiGuidePage() {
               花のサブスクが「しょぼい」と感じられる主な原因は、<strong>プラン選びのミスマッチ</strong>です。届く本数はプランによって異なるため、本数の目安を確認してからプランを選ぶことをおすすめします。
             </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8 max-w-2xl mx-auto text-left">
-              価格を重視する場合は<strong>medelu</strong>（748円〜・送料無料）、本数を重視する場合は<strong>AND PLANTS</strong>（1,980円〜・送料無料）、鮮度を重視する場合は<strong>LIFFT</strong>（スタンダード3,300円/月・本州の一部地域ではライト1,480円/回（2026年10月21日公式確認）、提携農園から直送（2026年10月17日公式確認））をおすすめします。品質保証制度を活用し、季節ごとの花の変化を楽しむことで、花のサブスクを日々の暮らしに取り入れやすくなります。
+              価格を重視する場合は<strong>medelu</strong>（748円〜・送料無料）、本数を重視する場合は<strong>AND PLANTS</strong>（1,980円〜・送料無料）、鮮度を重視する場合は<strong>LIFFT</strong>（スタンダード3,300円/月・ライト1,480円/回（2026年10月21日公式確認。配送は本州が対象で、中国・四国地方は公式内で記載が異なります＝2026年12月8日確認）、提携農園から直送（2026年10月17日公式確認））をおすすめします。品質保証制度を活用し、季節ごとの花の変化を楽しむことで、花のサブスクを日々の暮らしに取り入れやすくなります。
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a
