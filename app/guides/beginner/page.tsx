@@ -12,7 +12,7 @@ const faqItems = [
   },
   {
     q: "花のサブスクはどのくらいの頻度で届きますか？",
-    a: "サービスやプランによって異なりますが、一般的には毎週・隔週（2週間に1回）・月1回から選べます。初めての方には隔週をおすすめします。届いたお花が枯れる頃に次のお花が届く周期となるため、負担なく続けやすい頻度です。",
+    a: "サービスやプランによって異なりますが、一般的には毎週・隔週（2週間に1回）・月1回から選べます。初めての方には隔週をおすすめします。",
   },
   {
     q: "届いたお花はどのくらい持ちますか？",
@@ -60,7 +60,7 @@ const stepData = [
   {
     step: 4,
     title: "次回のお届けを待つ",
-    description: "お花が枯れる頃に次のお届けがあります。スキップ機能があるサービスであれば、旅行や外出で不在の週はお届けを休止できます。ご自身の予定に合わせて続けられます。",
+    description: "選んだ配送頻度で次のお花が届きます。スキップ機能があるサービスであれば、旅行や外出で不在の週はお届けを休止できます。ご自身の予定に合わせて続けられます。",
   },
 ];
 
@@ -76,7 +76,7 @@ const checkPoints = [
   },
   {
     title: "配送頻度（毎週・隔週・月1回）",
-    detail: "初めての方には隔週（2週間に1回）をおすすめします。毎週の場合は前回の花がまだ飾られているうちに次の花が届くことがあり、月1回の場合はお花がない期間が長くなります。隔週であれば、前の花が枯れる頃に次の花が届きます。",
+    detail: "初めての方には隔週（2週間に1回）をおすすめします。毎週の場合は前回の花がまだ飾られているうちに次の花が届くことがあり、月1回の場合はお花がない期間が長くなります。",
   },
   {
     title: "解約条件（最低受取回数の有無）",
@@ -125,9 +125,9 @@ export default function BeginnerGuidePage() {
         {/* JSONLD_INJECTED_v1 #0 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ガイド\",\"item\":\"https://ohana-delivery.com/guides/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"初心者向け 花のサブスクの選び方\",\"item\":\"https://ohana-delivery.com/guides/beginner/\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"初心者向け 花のサブスクの選び方\",\"description\":\"初心者向けに花のサブスクの選び方を解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-08T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/beginner/\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"初心者向け 花のサブスクの選び方\",\"description\":\"初心者向けに花のサブスクの選び方を解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-09T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/beginner/\"}}" }} />
         {/* JSONLD_INJECTED_v1 #2 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"花のサブスクは月額いくらから始められますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"当サイト掲載サービスのうち最も安いのはmedelu（メデル）のMiniプランで、1回748円（送料込み）から始められます。隔週配送の場合、月額は約1,496円です。bloomeeのお試しプランは980円＋送料385円で、1回あたり1,365円です。まずは1,000円前後のプランから試すことをおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクはどのくらいの頻度で届きますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"サービスやプランによって異なりますが、一般的には毎週・隔週（2週間に1回）・月1回から選べます。初めての方には隔週をおすすめします。届いたお花が枯れる頃に次のお花が届く周期となるため、負担なく続けやすい頻度です。\"}},{\"@type\":\"Question\",\"name\":\"届いたお花はどのくらい持ちますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"季節やお花の種類、手入れによって異なります。hanamekuの公式コラムでは、切り花の日持ちの目安を、春・秋は1週間〜10日、暑さが厳しい夏は3〜5日、冬は10日〜2週間程度としています（2026年12月8日確認）。こまめに水替えをし、茎を斜めにカットする「水切り」を行うことで、より長持ちさせることができます。\"}},{\"@type\":\"Question\",\"name\":\"花瓶を持っていないのですが大丈夫ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"花瓶がなくても問題ありません。コップやグラス、空き瓶、マグカップなど、水を入れられる容器であれば代用できます。ダイソー公式ネットストアでは、ガラス花瓶を110円（税込）から販売しています（2026年10月26日公式確認）。サブスクで届くお花は3〜5本程度の小ぶりなブーケが多いため、大きな花瓶は必要ありません。\"}},{\"@type\":\"Question\",\"name\":\"ポスト投函と宅配便の違いは何ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ポスト投函は、不在でも受け取れる点が利点です。専用の箱に入ってポストに届くため、受け取りの時間を気にする必要がありません。一方、宅配便は手渡しのため在宅が必要ですが、花が箱の中で潰れにくく、よい状態で届きやすいという利点があります。初めての方には、手軽なポスト投函をおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"届いたお花が傷んでいた場合はどうすればいいですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"品質保証制度があるサービスであれば、返金・交換などの対応を受けられます。bloomeeの定期便は、到着から2週間以内の連絡で返金・交換の対象です（公式・特定商取引法に基づく表記）。medeluやhanamekuにも品質保証があります。届いた直後に写真を撮っておくと、問い合わせを円滑に進められます。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクは途中で解約できますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"多くのサービスで解約可能です。ただし、サービスによって条件が異なります。medeluは最低受取回数の設定がなく、いつでも解約できます。hanamekuは最低回数の記載はありませんが、初回（定期1回目）の解約は受け付けていません。bloomeeは最低4回の受け取りが条件で、4回未満で解約すると残り回数分の料金が発生します。継続できるか不安な方には、最低受取回数の設定がないサービスから始めることをおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクでお花の種類は選べますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"基本的に、お花の種類はおまかせです。花屋やフローリストが季節のお花を選んで届けるため、ご自身では選ばないお花に触れる機会になります。これは花のサブスクの特長の一つです。色味の好み（暖色系・寒色系など）を指定できるサービスもあります。\"}}]}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"花のサブスクは月額いくらから始められますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"当サイト掲載サービスのうち最も安いのはmedelu（メデル）のMiniプランで、1回748円（送料込み）から始められます。隔週配送の場合、月額は約1,496円です。bloomeeのお試しプランは980円＋送料385円で、1回あたり1,365円です。まずは1,000円前後のプランから試すことをおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクはどのくらいの頻度で届きますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"サービスやプランによって異なりますが、一般的には毎週・隔週（2週間に1回）・月1回から選べます。初めての方には隔週をおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"届いたお花はどのくらい持ちますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"季節やお花の種類、手入れによって異なります。hanamekuの公式コラムでは、切り花の日持ちの目安を、春・秋は1週間〜10日、暑さが厳しい夏は3〜5日、冬は10日〜2週間程度としています（2026年12月8日確認）。こまめに水替えをし、茎を斜めにカットする「水切り」を行うことで、より長持ちさせることができます。\"}},{\"@type\":\"Question\",\"name\":\"花瓶を持っていないのですが大丈夫ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"花瓶がなくても問題ありません。コップやグラス、空き瓶、マグカップなど、水を入れられる容器であれば代用できます。ダイソー公式ネットストアでは、ガラス花瓶を110円（税込）から販売しています（2026年10月26日公式確認）。サブスクで届くお花は3〜5本程度の小ぶりなブーケが多いため、大きな花瓶は必要ありません。\"}},{\"@type\":\"Question\",\"name\":\"ポスト投函と宅配便の違いは何ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ポスト投函は、不在でも受け取れる点が利点です。専用の箱に入ってポストに届くため、受け取りの時間を気にする必要がありません。一方、宅配便は手渡しのため在宅が必要ですが、花が箱の中で潰れにくく、よい状態で届きやすいという利点があります。初めての方には、手軽なポスト投函をおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"届いたお花が傷んでいた場合はどうすればいいですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"品質保証制度があるサービスであれば、返金・交換などの対応を受けられます。bloomeeの定期便は、到着から2週間以内の連絡で返金・交換の対象です（公式・特定商取引法に基づく表記）。medeluやhanamekuにも品質保証があります。届いた直後に写真を撮っておくと、問い合わせを円滑に進められます。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクは途中で解約できますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"多くのサービスで解約可能です。ただし、サービスによって条件が異なります。medeluは最低受取回数の設定がなく、いつでも解約できます。hanamekuは最低回数の記載はありませんが、初回（定期1回目）の解約は受け付けていません。bloomeeは最低4回の受け取りが条件で、4回未満で解約すると残り回数分の料金が発生します。継続できるか不安な方には、最低受取回数の設定がないサービスから始めることをおすすめします。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクでお花の種類は選べますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"基本的に、お花の種類はおまかせです。花屋やフローリストが季節のお花を選んで届けるため、ご自身では選ばないお花に触れる機会になります。これは花のサブスクの特長の一つです。色味の好み（暖色系・寒色系など）を指定できるサービスもあります。\"}}]}" }} />
     <div className="flex flex-col min-h-screen">
       <Header />
 
@@ -472,7 +472,7 @@ export default function BeginnerGuidePage() {
               <div className="p-5">
                 <p className="text-sm text-[#4A4F49] leading-relaxed mb-5">
                   medeluは送料無料で最低受取回数の設定がなく、気軽に始めやすい花のサブスクです。
-                  Miniプランは1回748円で、業界でも低い価格水準です。生産者と市場から直接仕入れた花を届けると案内しています（2026年10月21日公式確認）。
+                  Miniプランは1回748円（送料込み）で、当サイトで比較しているサービスの中で最も安い料金です。生産者と市場から直接仕入れた花を届けると案内しています（2026年10月21日公式確認）。
                   費用を抑えて試したい方や、合わない場合にすぐ解約したい方に適しています。
                 </p>
 
@@ -517,7 +517,7 @@ export default function BeginnerGuidePage() {
                 <div className="bg-[#EDF1EC] rounded-lg p-4 mb-5">
                   <p className="text-sm font-bold text-[#2F5B43] mb-2">初めての方におすすめする理由</p>
                   <ul className="text-sm text-[#4A4F49] space-y-1.5">
-                    <li>・ 業界でも低い価格水準の748円/回（送料無料）で始められる</li>
+                    <li>・ 当サイトで比較しているサービスで最も安い748円/回（送料無料）で始められる</li>
                     <li>・ 最低受取回数の設定がなく、いつでも解約可能</li>
                     <li>・ 送料無料のため、表示価格と支払総額が一致しわかりやすい</li>
                     <li>・ 生産者と市場から直接仕入れた花が届く（2026年10月21日公式確認）</li>
