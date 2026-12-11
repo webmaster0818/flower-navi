@@ -31,6 +31,10 @@ const faqItems = [
     a: "最低回数の記載はありませんが、公式FAQに「定期1回目（初回）の解約は受け付けておりません」と明記されています。2回目以降はマイページから手続きできます。締切は、公式FAQ・ご利用ガイド・セルフアレンジプランのページでは「お届け予定日の10日前まで」、ライトプランの商品ページでは「お届け予定日の9日前まで解約可能」と記載されています。2024年6月5日のお知らせでは、2024年7月1日からライト・セルフプランの締切を9日前から10日前に変更すると案内しています（2026年12月1日公式確認）。",
   },
   {
+    q: "ハナメクの支払い方法と月額はいくらですか？",
+    a: "支払い方法は、クレジットカード払い・Amazon Pay・atone 翌月払い（コンビニ／口座振替）です（公式よくある質問）。ライトプランの月額は、公式の「月額の一例」で14日ごと（月2回）なら2,420円、毎週（月4回）なら4,840円です（税込・配送料込。2026年12月11日確認）。",
+  },
+  {
     q: "ハナメクのお花はどのように届きますか？",
     a: "ライトプランはポスト投函、セルフアレンジプランは宅配（宅配ボックス可）で届きます。",
   },
@@ -59,7 +63,7 @@ export default function HanamekuPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"hanameku（ハナメク）の評判・口コミ・料金プラン\",\"item\":\"https://ohana-delivery.com/services/hanameku/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"hanameku（ハナメク）の評判・口コミ・料金プラン\",\"description\":\"hanameku（ハナメク）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-01T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/hanameku/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"hanameku（ハナメク）の評判・口コミ・料金プラン\",\"description\":\"hanameku（ハナメク）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-11T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/hanameku/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <Header />
@@ -132,13 +136,16 @@ export default function HanamekuPage() {
                 <tbody className="text-[#3F443E]">
                   <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] w-1/4 font-bold text-[#1F2420]">運営会社</th><td className="px-4 py-3">and factory株式会社（特定商取引法に基づく表示の販売業者。2026年6月にnarrative株式会社から事業が移管されています）</td></tr>
                   <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">ライトプラン</th><td className="px-4 py-3">1回1,210円（税込・配送料込）。生花（グリーンを含む3〜4本）がポスト投函で届きます。お届けは毎週または14日ごと、水曜日から金曜日の間です。</td></tr>
+                  <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">ライトプランの月額</th><td className="px-4 py-3">公式の「月額の一例」は、14日ごと（月2回）で1,210円×2回＝月額2,420円、毎週（月4回）で1,210円×4回＝月額4,840円です（いずれも税込・配送料込）。</td></tr>
                   <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">セルフアレンジプラン</th><td className="px-4 py-3">S 1,958円（1〜8本）・L 3,278円（1〜12本）（税込）。宅配（宅配ボックス可）で届き、北海道・東北の一部・西日本は送料220〜550円が加わります。お届け曜日は都道府県により異なり、北海道・青森県・秋田県・和歌山県・中国・四国・九州は日曜日だけ、そのほかの地域は土曜日か日曜日から選べます（公式ご利用ガイド・2026年12月1日確認）。</td></tr>
                   <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">配送地域</th><td className="px-4 py-3">北海道・本州・四国・九州。沖縄県と離島には届きません。</td></tr>
+                  <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">支払い方法</th><td className="px-4 py-3">クレジットカード払い・Amazon Pay・atone 翌月払い（コンビニ／口座振替）です。</td></tr>
+                  <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">頻度・曜日の変更</th><td className="px-4 py-3">ライトプランはマイページでお届け頻度（毎週／14日ごと）を変更できます。セルフアレンジプランの頻度・曜日の変更は、いまの契約を解約して新しく申し込む必要があります。</td></tr>
                   <tr><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">解約</th><td className="px-4 py-3">定期1回目（初回）は解約できません。2回目以降の解約・スキップの締切は、公式FAQ・ご利用ガイドではお届け予定日の10日前、ライトプランの商品ページでは「9日前まで解約可能」と記載されています（<a href="#cancellation" className="text-[#2F5B43] underline">解約の手順</a>）。</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-[#6B6F6A] mt-3">出典：hanameku公式 <a href="https://hanameku.jp/shop/law_info" target="_blank" rel="noopener noreferrer nofollow" className="underline">特定商取引法に基づく表示</a>・<a href="https://hanameku.jp/shop/pages/light" target="_blank" rel="noopener noreferrer nofollow" className="underline">ライトプラン</a>・<a href="https://hanameku.jp/shop/pages/selfarrange" target="_blank" rel="noopener noreferrer nofollow" className="underline">セルフアレンジプラン</a>・<a href="https://hanameku.jp/shop/guide" target="_blank" rel="noopener noreferrer nofollow" className="underline">ご利用ガイド</a>・<a href="https://hanameku.jp/shop/faq" target="_blank" rel="noopener noreferrer nofollow" className="underline">よくある質問</a>（2026年11月3日確認）。</p>
+            <p className="text-xs text-[#6B6F6A] mt-3">出典：hanameku公式 <a href="https://hanameku.jp/shop/law_info" target="_blank" rel="noopener noreferrer nofollow" className="underline">特定商取引法に基づく表示</a>・<a href="https://hanameku.jp/shop/pages/light" target="_blank" rel="noopener noreferrer nofollow" className="underline">ライトプラン</a>・<a href="https://hanameku.jp/shop/pages/selfarrange" target="_blank" rel="noopener noreferrer nofollow" className="underline">セルフアレンジプラン</a>・<a href="https://hanameku.jp/shop/guide" target="_blank" rel="noopener noreferrer nofollow" className="underline">ご利用ガイド</a>・<a href="https://hanameku.jp/shop/faq" target="_blank" rel="noopener noreferrer nofollow" className="underline">よくある質問</a>（2026年11月3日確認・2026年12月11日に表の全項目を再確認）。</p>
           </div>
         </section>
 
