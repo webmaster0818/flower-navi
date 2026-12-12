@@ -65,7 +65,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>ほかの花の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花束で受け取った場合は<Link href="/guides/hanataba/" className={a}>花束をもらったら最初にすること</Link>、仏花として使う場合は<Link href="/guides/butsudan/" className={a}>仏壇の花の定期便</Link>をご覧ください。花の定期便の内容は<Link href="/services/aoyama-flower-market/" className={a}>青山フラワーマーケットの定期便</Link>をご覧ください。</>}
+      related={<>ほかのランは<Link href="/guides/cymbidium/" className={a}>シンビジウムの切り花の手入れ</Link>、ほかの花の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花束で受け取った場合は<Link href="/guides/hanataba/" className={a}>花束をもらったら最初にすること</Link>、仏花として使う場合は<Link href="/guides/butsudan/" className={a}>仏壇の花の定期便</Link>をご覧ください。花の定期便の内容は<Link href="/services/aoyama-flower-market/" className={a}>青山フラワーマーケットの定期便</Link>をご覧ください。</>}
       headline="胡蝶蘭の切り花の手入れ｜水の量・飾り方・日持ちの目安を公式で確認"
       description="胡蝶蘭（コチョウラン）の切り花の手入れを、クリザール・青山フラワーマーケット・日比谷花壇の公式ページと農研機構の資料で2026年12月4日に確認しました。茎の切り方、花瓶の水の量、切り花の日持ちが2週間程度とされる理由、花がしおれる原因をまとめています。"
     />

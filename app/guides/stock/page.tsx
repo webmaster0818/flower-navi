@@ -54,7 +54,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>新聞紙で巻く水揚げなど方法の比較は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、長持ちさせる工夫は<Link href="/guides/nagamochi/" className={a}>切り花を長持ちさせる方法</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
+      related={<>同じく茎が曲がりやすい花は<Link href="/guides/kingyosou/" className={a}>金魚草の切り花の手入れ</Link>、新聞紙で巻く水揚げなど方法の比較は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、長持ちさせる工夫は<Link href="/guides/nagamochi/" className={a}>切り花を長持ちさせる方法</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
       headline="ストックの切り花の手入れ｜水揚げ・茎が曲がる理由・日持ちの目安を公式で確認"
       description="ストックの切り花の手入れを、FLOWERの公式ページと農研機構の資料で2026年12月5日に確認しました。新聞紙で巻いて深水で水切りする水揚げ、咲き終わった花の間引き、茎が上に曲がる理由、日持ちの目安をまとめています。"
     />

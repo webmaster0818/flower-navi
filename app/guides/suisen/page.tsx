@@ -55,7 +55,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>同じく球根の切り花は<Link href="/guides/tulip/" className={a}>チューリップの切り花の手入れ</Link>、お正月の花の飾り方は<Link href="/guides/christmas-oshogatsu/" className={a}>クリスマス・お正月の花</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
+      related={<>切り口から汁が出る花は<Link href="/guides/bluestar/" className={a}>ブルースターの切り花の手入れ</Link>、同じく球根の切り花は<Link href="/guides/tulip/" className={a}>チューリップの切り花の手入れ</Link>、お正月の花の飾り方は<Link href="/guides/christmas-oshogatsu/" className={a}>クリスマス・お正月の花</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
       headline="水仙（スイセン）の切り花の手入れ｜切り口の粘液・水の量・日持ちの目安を公式で確認"
       description="水仙（スイセン）の切り花の手入れを、FLOWERの公式ページと農研機構の資料で2026年12月5日に確認しました。切り口から出る粘液の扱い、他の花と一緒に生けるときの注意、水の量、延命剤の要否、日持ちの目安をまとめています。"
     />

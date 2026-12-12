@@ -198,3 +198,21 @@ export const SRC1206C = {
   flowerFreesiaPink: "https://flowr.is/collections/44703",
   flowerFreesiaArticle: "https://flowr.is/articles/207",
 } as const;
+
+// 2026-12-13（深夜2時の回）に開いて確認した公式・公的資料（guides/alstroemeria・cymbidium・gladiolus・bluestar・kingyosou で使用）
+export const SRC1213 = {
+  naroManual: "https://www.naro.go.jp/publicity_report/publication/files/edcb9923a9466fcdda29000057daa99e.pdf",
+  naroSeason: "https://www.naro.go.jp/publicity_report/publication/files/NIFS11-03.pdf",
+  naroCold: "https://www.naro.go.jp/publicity_report/publication/files/nivfs_kiribana_teionkanri_gijutsu.pdf",
+  naroSnap: "https://www.naro.go.jp/project/results/laboratory/flower/2008/flower08-08.html",
+  maffKaki: "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&lid=000001492530",
+  chrysalAlstro: `${CK}/jinyuenohua/arusutoromerianoguanlihointo`,
+  chrysalAlstroFood: "https://www.chrysal.com/ja/products/chrysal-lilium-alstroemeria-flowerfood",
+  chrysalYellow: `${CK}/yokuqikiruwenti/toushitarayenohuanghuakayizhitekimasuka`,
+  chrysalGladiolus: `${CK}/jinyuenohua/kurashiorasunoguanlihointo`,
+  chrysalOrchid: `${CK}/jinyuenohua/rannoguanlihointo`,
+  chrysalStretch: `${CK}/yokuqikiruwenti/jingkatuzhangsurunohatoushitetesukasounaranaiweinitekirukotohahetesuka`,
+  chrysalHome: `${CT}/what-are-best-cut-flower-care-tips-consumers`,
+  chrysalTemp: `${CT}/should-you-place-flowers-warm-or-cold-water`,
+  chrysalLeaves: `${CT}/why-should-you-remove-leaves-vase`,
+} as const;
