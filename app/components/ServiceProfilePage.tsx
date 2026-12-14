@@ -16,6 +16,8 @@ export type ServiceProfile = {
   shortName: string;
   officialUrl: string;
   officialLabel: string;
+  /** ASP 発行のリンク（href・計測画像は発行コードのまま）。あればまとめの CTA に使う */
+  affiliate?: { href: string; img: string };
   verifiedAt: string; // 例: "2026年10月15日"
   updatedAt?: string; // 2026-10-24: 本文を最後に変更した日（sitemap lastmod と同じ）。無ければ verifiedAt
   datePublished: string; // ISO
@@ -439,13 +441,18 @@ export default function ServiceProfilePage({ p }: { p: ServiceProfile }) {
                 <p key={i} className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4 max-w-2xl mx-auto text-left">{t}</p>
               ))}
               <div className="flex flex-col sm:flex-row gap-3 justify-center mt-8">
-                <a href={p.officialUrl} target="_blank" rel="noopener noreferrer nofollow" className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
+                <a href={p.affiliate?.href ?? p.officialUrl} target="_blank" rel={p.affiliate ? "sponsored nofollow noopener" : "noopener noreferrer nofollow"} className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
                   {p.shortName}の公式サイトで最新情報を確認する
                 </a>
+                {p.affiliate && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={p.affiliate.img} width={1} height={1} alt="" loading="lazy" style={{ border: "none", position: "absolute" }} />
+                )}
                 <a href="/" className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
                   他のサービスと比較する
                 </a>
               </div>
+              {p.affiliate && <p className="mt-3 text-xs text-[#6B6F68]">※「{p.shortName}の公式サイトで最新情報を確認する」は広告（PR）リンクです</p>}
             </div>
           </section>
 
