@@ -75,6 +75,10 @@ const faqItems = [
     a: "株式会社medelu（東京都港区南青山）です（公式・特定商取引法に基づく表記で確認）。公式の会社概要では、株式会社medeluは2017年創業で、明治39年創業の株式会社hanamiの100％出資会社です（2026年11月22日確認）。",
   },
   {
+    q: "medeluの公式サイトにはどんな口コミが載っていますか？",
+    a: "公式サイトのトップページ「みんなの花のある暮らし」に、利用者の声が6件、コースとボリュームを添えて掲載されています。内容は「花を眺めると心が安らぐ」「季節の色々な花を楽しめる」「買いに行かなくても定期的に届く」「箱を開くときにワクワクする」など、花のある暮らしについての良い声です。6件のうち4件がANYROOM、5件がLiteの利用者です。評価の点数や口コミの件数は載っていません。事業者が選んで掲載している声のため、悪い口コミの傾向は第三者のレビュー記事をもとにまとめています（2026年12月14日確認）。",
+  },
+  {
     q: "medeluのお届け頻度と支払い方法は？",
     a: "お届け頻度は毎週か隔週から選び、マイページでいつでも変更できます（コース・ボリュームも変更可能）。支払い方法はクレジットカードのみで、お支払いの翌週〜翌々週に届きます。配送は沖縄県・一部離島を除く全国です（2026年11月22日 公式サイト・特定商取引法に基づく表記で確認）。",
   },
@@ -95,7 +99,7 @@ export default function MedeluPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"medelu（メデル）の評判・口コミ・料金プラン\",\"item\":\"https://ohana-delivery.com/services/medelu/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"medelu（メデル）の評判・口コミ・料金プラン\",\"description\":\"medelu（メデル）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-03T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/medelu/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"medelu（メデル）の評判・口コミ・料金プラン\",\"description\":\"medelu（メデル）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-14T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/medelu/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <Header />
@@ -190,6 +194,23 @@ export default function MedeluPage() {
         <section id="reviews" className="py-12 md:py-16 bg-white">
           <div className="max-w-3xl mx-auto px-4">
             <ReviewEvidence d={RE} s={S} />
+            <div id="official-voices" className="mt-8 bg-[#F6F4EF] rounded-md p-5 md:p-6">
+              <h3 className="text-base font-bold text-[#1F2420] mb-3">medelu公式サイトに掲載されている利用者の声（2026年12月14日確認）</h3>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border border-[#DEDAD2] bg-white">
+                  <thead className="bg-[#EDF1EC] text-[#1F2420]">
+                    <tr><th className="p-2 text-left">項目</th><th className="p-2 text-left">公式サイトの掲載内容</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr className="border-t border-[#DEDAD2]"><td className="p-2 whitespace-nowrap">掲載場所・件数</td><td className="p-2">トップページ「みんなの花のある暮らし」に6件</td></tr>
+                    <tr className="border-t border-[#DEDAD2]"><td className="p-2 whitespace-nowrap">投稿者のコース</td><td className="p-2">ANYROOM 4件・NATURAL 1件・MODERN 1件（ボリュームはLite 5件・Lite+ 1件）</td></tr>
+                    <tr className="border-t border-[#DEDAD2]"><td className="p-2 whitespace-nowrap">声の内容</td><td className="p-2">花を眺めると心が安らぐ、季節の色々な花を楽しめる、買いに行かなくても定期的に届く、箱を開くときにワクワクする、など</td></tr>
+                    <tr className="border-t border-[#DEDAD2]"><td className="p-2 whitespace-nowrap">評価点・総件数</td><td className="p-2">掲載なし</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-[#6B6F6A] leading-relaxed mt-2">事業者が選んで掲載している声で、悪い口コミは載っていません。上の「良い口コミ・悪い口コミ」は、第三者のレビュー記事の記録をもとにまとめています。出典：<a href="https://www.medelu.flowers/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">medelu公式サイト</a></p>
+            </div>
           </div>
         </section>
 
