@@ -66,7 +66,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>花全般の水揚げ（水切り・湯揚げ・焼き揚げ）は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、枝ものが届く定期便は<Link href="/compare/edamono/" className={a}>枝もの定期便の比較</Link>をご覧ください。</>}
+      related={<>実ものの枝は<Link href="/guides/hypericum/" className={a}>ヒペリカムの切り花の手入れ</Link>、花全般の水揚げ（水切り・湯揚げ・焼き揚げ）は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、枝ものが届く定期便は<Link href="/compare/edamono/" className={a}>枝もの定期便の比較</Link>をご覧ください。</>}
       headline="枝ものの水揚げ方法｜割りの入れ方・皮の削り方・水の量を公式5社で比較"
       description="枝もの（枝物）の水揚げ方法を、青山フラワーマーケット・hanameku・ハイポネックス・LIFFT・FLOWERの公式ページで2026年12月6日に確認しました。枝の太さ別の割りの入れ方、皮を削る・木槌で砕く方法、深水の量と時間、花瓶の水の量を5社の案内で比較しています。"
     />

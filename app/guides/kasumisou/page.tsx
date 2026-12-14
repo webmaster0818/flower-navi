@@ -61,7 +61,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>同じくエチレンに弱い花は<Link href="/guides/torukokikyou/" className={a}>トルコキキョウの切り花の手入れ</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、長持ちさせる工夫は<Link href="/guides/nagamochi/" className={a}>切り花を長持ちさせる方法</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
+      related={<>ドライフラワーにしやすい花は<Link href="/guides/statice/" className={a}>スターチスの切り花の手入れ</Link>、同じくエチレンに弱い花は<Link href="/guides/torukokikyou/" className={a}>トルコキキョウの切り花の手入れ</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、長持ちさせる工夫は<Link href="/guides/nagamochi/" className={a}>切り花を長持ちさせる方法</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
       headline="かすみ草の切り花の手入れ｜水の量・ドライフラワーにする時期・日持ちの目安を公式で確認"
       description="かすみ草（カスミソウ）の切り花の手入れを、FLOWERの公式ページと農研機構の資料で2026年12月5日に確認しました。茎の扱い方、花瓶の水の量、延命剤で蕾が開く理由、独特のにおい、ドライフラワーにする時期、日持ちの目安をまとめています。"
     />

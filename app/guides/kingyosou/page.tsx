@@ -68,7 +68,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>茎が曲がりやすい花は<Link href="/guides/stock/" className={a}>ストックの切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花瓶の手入れは<Link href="/guides/kabin-araikata/" className={a}>花瓶の洗い方</Link>をご覧ください。</>}
+      related={<>同じくエチレンに敏感な花は<Link href="/guides/campanula/" className={a}>カンパニュラの切り花の手入れ</Link>、茎が曲がりやすい花は<Link href="/guides/stock/" className={a}>ストックの切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花瓶の手入れは<Link href="/guides/kabin-araikata/" className={a}>花瓶の洗い方</Link>をご覧ください。</>}
       headline="金魚草（キンギョソウ）の切り花の手入れ｜茎が折れる原因とつぼみを咲かせる方法を公的資料で確認"
       description="金魚草（キンギョソウ）の切り花の手入れを、農研機構の資料とクリザールの公式ページで2026年12月13日に確認しました。生けて数日後に茎が折れ曲がる原因と対策、横に置くと先が曲がる性質、常温で2週間程度とされる日持ちの条件をまとめています。"
     />

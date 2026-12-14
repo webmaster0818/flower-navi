@@ -216,3 +216,17 @@ export const SRC1213 = {
   chrysalTemp: `${CT}/should-you-place-flowers-warm-or-cold-water`,
   chrysalLeaves: `${CT}/why-should-you-remove-leaves-vase`,
 } as const;
+
+// 2026-12-14（20:00 の回）に開いて確認した公式・公的資料（guides/hanamomo・hypericum・campanula・statice・aster で使用）
+export const SRC1214 = {
+  naroManual: "https://www.naro.go.jp/publicity_report/publication/files/edcb9923a9466fcdda29000057daa99e.pdf",
+  maffKaki: "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&lid=000001492530",
+  afmCare: `${AFM}005.html`,
+  afmBranch: `${AFM}022.html`,
+  flowerHypericum: "https://flowr.is/articles/267",
+  flowerHypericumBranch: "https://flowr.is/collections/24077",
+  flowerStatice: "https://flowr.is/articles/218",
+  flowerCampanula: "https://flowr.is/articles/235",
+  flowerMomo: "https://flowr.is/articles/312",
+  flowerAster: "https://flowr.is/articles/277",
+} as const;

@@ -63,7 +63,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>仏壇やお盆に供える花の選び方は<Link href="/guides/butsudan/" className={a}>仏壇の花</Link>と<Link href="/guides/obon/" className={a}>お盆の花</Link>、湯揚げなど水揚げの方法の比較は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>をご覧ください。</>}
+      related={<>同じキク科の花は<Link href="/guides/aster/" className={a}>アスター（エゾギク）の切り花の手入れ</Link>、仏壇やお盆に供える花の選び方は<Link href="/guides/butsudan/" className={a}>仏壇の花</Link>と<Link href="/guides/obon/" className={a}>お盆の花</Link>、湯揚げなど水揚げの方法の比較は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>をご覧ください。</>}
       headline="菊（マム）の切り花の手入れ｜茎の折り方・水揚げ・日持ちの目安を公式で確認"
       description="菊（マム）の切り花の手入れを、クリザール・青山フラワーマーケット・日比谷花壇・FLOWERの公式ページと農研機構の資料で2026年12月5日に確認しました。葉の取り方、茎を手で折る理由、水揚げ、花瓶の水の量、置き場所、日持ちの目安をまとめています。"
     />

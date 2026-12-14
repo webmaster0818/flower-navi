@@ -61,7 +61,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>桜やドウダンツツジなどの枝ものが届く定期便は<Link href="/compare/edamono/" className={a}>枝もの定期便の比較</Link>、草花も含めた水揚げの方法は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、枝を切る道具は<Link href="/guides/hanabasami/" className={a}>花ばさみの選び方</Link>をご覧ください。</>}
+      related={<>同じ手入れで楽しめる桃の枝は<Link href="/guides/hanamomo/" className={a}>桃の花（ハナモモ）の切り花の手入れ</Link>、桜やドウダンツツジなどの枝ものが届く定期便は<Link href="/compare/edamono/" className={a}>枝もの定期便の比較</Link>、草花も含めた水揚げの方法は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、枝を切る道具は<Link href="/guides/hanabasami/" className={a}>花ばさみの選び方</Link>をご覧ください。</>}
       headline="桜の切り花の手入れ｜枝の切り方・割り・深水を公式で確認"
       description="桜の切り花（枝もの）の手入れを、青山フラワーマーケット・日比谷花壇の公式ページと農研機構の資料で2026年12月4日に確認しました。枝の切り方と割りの入れ方、花瓶の水の量、置き場所、延命剤を使う理由をまとめています。"
     />
