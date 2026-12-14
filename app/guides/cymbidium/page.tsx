@@ -67,7 +67,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>ランの仲間は<Link href="/guides/kochouran/" className={a}>胡蝶蘭の切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、お正月の花は<Link href="/guides/matsu/" className={a}>松の切り花の手入れ</Link>をご覧ください。</>}
+      related={<>ランの仲間は<Link href="/guides/kochouran/" className={a}>胡蝶蘭の切り花の手入れ</Link>と<Link href="/guides/denfare/" className={a}>デンファレの切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、お正月の花は<Link href="/guides/matsu/" className={a}>松の切り花の手入れ</Link>をご覧ください。</>}
       headline="シンビジウムの切り花の手入れ｜日持ちの目安と花を傷めない扱い方を公的資料で確認"
       description="シンビジウムの切り花の手入れを、農研機構の資料とクリザールの公式ページで2026年12月13日に確認しました。常温で2週間程度とされる日持ち、茎の切り戻し方、花の中心の花粉塊に触れない理由、ほかのランとの置き場所の違いをまとめています。"
     />

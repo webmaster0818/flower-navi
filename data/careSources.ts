@@ -230,3 +230,16 @@ export const SRC1214 = {
   flowerMomo: "https://flowr.is/articles/312",
   flowerAster: "https://flowr.is/articles/277",
 } as const;
+
+// 2026-12-15（深夜2時の回）に開いて確認した公式・公的資料（guides/denfare・iris・strelitzia・kinsenka・nagamochi-shurui で使用）
+export const SRC1215 = {
+  naroManual: "https://www.naro.go.jp/publicity_report/publication/files/edcb9923a9466fcdda29000057daa99e.pdf",
+  afmCare: `${AFM}005.html`,
+  chrysalOrchid: `${CK}/jinyuenohua/rannoguanlihointo`,
+  chrysalIris: `${CK}/jinyuenohua/airisunoguanlihointo`,
+  chrysalBulbosus: "https://www.chrysal.com/ja/products/chrysal-bulbosus-flowerfood",
+  flowerIris: "https://flowr.is/articles/75",
+  flowerKinsenka: "https://flowr.is/articles/156",
+  flowerDenfare: "https://flowr.is/articles/289",
+  flowerStrelitzia: "https://flowr.is/articles/290",
+} as const;

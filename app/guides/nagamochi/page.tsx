@@ -191,6 +191,9 @@ export default function NagamochiGuidePage() {
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8 max-w-2xl mx-auto text-left">
               花のサブスクで届いた花も、正しいお手入れによって長く楽しめます。品質保証制度があるサービスであれば、届いた時点で傷んでいた場合にも対応を受けられます。お手入れも含めて、花のある暮らしをお楽しみください。
             </p>
+            <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8 max-w-2xl mx-auto text-left">
+              花の種類ごとの日持ちの日数は、<a href="/guides/nagamochi-shurui/" className="text-[#2F5B43] underline">長持ちする切り花の種類</a>で農研機構の資料の一覧をもとにまとめています。
+            </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a href="/services/medelu" className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
                 medeluの詳細を見る

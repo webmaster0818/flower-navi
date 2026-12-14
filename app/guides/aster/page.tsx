@@ -67,7 +67,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>同じキク科の花は<Link href="/guides/kiku/" className={a}>菊（マム）の切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、お盆やお彼岸に飾る花は<Link href="/guides/obon/" className={a}>お盆の花</Link>と<Link href="/guides/ohigan/" className={a}>お彼岸の花</Link>をご覧ください。</>}
+      related={<>同じキク科の花は<Link href="/guides/kiku/" className={a}>菊（マム）の切り花の手入れ</Link>と<Link href="/guides/kinsenka/" className={a}>キンセンカの切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、お盆やお彼岸に飾る花は<Link href="/guides/obon/" className={a}>お盆の花</Link>と<Link href="/guides/ohigan/" className={a}>お彼岸の花</Link>をご覧ください。</>}
       headline="アスター（エゾギク）の切り花の手入れ｜日持ちの日数と葉の傷みへの対策を公的資料で確認"
       description="アスター（エゾギク）の切り花の手入れを、農研機構の資料とFLOWER・青山フラワーマーケットの公式ページで2026年12月14日に確認しました。常温で2週間程度とされる日持ち、傷みやすい葉の取り方、咲きそうにないつぼみの扱い、延命剤の効果、クジャクアスターとの違いをまとめています。"
     />

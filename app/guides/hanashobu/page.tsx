@@ -59,7 +59,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>初夏までに出回る切り花は<Link href="/guides/freesia/" className={a}>フリージアの切り花の手入れ</Link>もご覧ください。季節ごとの花は<Link href="/guides/seasonal-flowers/" className={a}>季節の花の一覧</Link>、母の日に贈る花は<Link href="/guides/mothers-day/" className={a}>母の日の花</Link>のページをご覧ください。延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>にまとめています。</>}
+      related={<>同じアヤメ科アヤメ属の花は<Link href="/guides/iris/" className={a}>アイリスの切り花の手入れ</Link>をご覧ください。初夏までに出回る切り花は<Link href="/guides/freesia/" className={a}>フリージアの切り花の手入れ</Link>もご覧ください。季節ごとの花は<Link href="/guides/seasonal-flowers/" className={a}>季節の花の一覧</Link>、母の日に贈る花は<Link href="/guides/mothers-day/" className={a}>母の日の花</Link>のページをご覧ください。延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>にまとめています。</>}
       headline="花菖蒲の切り花の手入れ｜水切り・水の量・二番花を咲かせる方法を公式で確認"
       description="花菖蒲（ハナショウブ）の切り花の手入れを、FLOWERの公式ページで2026年12月6日に確認しました。届いたときの水切りと水揚げの時間、普段の水の量、つぼみへの霧吹き、咲き終わった花を外して二番花・三番花を咲かせる方法、花持ちの目安をまとめています。"
     />
