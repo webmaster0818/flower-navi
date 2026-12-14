@@ -90,6 +90,8 @@ const groups: { heading: string; note: string; items: { href: string; label: str
       { href: "/guides/iris/", label: "アイリスの切り花の手入れ", desc: "茎元を切り戻す長さと球根切り花用の栄養剤、水の継ぎ足し方をまとめています。" },
       { href: "/guides/strelitzia/", label: "ストレリチア（極楽鳥花）の切り花の手入れ", desc: "固いつぼみを咲かせる方法と、花びらに見える部分が萼である点、日持ちを解説します。" },
       { href: "/guides/kinsenka/", label: "キンセンカの切り花の手入れ", desc: "延命剤が2番目以降の花の開花に効く理由と、日持ちの終わりの見分け方をまとめています。" },
+      { href: "/guides/curcuma/", label: "クルクマの切り花の手入れ", desc: "茎を切り戻してから生ける理由と、苞の乾燥を防ぐ霧吹き、日持ちの目安を解説します。" },
+      { href: "/guides/solidago/", label: "ソリダゴの切り花の手入れ", desc: "下葉を取る理由と、延命剤でつぼみの開花が進む仕組み、日持ちの日数をまとめています。" },
       { href: "/guides/nagamochi-shurui/", label: "長持ちする切り花の種類", desc: "農研機構の一覧から40品目の日持ちの日数を、長い順に並べて比較します。" },
       { href: "/guides/freesia/", label: "フリージアの切り花の手入れ", desc: "葉の間引きと萎れたつぼみの取り方、深水から浅水への切り替えをまとめています。" },
       { href: "/guides/fuyu/", label: "冬の切り花の手入れ", desc: "暖房の風を避ける理由と生ける水の温度、水換えの間隔を4社の案内で比較します。" },

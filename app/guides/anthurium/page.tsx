@@ -57,7 +57,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>同じく苞を楽しむ花は<Link href="/guides/calla/" className={a}>カラーの切り花の手入れ</Link>、花びらに見える部分が萼の花は<Link href="/guides/strelitzia/" className={a}>ストレリチア（極楽鳥花）の切り花の手入れ</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、茎を切る道具は<Link href="/guides/hanabasami/" className={a}>花ばさみの選び方</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
+      related={<>同じく苞を楽しむ花は<Link href="/guides/calla/" className={a}>カラーの切り花の手入れ</Link>と<Link href="/guides/curcuma/" className={a}>クルクマの切り花の手入れ</Link>、花びらに見える部分が萼の花は<Link href="/guides/strelitzia/" className={a}>ストレリチア（極楽鳥花）の切り花の手入れ</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、茎を切る道具は<Link href="/guides/hanabasami/" className={a}>花ばさみの選び方</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
       headline="アンスリウムの切り花の手入れ｜水の量・苞の傷・置き場所を公式で確認"
       description="アンスリウムの切り花の手入れを、青山フラワーマーケット・FLOWERの公式ページで2026年12月4日に確認しました。茎の切り方、花瓶の水を少なめにする理由、苞（ほう）の傷を防ぐ扱い方、置き場所をまとめています。"
     />

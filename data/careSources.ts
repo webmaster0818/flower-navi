@@ -243,3 +243,15 @@ export const SRC1215 = {
   flowerDenfare: "https://flowr.is/articles/289",
   flowerStrelitzia: "https://flowr.is/articles/290",
 } as const;
+
+// 2026-12-15（深夜4時の回）に開いて確認した公式・公的資料（guides/curcuma・solidago で使用）
+export const SRC1215B = {
+  naroManual: "https://www.naro.go.jp/publicity_report/publication/files/edcb9923a9466fcdda29000057daa99e.pdf",
+  afmCare: `${AFM}005.html`,
+  shizuokaCurcuma: "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/025/694/643.pdf",
+  shizuokaCurcumaSeika: "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/058/829/05-kurukumakaimenn.pdf",
+  flowerCurcuma: "https://flowr.is/articles/29",
+  flowerCurcumaMist: "https://flowr.is/articles/34",
+  flowerCurcumaKotoba: "https://flowr.is/articles/143",
+  maffSolidago: "https://www.maff.go.jp/j/seisan/gizyutu/hukyu/h_zirei/brand/attach/pdf/kyusyu210525-7.pdf",
+} as const;

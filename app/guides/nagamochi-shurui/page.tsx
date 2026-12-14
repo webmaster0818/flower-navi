@@ -21,7 +21,7 @@ const rows: Row[] = [
   ["キンギョソウ", "10日", "5日", "◎", "/guides/kingyosou/"],
   ["クジャクアスター", "10日", "7日", "○", "/guides/aster/"],
   ["シュッコンカスミソウ", "10日", "7日", "◎", "/guides/kasumisou/"],
-  ["ソリダゴ", "10日", "7日", "○", null],
+  ["ソリダゴ", "10日", "7日", "○", "/guides/solidago/"],
   ["トルコギキョウ", "10日", "7日", "◎", "/guides/torukokikyou/"],
   ["ヒペリカム", "10日", "7日", "◎", "/guides/hypericum/"],
   ["ブルースター", "10日", "7日", "○", "/guides/bluestar/"],
