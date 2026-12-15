@@ -258,7 +258,7 @@ const purposes = [
     title: "おしゃれにこだわる方に",
     icon: "✨",
     description: "フローリストによるアレンジが届くサービスが適しています。",
-    services: ["AND PLANTS（全プラン）", "medelu MODERNコース（748円〜）"],
+    services: ["AND PLANTS（全プラン）", "medelu MODERNコース（1,670円〜）"],
     best: "AND PLANTS",
   },
   {

@@ -75,7 +75,7 @@ export const personas: Persona[] = [
       { title: "パートナーや家族からの印象", text: "花のある部屋は、来客や家族からの印象が大きく良くなります。" },
     ],
     recommended: [
-      { service: "medelu MODERN コース", reason: "モノトーン・グリーン中心の落ち着いた色合いで、男性の部屋に合う", priceFrom: 1198 },
+      { service: "medelu MODERN コース", reason: "モノトーン・グリーン中心の落ち着いた色合いで、男性の部屋に合う", priceFrom: 1670 },
       { service: "AND PLANTS", reason: "デザイン性が高く、アートとして楽しめる。SNSでの見栄えも良い", priceFrom: 1980 },
       { service: "LIFFT", reason: "提携農園から採花したての旬の花が届く。ライト（1回1,480円・送料込み・5本以上・2週間または4週間に1回）は公式FAQでは本州・四国地方のみ（2026年12月9日確認。ライトの商品ページは中国地方5県を除く本州と記載しており、中国・四国地方は公式内で記載が異なります）、スタンダードは3,300円/月（月1回・合計9本前後）です（2026年10月22日公式確認）", priceFrom: 1480 },
       { service: "bloomee", reason: "気軽に始められる入門向けのサービス。男性の利用者も増えている", priceFrom: 980 },
@@ -271,7 +271,7 @@ personas.push(
     ],
     recommended: [
       { service: "medelu Mini", reason: "小ぶりなサイズでデスクに適している。748円〜と費用も抑えられる", priceFrom: 748 },
-      { service: "タスハナ", reason: "ポスト投函で受け取りが簡単。デスク用に適した小さめのサイズ", priceFrom: 880 },
+      { service: "タスハナ", reason: "ポスト投函で受け取りが簡単。デスク用に適した小さめのサイズ", priceFrom: 1100 },
       { service: "AND PLANTS", reason: "仕事の場にふさわしい、上品な印象のアレンジ", priceFrom: 1980 },
     ],
     howToChoose: [
@@ -309,7 +309,7 @@ personas.push(
     recommended: [
       { service: "AND PLANTS", reason: "オンライン会議の背景を華やかにでき、デザイン性も高い。リモート会議が多い方に適している", priceFrom: 1980 },
       { service: "LIFFT", reason: "提携農園から採花したての旬の花が届く。お届けの曜日・時間帯を指定できる（ライト）。ライト（1回1,480円・送料込み・5本以上・2週間または4週間に1回）は公式FAQでは本州・四国地方のみ（2026年12月9日確認。ライトの商品ページは中国地方5県を除く本州と記載しており、中国・四国地方は公式内で記載が異なります）、スタンダードは3,300円/月（月1回・合計9本前後）です（2026年10月22日公式確認）", priceFrom: 1480 },
-      { service: "medelu MODERN", reason: "落ち着いた色合いで、デスクやリビングに合う", priceFrom: 1198 },
+      { service: "medelu MODERN", reason: "落ち着いた色合いで、デスクやリビングに合う", priceFrom: 1670 },
       { service: "HitoHana", reason: "ボリュームを調整でき、Lサイズでリビングを華やかにできる", priceFrom: 1320 },
     ],
     howToChoose: [
