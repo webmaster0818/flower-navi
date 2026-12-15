@@ -120,7 +120,9 @@ export default async function UseCasePage({ params }: Props) {
                   <div className="flex-1">
                     <h3 className="text-lg font-bold text-[#1F2420] mb-1">{r.service}</h3>
                     <p className="text-sm text-[#4A4F49] leading-relaxed mb-2">{r.reason}</p>
-                    <p className="text-xs text-[#6B6F6A]">参考価格：{r.priceFrom.toLocaleString()}円〜</p>
+                    {r.priceFrom !== undefined && (
+                      <p className="text-xs text-[#6B6F6A]">参考価格：{r.priceFrom.toLocaleString()}円〜</p>
+                    )}
                   </div>
                 </div>
               ))}

@@ -7,7 +7,7 @@ export interface UseCase {
   description: string;
   intro: string;
   scenes: { situation: string; how: string }[]; // どんなシーン×活用法
-  recommended: { service: string; reason: string; priceFrom: number }[];
+  recommended: { service: string; reason: string; priceFrom?: number }[];
   selectionTips: { tip: string; detail: string }[]; // 花選びのコツ
   taboos: { item: string; reason: string }[]; // タブー花・避けるべき花
   faq: { q: string; a: string }[];
@@ -30,9 +30,9 @@ export const useCases: UseCase[] = [
       { situation: "離れて暮らす祖父母への誕生日", how: "LIFFTの半年プランで、毎月の楽しみを贈れます。電話で花の話題が生まれるきっかけにもなります。" },
     ],
     recommended: [
-      { service: "AND PLANTS ギフトプラン", reason: "デザイン性が高く、3か月コースで継続して楽しんでもらえる", priceFrom: 5940 },
+      { service: "AND PLANTS ギフトプラン", reason: "デザイン性が高く、3か月コースで継続して楽しんでもらえる" },
       { service: "LIFFT 半年ギフト", reason: "ギフトチケット6ヶ月は20,350円（税込）。提携農園から採花した旬の花が毎月届く（2026年10月23日公式確認）", priceFrom: 20350 },
-      { service: "HitoHana ギフト", reason: "ボリュームを調整でき、1回のギフトから定期ギフトまで柔軟に対応", priceFrom: 3300 },
+      { service: "HitoHana ギフト", reason: "ボリュームを調整でき、1回のギフトから定期ギフトまで柔軟に対応" },
       { service: "bloomee お試しプラン", reason: "花代980円＋送料385円。「プレゼントとして送る」で相手の住所に届けられる（最初の4回は受け取りが必要）", priceFrom: 980 },
     ],
     selectionTips: [
@@ -77,8 +77,8 @@ export const useCases: UseCase[] = [
     ],
     recommended: [
       { service: "LIFFT 半年ギフト", reason: "ギフトチケット6ヶ月は20,350円（税込）（2026年10月17日公式確認）。提携農園から採花した旬の花が半年間毎月届く（2026年10月23日公式確認）", priceFrom: 20350 },
-      { service: "AND PLANTS 3ヶ月", reason: "デザイン性が高く、毎月の記念日に花が届く", priceFrom: 5940 },
-      { service: "HitoHana プレミアム", reason: "ボリュームがあり、記念日らしい華やかさがある", priceFrom: 5500 },
+      { service: "AND PLANTS 3ヶ月", reason: "デザイン性が高く、毎月の記念日に花が届く" },
+      { service: "HitoHana プレミアム", reason: "ボリュームがあり、記念日らしい華やかさがある" },
     ],
     selectionTips: [
       { tip: "結婚年数に合わせた色味を選ぶ", detail: "1年目は赤、10年目は錫色（シルバー）、25年目は銀（ホワイト）、50年目は金（ゴールド系）など、年数を象徴する色を取り入れてください。" },
@@ -119,9 +119,9 @@ export const useCases: UseCase[] = [
       { situation: "二世帯住宅への新築祝い", how: "AND PLANTSの半年コースは、両世代で楽しめるデザインです。" },
     ],
     recommended: [
-      { service: "AND PLANTS ギフト", reason: "新居のおしゃれな空間に合い、デザイン性が高い", priceFrom: 5940 },
-      { service: "HitoHana プレミアム", reason: "ボリュームがあり、新築の広い空間に適している", priceFrom: 5500 },
-      { service: "bloomee 体験+花瓶", reason: "花瓶も同梱され、届いてすぐに飾れる", priceFrom: 3000 },
+      { service: "AND PLANTS ギフト", reason: "新居のおしゃれな空間に合い、デザイン性が高い" },
+      { service: "HitoHana プレミアム", reason: "ボリュームがあり、新築の広い空間に適している" },
+      { service: "bloomee お試しプラン", reason: "花代980円＋送料385円。「プレゼントとして送る」で相手の住所に届けられる（最初の4回は受け取りが必要）", priceFrom: 980 },
     ],
     selectionTips: [
       { tip: "新居の広さに合わせたボリュームを選ぶ", detail: "1K・ワンルームは小ぶり、2LDK以上はMサイズ、戸建てはLサイズが目安です。" },
@@ -162,7 +162,7 @@ export const useCases: UseCase[] = [
     ],
     recommended: [
       { service: "bloomee お試しプラン", reason: "4本以上の小ぶりな花束がポストに届き、回復期の負担にならない", priceFrom: 980 },
-      { service: "AND PLANTS 1ヶ月", reason: "デザイン性が高く、回復期を彩る", priceFrom: 5940 },
+      { service: "AND PLANTS 1ヶ月", reason: "デザイン性が高く、回復期を彩る" },
     ],
     selectionTips: [
       { tip: "病院では受け取れない場合があります", detail: "感染症対策のため、病室への生花の持ち込みを禁止する病院が増えています（2020年以降）。退院後の自宅に届くよう、時期を調整してください。" },
@@ -206,9 +206,9 @@ export const useCases: UseCase[] = [
       { situation: "個人事業主の起業祝い", how: "bloomeeの1か月コースは、気軽な応援のギフトになります。" },
     ],
     recommended: [
-      { service: "AND PLANTS 店舗ギフト", reason: "店内のディスプレイに合い、デザイン性が高い", priceFrom: 5940 },
+      { service: "AND PLANTS 店舗ギフト", reason: "店内のディスプレイに合い、デザイン性が高い" },
       { service: "LIFFT 半年ギフト", reason: "ギフトチケット6ヶ月は20,350円（税込）（2026年10月17日公式確認）。半年間、毎月花が届く（2026年10月23日公式確認）", priceFrom: 20350 },
-      { service: "HitoHana ボリューム", reason: "待合室や店内に適したボリューム", priceFrom: 5500 },
+      { service: "HitoHana ボリューム", reason: "待合室や店内に適したボリューム" },
     ],
     selectionTips: [
       { tip: "開店日のスタンド花と花のサブスクを組み合わせる", detail: "開店当日はスタンド花、開店の翌週以降は花のサブスクという組み合わせが理想的です。両方を贈ると、強い印象を残せます。" },
@@ -251,7 +251,7 @@ export const useCases: UseCase[] = [
     recommended: [
       { service: "medelu Mini", reason: "ポスト投函・少量・低価格で、産後の母親の負担が最も少ない", priceFrom: 748 },
       { service: "bloomee お試しプラン", reason: "ポスト投函で受け取れ、新生児期にも負担が少ない", priceFrom: 980 },
-      { service: "AND PLANTS 1ヶ月", reason: "おしゃれな空間を演出し、母親の気分転換になる", priceFrom: 5940 },
+      { service: "AND PLANTS 1ヶ月", reason: "おしゃれな空間を演出し、母親の気分転換になる" },
     ],
     selectionTips: [
       { tip: "ポスト投函型を選ぶ", detail: "新生児の世話で、玄関での対応が難しくなります。ポスト投函型を優先してください。" },
