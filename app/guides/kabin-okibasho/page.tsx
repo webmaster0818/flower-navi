@@ -75,7 +75,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>冬の暖房への対策は<Link href="/guides/fuyu/" className={a}>冬の切り花の手入れ</Link>、夏の水換えの頻度は<Link href="/know-guides/summer-care/" className={a}>夏の花を長持ちさせる方法</Link>、しおれたときの戻し方は<Link href="/guides/fukkatsu/" className={a}>しおれた切り花を復活させる方法</Link>、花瓶の形と大きさは<Link href="/guides/kabin/" className={a}>花瓶の選び方</Link>、置き場所以外の手入れは<Link href="/guides/nagamochi/" className={a}>切り花を長持ちさせる方法</Link>をご覧ください。</>}
+      related={<>花を倒さずに生ける方法は<Link href="/guides/kabin-ikekata/" className={a}>花瓶の生け方</Link>、冬の暖房への対策は<Link href="/guides/fuyu/" className={a}>冬の切り花の手入れ</Link>、夏の水換えの頻度は<Link href="/know-guides/summer-care/" className={a}>夏の花を長持ちさせる方法</Link>、しおれたときの戻し方は<Link href="/guides/fukkatsu/" className={a}>しおれた切り花を復活させる方法</Link>、花瓶の形と大きさは<Link href="/guides/kabin/" className={a}>花瓶の選び方</Link>、置き場所以外の手入れは<Link href="/guides/nagamochi/" className={a}>切り花を長持ちさせる方法</Link>をご覧ください。</>}
       headline="花瓶の置き場所はどこがよい？玄関・リビング・窓際の向き不向きを農研機構の資料で確認"
       description="花瓶の置き場所を、農研機構の品質管理マニュアルと日持ちの試験、農林水産省の広報誌で2026年12月16日に確認しました。玄関・リビング・窓際・キッチンの向き不向き、避けたい温度・風・光の条件、23℃と30℃で変わる日持ちの日数をまとめています。"
     />

@@ -64,7 +64,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>ほかの枝ものの手入れは<Link href="/guides/edamono-mizuage/" className={a}>枝ものの水揚げ方法</Link>・<Link href="/guides/yukiyanagi/" className={a}>ユキヤナギ</Link>・<Link href="/guides/sakura/" className={a}>桜</Link>・<Link href="/guides/eucalyptus/" className={a}>ユーカリ</Link>の各ページをご覧ください。ドウダンツツジが届くことのある定期便は<Link href="/compare/edamono/" className={a}>枝もの定期便の比較</Link>で、料金・長さ・品種指定の可否を比べています。</>}
+      related={<>花瓶の高さと口径は<Link href="/guides/edamono-kabin/" className={a}>枝ものに合う花瓶の選び方</Link>、ほかの枝ものの手入れは<Link href="/guides/edamono-mizuage/" className={a}>枝ものの水揚げ方法</Link>・<Link href="/guides/yukiyanagi/" className={a}>ユキヤナギ</Link>・<Link href="/guides/sakura/" className={a}>桜</Link>・<Link href="/guides/eucalyptus/" className={a}>ユーカリ</Link>の各ページをご覧ください。ドウダンツツジが届くことのある定期便は<Link href="/compare/edamono/" className={a}>枝もの定期便の比較</Link>で、料金・長さ・品種指定の可否を比べています。</>}
       headline="ドウダンツツジを花瓶に飾る方法｜水の量・水替え・花器とのバランスを公式で確認"
       description="ドウダンツツジを花瓶に飾る方法を、FLOWERの読みものと商品ページ、hanamekuの公式ページで2026年12月6日に確認しました。枝の切り方と割りの入れ方、水の量と水替えの頻度（ページによる違い）、花器とのバランス、乾燥への対策をまとめています。"
     />

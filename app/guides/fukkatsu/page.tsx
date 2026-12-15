@@ -75,7 +75,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>水揚げの方法の違いは<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、しおれにくい場所は<Link href="/guides/kabin-okibasho/" className={a}>花瓶の置き場所</Link>、首が曲がったバラは<Link href="/guides/bara/" className={a}>バラの切り花の首が曲がる原因と対処</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花瓶のぬめりの落とし方は<Link href="/guides/kabin-araikata/" className={a}>花瓶の洗い方</Link>をご覧ください。</>}
+      related={<>湯揚げで戻す花の例は<Link href="/guides/christmasrose/" className={a}>クリスマスローズの切り花の手入れ</Link>、水揚げの方法の違いは<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、しおれにくい場所は<Link href="/guides/kabin-okibasho/" className={a}>花瓶の置き場所</Link>、首が曲がったバラは<Link href="/guides/bara/" className={a}>バラの切り花の首が曲がる原因と対処</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花瓶のぬめりの落とし方は<Link href="/guides/kabin-araikata/" className={a}>花瓶の洗い方</Link>をご覧ください。</>}
       headline="しおれた切り花を復活させる方法｜深水・湯揚げの時間と花の種類別の手順を公式で比較"
       description="しおれた切り花を復活させる方法を、農研機構・長野県・農林水産省の資料とFLOWER・ハイポネックスの公式ページで2026年12月16日に確認しました。深い水に浸ける時間、湯揚げの温度と秒数の違い、花の種類別の手順、元に戻らない場合の見分け方をまとめています。"
     />

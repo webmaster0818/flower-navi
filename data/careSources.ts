@@ -307,3 +307,47 @@ export const SRC1216 = {
   flowerGerbera: "https://flowr.is/articles/315",
   flowerTulip: "https://flowr.is/articles/119",
 } as const;
+
+// 2026-12-16（深夜4時の回）に開いて確認した公式・公的資料（guides/kabin-daiyou・christmasrose・edamono-kabin・kabin-ikekata・kuchinashi で使用）
+const HANAMO = "https://www.aoyamahanamohonten.jp";
+const SIKITO = "https://sikito.com";
+const TOKYO = "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo";
+export const SRC1216B = {
+  hanamoVase: `${HANAMO}/blog/about-vases`,
+  hanamo02: `${HANAMO}/c/tools/TO-002`,
+  hanamo03: `${HANAMO}/c/tools/TO-003`,
+  hanamo05: `${HANAMO}/c/tools/TO-005`,
+  hanamo06: `${HANAMO}/c/tools/TO-006`,
+  hanamo07: `${HANAMO}/c/tools/TO-007`,
+  hanamo09: `${HANAMO}/c/tools/TO-009`,
+  hanamo10: `${HANAMO}/c/tools/TO-010`,
+  hanamo11: `${HANAMO}/c/tools/TO-011`,
+  sikitoChoose: `${SIKITO}/blogs/magazine/interior_howtochoose_vase`,
+  sikitoGuide: `${SIKITO}/blogs/magazine/edamono-guide`,
+  sikitoBalloon: `${SIKITO}/products/balloon`,
+  sikitoCube: `${SIKITO}/products/cube`,
+  sikitoFagot: `${SIKITO}/products/fagot`,
+  sikitoEda: `${SIKITO}/products/edavase`,
+  sikitoPod: `${SIKITO}/products/eda-pod-nagare`,
+  chrysalVase: `${CT}/how-do-you-choose-best-vase-your-bouquet`,
+  chrysalHome: `${CT}/what-are-best-cut-flower-care-tips-consumers`,
+  afmFood: `${AFM}007.html`,
+  flowerPoint: "https://flowr.is/articles/5",
+  flowerDepth: "https://flowr.is/articles/12",
+  flowerGardeniaMonth: "https://flowr.is/articles/15",
+  flowerLily: "https://flowr.is/articles/53",
+  flowerHellebore: "https://flowr.is/articles/70",
+  flowerPoppy: "https://flowr.is/articles/95",
+  flowerIdea: "https://flowr.is/articles/148",
+  flowerBottle: "https://flowr.is/articles/174",
+  flowerHelleboreKotoba: "https://flowr.is/articles/222",
+  flowerGardenia: "https://flowr.is/articles/249",
+  flowerPet: "https://flowr.is/collections/47909",
+  mhlwSuisen: "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000075843.html",
+  mieHellebore: "https://www.pref.mie.lg.jp/fukyuc/hp/31298030021.htm",
+  fukuokaHellebore: "https://www.farc.pref.fukuoka.jp/farc/seika/h19a/07-05.pdf",
+  tokyoGardenia23: `${TOKYO}/22_r6_tyuukan_oosimaenngeisakumotu`,
+  tokyoGardenia24: `${TOKYO}/22_chukan_oshimatokusanengeisakumotsuniokeruseisanshinkogijutsutaisaku_syousai-pdf`,
+  tokyoOshima: `${TOKYO}/b8d4e38fb3e2b266672c3f929a50130b`,
+  tokyoFukyu: "https://www.agri.metro.tokyo.lg.jp/fukyu_info/inf2025tosho.pdf",
+} as const;
