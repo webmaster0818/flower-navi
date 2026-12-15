@@ -66,7 +66,7 @@ export default function Page() {
       faq={faq}
       related={<>同じく苞を楽しむ花は<Link href="/guides/anthurium/" className={a}>アンスリウムの切り花の手入れ</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
       headline="カラーの切り花の水の量は浅水｜日持ちの目安と切り戻しの方法【2026年】"
-      description="カラーの切り花は、花瓶の水を浅めに入れます。茎が柔らかく溶けやすいためです（FLOWERの案内）。日持ちは、湿地性カラーが常温で1週間程度、畑地性カラーが1週間以上とされています（農研機構のマニュアル）。茎の切り戻し方と置き場所も、公式ページと公的資料の出典つきでまとめています。"
+      description="カラーの切り花は、花瓶の水を浅めに入れます。茎が柔らかく溶けやすいためです（FLOWERの案内）。日持ちは、湿地性カラーが常温で1週間程度、畑地性カラーが1週間以上とされています（農研機構のマニュアル）。茎の切り戻し方と置き場所も、公式ページと公的資料をもとにまとめています。"
     />
   );
 }

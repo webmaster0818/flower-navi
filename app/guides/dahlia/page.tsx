@@ -73,7 +73,7 @@ export default function Page() {
       faq={faq}
       related={<>水揚げの方法の比較は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、茎をつぶさずに切る道具は<Link href="/guides/hanabasami/" className={a}>花ばさみの選び方</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、同じく茎が空洞の花は<Link href="/guides/ranunculus/" className={a}>ラナンキュラスの切り花の手入れ</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
       headline="ダリアの切り花の水の量は2〜3cmの浅水｜水揚げの手順と日持ちの目安【2026年】"
-      description="ダリアの切り花は、花瓶の水を2〜3cmほどの浅水にし、毎日替えます（FLOWERの案内）。届いた直後だけは深めの水に2〜3時間浸けます。日持ちは、比較的長い品種で常温1週間程度が目安です（農研機構）。葉の取り方、茎の切り方、傷んだ花びらの扱いも出典つきでまとめています。"
+      description="ダリアの切り花は、花瓶の水を2〜3cmほどの浅水にし、毎日替えます（FLOWERの案内）。届いた直後だけは深めの水に2〜3時間浸けます。日持ちは、比較的長い品種で常温1週間程度が目安です（農研機構）。葉の取り方、茎の切り方、傷んだ花びらの扱いもまとめています。"
     />
   );
 }

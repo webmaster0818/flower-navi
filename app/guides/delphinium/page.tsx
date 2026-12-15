@@ -64,7 +64,7 @@ export default function Page() {
       faq={faq}
       related={<>湯揚げなど水揚げの方法の比較は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、同じくエチレンに弱い花は<Link href="/guides/sweetpea/" className={a}>スイートピーの切り花の手入れ</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
       headline="デルフィニウムの切り花の日持ちは10日間程度｜水揚げの方法と水の量【2026年】"
-      description="デルフィニウムの切り花の日持ちは、適切に処理されたもので常温10日間程度、高温で1週間程度が目安です（農研機構のマニュアル）。花瓶の水は浅めにし、元気がないときは水切りや湯揚げをします（青山フラワーマーケット・FLOWERの案内）。葉の取り方と置き場所も出典つきでまとめています。"
+      description="デルフィニウムの切り花の日持ちは、適切に処理されたもので常温10日間程度、高温で1週間程度が目安です（農研機構のマニュアル）。花瓶の水は浅めにし、元気がないときは水切りや湯揚げをします（青山フラワーマーケット・FLOWERの案内）。葉の取り方と置き場所もまとめています。"
     />
   );
 }
