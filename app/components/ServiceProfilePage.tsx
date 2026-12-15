@@ -154,7 +154,7 @@ export default function ServiceProfilePage({ p }: { p: ServiceProfile }) {
               <p className="text-xs text-[#6B6F6A]">
                 {p.shortName}の公式サイトは{" "}
                 <a href={p.officialUrl} target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">{p.officialLabel}</a>{" "}
-                です（当サイトは比較・情報サイトであり、{p.shortName}とは提携していません）。
+                です（当サイトは比較・情報サイトであり、{p.affiliate ? "公式サイトではありません。本ページには広告リンクがあります" : `${p.shortName}とは提携していません`}）。
               </p>
             </div>
           </PageHero>

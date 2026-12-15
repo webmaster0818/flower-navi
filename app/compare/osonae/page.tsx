@@ -243,6 +243,7 @@ export default function OsonaePage() {
               <li><Link href="/guides/obon/" className="text-[#2F5B43] underline">お盆・新盆（初盆）の花の用意</Link></li>
               <li><Link href="/guides/ohigan/" className="text-[#2F5B43] underline">お彼岸の花・2026年の日程と手配時期</Link></li>
               <li><Link href="/compare/ryokin/" className="text-[#2F5B43] underline">花のサブスク料金を総額で比較</Link></li>
+              <li><Link href="/services/hanaprime/" className="text-[#2F5B43] underline">ハナプライムの口コミ・評判とお供え花コースの料金</Link></li>
             </ul>
           </div>
         </section>

@@ -244,6 +244,15 @@ export const SRC1215 = {
   flowerStrelitzia: "https://flowr.is/articles/290",
 } as const;
 
+// 2026-12-15 に開いて確認した公的資料（guides/bara・calla・stock・hanataba の水切れ・低温・日持ちの試験値で使用）
+export const SRC1215C = {
+  naroTeion: "https://www.naro.go.jp/publicity_report/publication/files/nivfs_kiribana_teionkanri_gijutsu.pdf",
+  nagasakiBentneck: "https://www.pref.nagasaki.jp/e-nourin/nougi/theme/result/H17seika-jyouhou/sidou/S-17-11.pdf",
+  fukuokaRose: "https://www.farc.pref.fukuoka.jp/farc/seika/seikah2-6/5-42.pdf",
+  tottoriStock: "https://www.pref.tottori.lg.jp/secure/1289920/sutokkuhinsituhozi.pdf",
+  chibaCalla: "https://www.pref.chiba.lg.jp/ninaite/shikenkenkyuu/documents/r5n0508.pdf",
+} as const;
+
 // 2026-12-15（深夜4時の回）に開いて確認した公式・公的資料（guides/curcuma・solidago で使用）
 export const SRC1215B = {
   naroManual: "https://www.naro.go.jp/publicity_report/publication/files/edcb9923a9466fcdda29000057daa99e.pdf",

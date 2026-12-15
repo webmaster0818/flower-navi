@@ -278,6 +278,7 @@ export default function ButsudanGuidePage() {
             <div className="flex flex-wrap gap-3 mb-8 text-sm">
               <a href="/compare/cheap/" className="inline-block bg-[#EDF3EE] text-[#2F5B43] font-bold rounded-lg px-4 py-2 hover:bg-[#dfeae1] transition">→ 安い花のサブスク比較ランキングを見る</a>
               <a href="/guides/obon/" className="inline-block bg-[#EDF3EE] text-[#2F5B43] font-bold rounded-lg px-4 py-2 hover:bg-[#dfeae1] transition">→ お盆・新盆のお供えの花を用意する方法</a>
+              <a href="/services/hanaprime/" className="inline-block bg-[#EDF3EE] text-[#2F5B43] font-bold rounded-lg px-4 py-2 hover:bg-[#dfeae1] transition">→ ハナプライムの口コミ・評判とお供え花コースを見る</a>
             </div>
 
             {/* Comparison Table */}
