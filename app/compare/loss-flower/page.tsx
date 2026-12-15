@@ -34,7 +34,7 @@ const faqItems = [
   },
   {
     q: "ロスフラワーの定期便で、送料込みで最も安いのはどれですか？",
-    a: "2026年12月1日に公式サイトで確認した範囲では、FORESTYのSoil Plan（700円＋送料360円＝1回1,060円・3本以上）です。タスハナで新規に申し込める最安は+live for flowers（1,100円＋送料330円＝1回1,430円・5本以上）です。タスハナの660円の+act for flowersは、2026年12月2日出荷分から新規申し込みの受付が停止されます。",
+    a: "2026年12月1日に公式サイトで確認した範囲では、FORESTYのSoil Plan（700円＋送料360円＝1回1,060円・3本以上）です。タスハナで新規に申し込める最安は+live for flowers（1,100円＋送料330円＝1回1,430円・5本以上）です。タスハナの送料は2027年1月27日出荷分から358円になり、1回1,458円に変わります（2026年12月15日公式確認）。タスハナの660円の+act for flowersは、2026年12月2日出荷分から新規申し込みの受付が停止されます。",
   },
   {
     q: "途中で解約できますか？",
@@ -56,7 +56,7 @@ const articleLd = {
   headline: "ロスフラワーの定期便の比較｜タスハナ・FORESTYの料金・1本あたりの単価・解約条件",
   description: "ロスフラワーを届ける定期便2社の料金・本数・お届け方法・配送地域・解約条件を2026年12月1日に公式サイトで確認し、送料込みの1本あたりの単価を試算して比較しています。",
   datePublished: "2026-12-01T00:00:00+09:00",
-  dateModified: "2026-12-01T00:00:00+09:00",
+  dateModified: "2026-12-15T00:00:00+09:00",
   author: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com/about/" },
   publisher: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://ohana-delivery.com/compare/loss-flower/" },
@@ -110,6 +110,7 @@ export default function LossFlowerComparePage() {
               <p className="font-bold text-[#2F5B43] mb-3">タスハナとFORESTYの違い（{V}公式確認）</p>
               <ul className="space-y-2 text-sm text-[#3F443E] leading-relaxed">
                 <li>・<strong>送料込みの1回の料金が最も安い</strong>のは FORESTY の Soil Plan（1,060円・3本以上）です。タスハナで新規に申し込める最安は +live for flowers（1,430円・5本以上）です。</li>
+                <li>・<strong>タスハナの送料改定</strong>：送料は2027年1月27日出荷分から、330円が358円に変わります。送料込みの1回は +live が1,458円、+feel が1,788円です（公式のお知らせ・2026年12月15日確認。合計は当サイトの計算）。</li>
                 <li>・<strong>1本あたりの単価</strong>（送料込み・最低本数で計算）は、タスハナ +feel for flowers の約251円が最も低く、FORESTY の Bloom Plan（約273円）が続きます。</li>
                 <li>・<strong>解約の条件</strong>が大きく異なります。タスハナは5回以上の出荷が前提で、5回未満の解約は原則として受け付けていません。FORESTY はいつでも解約でき、解約料はかかりません。</li>
                 <li>・<strong>受け取り方</strong>：タスハナは全プランがポスト投函です。FORESTY はポスト投函（Soil・Seed）と手渡しの宅配（Root・Stem・Bloom）から選べます。</li>
@@ -153,6 +154,7 @@ export default function LossFlowerComparePage() {
             </div>
             <ul className="mt-4 space-y-2 text-xs text-[#6B6F6A] leading-relaxed">
               <li>※タスハナの本数は「花・葉物合わせて」の品目数・本数です。料金は税込表示（+live 税抜1,000円・+feel 税抜1,300円）です。</li>
+              <li>※タスハナの送料は330円（2027年1月27日出荷分から358円）です。改定後の1本あたりは +live が約292円、+feel が約255円で、単価の順位は変わりません。</li>
               <li>※FORESTY のプラン価格（「700円/回」など）には税込・税抜の表記がありません。送料はポスト投函が全国一律360円、手渡しが全国一律550円です（よくある質問）。支払額は申し込み画面でご確認ください。</li>
               <li>出典：<a href={TASU} {...ext} className={a}>+hana（タスハナ）公式サイト</a>・<a href={FOR_PLAN} {...ext} className={a}>FORESTY 定期便プラン</a>・<a href={FOR_FAQ} {...ext} className={a}>FORESTY よくある質問</a>（いずれも{V}確認）。</li>
             </ul>
@@ -166,11 +168,11 @@ export default function LossFlowerComparePage() {
               タスハナは5回以上の出荷が前提のため、試しに始める場合でも5回分の支払いが必要です。FORESTY は回数の条件がないため、1回で解約した場合の金額になります。
             </p>
             <ul className="space-y-2 text-sm text-[#3F443E] leading-relaxed">
-              <li>・タスハナ +live for flowers：1,430円×5回＝<strong>7,150円</strong>（月1回なら約5か月、隔週1回なら約10週間）</li>
-              <li>・タスハナ +feel for flowers：1,760円×5回＝<strong>8,800円</strong></li>
+              <li>・タスハナ +live for flowers：1,430円×5回＝<strong>7,150円</strong>（月1回なら約5か月、隔週1回なら約10週間。5回とも送料改定後の出荷なら7,290円）</li>
+              <li>・タスハナ +feel for flowers：1,760円×5回＝<strong>8,800円</strong>（5回とも送料改定後の出荷なら8,940円）</li>
               <li>・FORESTY Soil Plan：<strong>1,060円</strong>（1回で解約した場合）／Bloom Plan：<strong>3,550円</strong></li>
             </ul>
-            <p className="mt-4 text-xs text-[#6B6F6A] leading-relaxed">※公式の料金から当サイトが計算した金額です。お届け頻度は、タスハナが月1回／隔週1回、FORESTY が毎週・隔週・毎月から選べます。</p>
+            <p className="mt-4 text-xs text-[#6B6F6A] leading-relaxed">※公式の料金から当サイトが計算した金額です。タスハナは2027年1月27日出荷分から1回あたり28円上がるため、途中で改定をはさむ場合は、改定後の回数×28円が加わります。お届け頻度は、タスハナが月1回／隔週1回、FORESTY が毎週・隔週・毎月から選べます。</p>
           </div>
         </section>
 

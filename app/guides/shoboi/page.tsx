@@ -97,7 +97,7 @@ export default function ShoboboiGuidePage() {
               <ul className="text-sm text-[#4A4F49] space-y-1 mb-3">
                 <li>medelu Mini：748円（送料込み）・3〜4本</li>
                 <li>bloomee お試し：1,365円（花代980円＋送料385円）・4本以上</li>
-                <li>タスハナ +live：1,430円（1,100円＋送料330円）・5本以上</li>
+                <li>タスハナ +live：1,430円（1,100円＋送料330円）・5本以上。送料は2027年1月27日出荷分から358円になり、1回1,458円</li>
                 <li>AND PLANTS Standard：1,980円（送料込み）・6〜8本</li>
                 <li>LIFFT スタンダード：3,300円/月（送料込み）・9本前後</li>
               </ul>
@@ -150,7 +150,7 @@ export default function ShoboboiGuidePage() {
               <div className="bg-[#FFF8F0] rounded-md p-5 border border-[#F0E0D0]">
                 <h3 className="text-sm font-bold text-[#1F2420] mb-2">理由1：花屋の花束を想定している</h3>
                 <p className="text-sm text-[#4A4F49] leading-relaxed">
-                  花のサブスクの最安クラスのプランで届く本数は、タスハナ +live（1,100円＋送料330円）が5本以上（2026年11月25日公式確認。660円・3本以上の+actは新規受付終了）、medelu Mini（748円）が3〜4本、bloomeeお試し（980円＋送料385円）が4本以上です（2026年10月30日公式確認）。花屋の花束と同等のボリュームを想定していると、「しょぼい」と感じやすくなります。ポスト投函に対応したサービスは箱のサイズに制限があるため、本数が限られるのは構造上の制約によるものです。
+                  花のサブスクの最安クラスのプランで届く本数は、タスハナ +live（1,100円＋送料330円。送料は2027年1月27日出荷分から358円）が5本以上（2026年11月25日公式確認。660円・3本以上の+actは新規受付終了）、medelu Mini（748円）が3〜4本、bloomeeお試し（980円＋送料385円）が4本以上です（2026年10月30日公式確認）。花屋の花束と同等のボリュームを想定していると、「しょぼい」と感じやすくなります。ポスト投函に対応したサービスは箱のサイズに制限があるため、本数が限られるのは構造上の制約によるものです。
                 </p>
               </div>
               <div className="bg-[#FFF8F0] rounded-md p-5 border border-[#F0E0D0]">
@@ -246,8 +246,8 @@ export default function ShoboboiGuidePage() {
                     <td className="font-medium text-[#1F2420]">タスハナ</td>
                     <td>+live 1,100円/回（2026年11月25日公式確認）</td>
                     <td>5本以上</td>
-                    <td>330円</td>
-                    <td className="font-bold text-[#2F5B43]">約286円（送料込み）</td>
+                    <td>330円（2027年1月27日出荷分から358円）</td>
+                    <td className="font-bold text-[#2F5B43]">約286円（送料込み。送料改定後は約292円）</td>
                   </tr>
                   <tr>
                     <td className="font-medium text-[#1F2420]">medelu</td>
@@ -284,7 +284,7 @@ export default function ShoboboiGuidePage() {
             <div className="mt-6 bg-[#F6F4EF] rounded-md p-5 border border-[#DEDAD2]">
               <h3 className="text-sm font-bold text-[#1F2420] mb-2">1本あたりの価格の計算例</h3>
               <p className="text-sm text-[#4A4F49] leading-relaxed">
-                medelu Miniは748円（送料込み・3〜4本）で1本あたり約187〜249円です（2026年10月22日公式確認）。タスハナで新規に申し込める最安の+live for flowersは1,100円（5本以上・送料330円は別）で1本あたり約220円です（2026年11月25日公式確認。660円の+actは新規受付終了）。花屋の店頭価格は店舗や花の種類によって異なるため、当サイトでは一律の相場は示していません。比べる場合は、本数と送料を含めた総額で比較してください。
+                medelu Miniは748円（送料込み・3〜4本）で1本あたり約187〜249円です（2026年10月22日公式確認）。タスハナで新規に申し込める最安の+live for flowersは1,100円（5本以上・送料330円は別。送料は2027年1月27日出荷分から358円）で1本あたり約220円です（2026年11月25日公式確認。660円の+actは新規受付終了）。花屋の店頭価格は店舗や花の種類によって異なるため、当サイトでは一律の相場は示していません。比べる場合は、本数と送料を含めた総額で比較してください。
               </p>
             </div>
           </div>
@@ -462,7 +462,7 @@ export default function ShoboboiGuidePage() {
               <div className="border-l-4 border-[#2F5B43] bg-[#F6F4EF] p-5">
                 <h3 className="font-bold text-[#1F2420] mb-2">⑤ 価格と本数の表記を確認する</h3>
                 <p className="text-sm text-[#4A4F49] leading-relaxed">
-                  公式の表記では、medelu Miniは748円で3〜4本、Liteは1,330円で5〜6本、Basicは2,330円で6〜9本（いずれも送料込み）、タスハナの+live for flowersは1,100円で5本以上（送料330円は別）、LIFFTのスタンダードは3,300円/月で合計9本前後です（2026年10月22日公式確認）。申し込む前に価格と本数の表記をあわせて確認し、届く量の期待値を決めておくことをおすすめします。
+                  公式の表記では、medelu Miniは748円で3〜4本、Liteは1,330円で5〜6本、Basicは2,330円で6〜9本（いずれも送料込み）、タスハナの+live for flowersは1,100円で5本以上（送料330円は別。2027年1月27日出荷分から358円）、LIFFTのスタンダードは3,300円/月で合計9本前後です（2026年10月22日公式確認）。申し込む前に価格と本数の表記をあわせて確認し、届く量の期待値を決めておくことをおすすめします。
                 </p>
               </div>
             </div>

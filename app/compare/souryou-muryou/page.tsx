@@ -122,7 +122,7 @@ export default function SouryouMuryouPage() {
               送料無料が重要な理由
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
-              花のサブスクを選ぶ際は花代に注目しがちですが、<strong>送料を含めた総額</strong>で比較することが重要です。送料は、たとえばbloomeeは1回385〜550円（プランにより異なる）、タスハナは1回330円です（2026年10月22日公式確認）。隔週配送で年24回届く場合、送料だけで年間7,920円（330円×24回）〜13,200円（550円×24回）になります。
+              花のサブスクを選ぶ際は花代に注目しがちですが、<strong>送料を含めた総額</strong>で比較することが重要です。送料は、たとえばbloomeeは1回385〜550円（プランにより異なる）、タスハナは1回330円です（2026年10月22日公式確認。2027年1月27日出荷分から358円・12月15日公式確認）。隔週配送で年24回届く場合、送料だけで年間7,920円（330円×24回）〜13,200円（550円×24回）になります。
             </p>
             <div className="bg-[#EDF1EC] rounded-md p-5 border border-[#C8D8CB]">
               <h3 className="text-sm font-bold text-[#1F2420] mb-3">年間送料シミュレーション（隔週配送の場合）</h3>
@@ -132,7 +132,7 @@ export default function SouryouMuryouPage() {
                   <span className="font-bold text-[#B0694F]">年間 9,240円</span>
                 </div>
                 <div className="flex justify-between py-2 border-b border-[#C8D8CB]">
-                  <span className="text-[#4A4F49]">送料330円のサービス（タスハナ等）</span>
+                  <span className="text-[#4A4F49]">送料330円のサービス（タスハナ。2027年1月27日出荷分から358円になり、年間8,592円）</span>
                   <span className="font-bold text-[#B0694F]">年間 7,920円</span>
                 </div>
                 <div className="flex justify-between py-2">
@@ -229,9 +229,9 @@ export default function SouryouMuryouPage() {
                   <tr className="border-b border-[#DEDAD2]">
                     <td className="px-3 py-2 text-[#1F2420]">タスハナ +live</td>
                     <td className="px-3 py-2 text-center">1,100円</td>
-                    <td className="px-3 py-2 text-center text-[#B0694F]">330円</td>
-                    <td className="px-3 py-2 text-center">1,430円</td>
-                    <td className="px-3 py-2 text-center text-[#B0694F]">7,920円</td>
+                    <td className="px-3 py-2 text-center text-[#B0694F]">330円<span className="block text-xs">（2027年1月27日出荷分から358円）</span></td>
+                    <td className="px-3 py-2 text-center">1,430円<span className="block text-xs">（改定後1,458円）</span></td>
+                    <td className="px-3 py-2 text-center text-[#B0694F]">7,920円<span className="block text-xs">（改定後8,592円）</span></td>
                   </tr>
                   <tr className="border-b border-[#DEDAD2]">
                     <td className="px-3 py-2 text-[#1F2420]">bloomee お試し</td>
@@ -250,7 +250,7 @@ export default function SouryouMuryouPage() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-[#6B6F6A] mt-3">※ 年間送料は、隔週（月2回・年24回）配送の場合で計算しています。タスハナは新規に申し込める最安の+liveで計算しています（660円の+actは新規申し込みの受付を終了・2026年11月25日公式確認）。</p>
+            <p className="text-xs text-[#6B6F6A] mt-3">※ 年間送料は、隔週（月2回・年24回）配送の場合で計算しています。タスハナは新規に申し込める最安の+liveで計算しています（660円の+actは新規申し込みの受付を終了・2026年11月25日公式確認）。タスハナの送料は2027年1月27日出荷分から358円に変わります（公式のお知らせ・2026年12月15日確認）。「改定後」は送料358円で計算した金額です。</p>
           </div>
         </section>
 

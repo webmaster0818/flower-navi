@@ -24,7 +24,7 @@ const faqItems = [
   },
   {
     q: "送料込みの料金なのはどのサービスですか？",
-    a: "medeluとhanamekuは送料込みの料金です。medeluは北海道・東北のLite以上のコースに遠隔地送料が加わります（Miniは対象外）。bloomeeは花代とは別に送料385円（お試し・グリーン）、タスハナは送料330円が毎回かかります。",
+    a: "medeluとhanamekuは送料込みの料金です。medeluは北海道・東北のLite以上のコースに遠隔地送料が加わります（Miniは対象外）。bloomeeは花代とは別に送料385円（お試し・グリーン）、タスハナは送料330円（2027年1月27日出荷分から358円）が毎回かかります。",
   },
   {
     q: "最安プランで何本くらいの花が届きますか？",
@@ -36,7 +36,7 @@ const faqItems = [
   },
   {
     q: "2回受け取るといくらかかりますか？",
-    a: "送料込みの1回あたりの総額×2回で、medelu Mini 1,496円、hanamekuライト 2,420円、bloomeeお試し 2,730円、タスハナ+live 2,860円です。お届けの間隔（毎週・隔週など）の選択肢はサービスごとに異なるため、各公式サイトでご確認ください。",
+    a: "送料込みの1回あたりの総額×2回で、medelu Mini 1,496円、hanamekuライト 2,420円、bloomeeお試し 2,730円、タスハナ+live 2,860円（2027年1月27日出荷分からの送料358円では2,916円）です。お届けの間隔（毎週・隔週など）の選択肢はサービスごとに異なるため、各公式サイトでご確認ください。",
   },
   {
     q: "ポストに届く安いプランはどれですか？",
@@ -100,14 +100,14 @@ const rankingData = [
     nameJa: "+hana",
     plan: "+liveプラン",
     price: 1100,
-    shippingLabel: "330円",
+    shippingLabel: "330円（2027年1月27日出荷分から358円）",
     total: 1430,
     flowers: "5品目・5本以上",
     delivery: "ポスト投函",
     minOrders: "5回以上の出荷が前提",
     quality: "当サイト未確認",
     url: "/services/tasuhana/",
-    highlight: "花代1,100円＋送料330円で1回1,430円です。5回以上の出荷を前提とした定期便です。花代660円の+actプランは新規申し込みの受付を終了しています（2026年11月13日の公式のお知らせ・2026年12月6日確認）。",
+    highlight: "花代1,100円＋送料330円で1回1,430円です。送料は2027年1月27日出荷分から358円になり、1回1,458円に変わります（2026年12月15日公式確認）。5回以上の出荷を前提とした定期便です。花代660円の+actプランは新規申し込みの受付を終了しています（2026年11月13日の公式のお知らせ・2026年12月6日確認）。",
     color: "#6B7280",
   },
 ];
@@ -213,7 +213,7 @@ export default function FiveHundredYenPage() {
               当サイトが公式サイトで確認した範囲（2026年12月6日に4社の最安プランを再確認）では、花代が500円台の定期便は見つかりませんでした。花代が最も安いのはmedeluのMiniコースで1回748円（税込・送料込み）です。花代660円だったタスハナ（+hana）の+actプランは、新規申し込みの受付を終了しています（2026年11月13日の公式のお知らせ・2026年12月6日確認）。花代とは別に送料がかかるサービスもあるため、送料を含めた総額で比較することが大切です。
             </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
-              例えば、タスハナの+liveプランは花代1,100円に送料330円が毎回かかるため、1回あたりの総額は1,430円になります。一方、花代748円のmedelu Miniは送料込みなので、総額はそのまま748円です。花代だけでは、実際の支出を正確に把握できません。
+              例えば、タスハナの+liveプランは花代1,100円に送料330円が毎回かかるため、1回あたりの総額は1,430円になります（送料は2027年1月27日出荷分から358円になり、総額は1,458円）。一方、花代748円のmedelu Miniは送料込みなので、総額はそのまま748円です。花代だけでは、実際の支出を正確に把握できません。
               </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
               当サイトでは、各サービスの最安プランを送料込みの総額で比較し、費用を抑えて利用できるサービスをご紹介します。1,000円前後で花のある暮らしを始めたい方はご参照ください。
@@ -232,7 +232,7 @@ export default function FiveHundredYenPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#2F5B43] mt-0.5 shrink-0">--</span>
-                  <span>タスハナの660円の+actは新規受付を終了。新規に申し込める+liveは送料込み1,430円/回で、5回以上の出荷が前提</span>
+                  <span>タスハナの660円の+actは新規受付を終了。新規に申し込める+liveは送料込み1,430円/回（送料改定により2027年1月27日出荷分から1,458円）で、5回以上の出荷が前提</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#2F5B43] mt-0.5 shrink-0">--</span>
@@ -298,8 +298,8 @@ export default function FiveHundredYenPage() {
                     <td className="px-3 py-3 font-bold text-[#6B7280]">4位</td>
                     <td className="px-3 py-3 font-bold text-[#1F2420]">タスハナ +liveプラン</td>
                     <td className="px-3 py-3 text-center">1,100円</td>
-                    <td className="px-3 py-3 text-center">330円</td>
-                    <td className="px-3 py-3 text-center font-bold">1,430円</td>
+                    <td className="px-3 py-3 text-center">330円<span className="block text-xs">（2027年1月27日出荷分から358円）</span></td>
+                    <td className="px-3 py-3 text-center font-bold">1,430円<span className="block text-xs font-normal">（改定後1,458円）</span></td>
                     <td className="px-3 py-3 text-center">5品目・5本以上</td>
                     <td className="px-3 py-3 text-center">5回以上が前提</td>
                   </tr>
@@ -403,8 +403,8 @@ export default function FiveHundredYenPage() {
               <h3 className="text-sm font-bold text-[#1F2420] mb-3">具体例による比較</h3>
               <div className="space-y-3 text-sm">
                 <div className="flex items-center justify-between py-2 border-b border-[#DEDAD2]">
-                  <span className="text-[#4A4F49]">タスハナ +live: 花代1,100円 + 送料330円</span>
-                  <span className="font-bold text-[#1F2420]">= 1,430円/回</span>
+                  <span className="text-[#4A4F49]">タスハナ +live: 花代1,100円 + 送料330円（2027年1月27日出荷分から358円）</span>
+                  <span className="font-bold text-[#1F2420]">= 1,430円/回（改定後1,458円）</span>
                 </div>
                 <div className="flex items-center justify-between py-2 border-b border-[#DEDAD2]">
                   <span className="text-[#4A4F49]">medelu Mini: 748円（送料込み）</span>
@@ -446,7 +446,7 @@ export default function FiveHundredYenPage() {
                 {
                   num: "2",
                   title: "回数の条件により、すぐには解約できない",
-                  text: "bloomeeは最初の4回の受け取りが必要で、お試しプランでも最低1,365円×4回＝5,460円かかります。タスハナは5回以上の出荷が前提（+liveで最低1,430円×5回＝7,150円）、hanamekuは初回の解約ができません。1回試して判断したい場合は、申し込む前に各社の解約条件をご確認ください。medeluは公式に最低利用回数の記載がありません。",
+                  text: "bloomeeは最初の4回の受け取りが必要で、お試しプランでも最低1,365円×4回＝5,460円かかります。タスハナは5回以上の出荷が前提（+liveで最低1,430円×5回＝7,150円。5回とも2027年1月27日以降の出荷なら送料改定により7,290円）、hanamekuは初回の解約ができません。1回試して判断したい場合は、申し込む前に各社の解約条件をご確認ください。medeluは公式に最低利用回数の記載がありません。",
                 },
                 {
                   num: "3",
@@ -560,7 +560,7 @@ export default function FiveHundredYenPage() {
               花代500円台の定期便は、確認した範囲では見つかりませんでした。送料込みの総額で最も安いのは<strong>medelu Miniコース（748円/回・送料込み）</strong>です。公式に最低利用回数の記載がなく、ポストで受け取れます。
             </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4 max-w-2xl mx-auto text-left">
-              タスハナは花代660円の+actの新規受付を終了しており、新規に申し込める<strong>+live（1,100円＋送料330円＝1,430円/回）</strong>は5回以上の出荷が前提です（2026年12月6日公式確認）。初回のみ受け取って試したい場合は、初回の解約ができない<strong>hanameku（1,210円/回）</strong>より、medeluのほうが条件は緩やかです。
+              タスハナは花代660円の+actの新規受付を終了しており、新規に申し込める<strong>+live（1,100円＋送料330円＝1,430円/回）</strong>は5回以上の出荷が前提です（2026年12月6日公式確認）。送料は2027年1月27日出荷分から358円になり、1回1,458円に変わります（2026年12月15日公式確認）。初回のみ受け取って試したい場合は、初回の解約ができない<strong>hanameku（1,210円/回）</strong>より、medeluのほうが条件は緩やかです。
             </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8 max-w-2xl mx-auto text-left">
               価格だけでなく、花の本数・品質・回数の条件の有無・配送方法などを総合的に判断することが大切です。初めての方には、回数の条件が少ないサービスから試す方法をおすすめします。

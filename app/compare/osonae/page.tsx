@@ -121,7 +121,7 @@ export default function OsonaePage() {
               </div>
             </div>
             <p className="mt-4 text-xs text-[#6B6F6A] leading-relaxed">
-              ※タスハナ（新規に申し込める＋liveプラン1,100円〜＋送料330円。660円の＋actは新規申し込みの受付を終了・2026年11月25日公式確認）はさらに安価ですが、ロスフラワーのおまかせ定期便で、色指定・日時指定・ラッピングに対応していないため、お供えの用途には適していません。価格はいずれも{OSONAE_VERIFIED}時点の公式確認値です。
+              ※タスハナ（新規に申し込める＋liveプラン1,100円〜＋送料330円（2027年1月27日出荷分から358円）。660円の＋actは新規申し込みの受付を終了・2026年11月25日公式確認）はさらに安価ですが、ロスフラワーのおまかせ定期便で、色指定・日時指定・ラッピングに対応していないため、お供えの用途には適していません。価格はいずれも{OSONAE_VERIFIED}時点の公式確認値です。
             </p>
             <p className="mt-3 text-sm text-[#4A4F49] leading-relaxed">
               仏花に向く花・避ける花やお手入れの基本は、<Link href="/guides/butsudan/" className="text-[#2F5B43] underline">仏壇に供える仏花の選び方・お手入れガイド</Link>で詳しく解説しています。
