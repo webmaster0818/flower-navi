@@ -96,6 +96,7 @@ const groups: { heading: string; note: string; items: { href: string; label: str
       { href: "/guides/annabelle/", label: "アナベルの切り花の手入れ", desc: "アジサイの切り花で確かめられた日持ちの日数と、染めたアナベルが早く萎れる場合の条件をまとめています。" },
       { href: "/guides/allium/", label: "アリウムの切り花の手入れ", desc: "小花が半分開くまでの日数と、茎が黄色くなる割合を温度別に比べた試験結果をまとめています。" },
       { href: "/guides/nigella/", label: "ニゲラの切り花の手入れ", desc: "水切りと湯揚げの手順と、花びらに見える萼片が落ちる原因になるエチレンの避け方を解説します。" },
+      { href: "/guides/matricaria/", label: "マトリカリアの切り花の手入れ", desc: "生ける水に加える糖と抗菌剤で日持ちが延びた試験結果と、水揚げの手順をまとめています。" },
       { href: "/guides/nagamochi-shurui/", label: "長持ちする切り花の種類", desc: "農研機構の一覧から40品目の日持ちの日数を、長い順に並べて比較します。" },
       { href: "/guides/freesia/", label: "フリージアの切り花の手入れ", desc: "葉の間引きと萎れたつぼみの取り方、深水から浅水への切り替えをまとめています。" },
       { href: "/guides/fuyu/", label: "冬の切り花の手入れ", desc: "暖房の風を避ける理由と生ける水の温度、水換えの間隔を4社の案内で比較します。" },
