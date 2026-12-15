@@ -59,7 +59,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>冬に出回る花の手入れは<Link href="/guides/matsu/" className={a}>松</Link>・<Link href="/guides/habotan/" className={a}>葉牡丹</Link>・<Link href="/guides/suisen/" className={a}>水仙</Link>・<Link href="/guides/stock/" className={a}>ストック</Link>・<Link href="/guides/sweetpea/" className={a}>スイートピー</Link>・<Link href="/guides/pansy/" className={a}>パンジー</Link>・<Link href="/guides/dracaena/" className={a}>ドラセナ</Link>の各ページをご覧ください。季節を問わない基本は<Link href="/guides/nagamochi/" className={a}>切り花を長持ちさせる方法</Link>にまとめています。</>}
+      related={<>部屋ごとの向き不向きは<Link href="/guides/kabin-okibasho/" className={a}>花瓶の置き場所</Link>をご覧ください。冬に出回る花の手入れは<Link href="/guides/matsu/" className={a}>松</Link>・<Link href="/guides/habotan/" className={a}>葉牡丹</Link>・<Link href="/guides/suisen/" className={a}>水仙</Link>・<Link href="/guides/stock/" className={a}>ストック</Link>・<Link href="/guides/sweetpea/" className={a}>スイートピー</Link>・<Link href="/guides/pansy/" className={a}>パンジー</Link>・<Link href="/guides/dracaena/" className={a}>ドラセナ</Link>の各ページをご覧ください。季節を問わない基本は<Link href="/guides/nagamochi/" className={a}>切り花を長持ちさせる方法</Link>にまとめています。</>}
       headline="冬の切り花の手入れ｜暖房・置き場所・水換えの頻度を公式で比較"
       description="冬に切り花を長持ちさせる方法を、ハイポネックス・日比谷花壇・クリザール・FLOWERの公式ページで2026年12月6日に確認しました。暖房の風を避ける理由、水が凍る場所の注意、生ける水の温度、気温が低い時期の水換えの間隔を会社ごとに比較しています。"
     />

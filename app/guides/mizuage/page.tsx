@@ -63,7 +63,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>茎を切る道具は<Link href="/guides/hanabasami/" className={a}>花ばさみの選び方</Link>、水揚げ後に加える延命剤は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花束で受け取った花は<Link href="/guides/hanataba/" className={a}>花束をもらったら最初にすること</Link>、花瓶に入れる水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>をご覧ください。花の種類別の手入れは<Link href="/guides/bara/" className={a}>バラの切り花</Link>・<Link href="/guides/tulip/" className={a}>チューリップの切り花</Link>に掲載しています。</>}
+      related={<>しおれた花を戻す手順は<Link href="/guides/fukkatsu/" className={a}>しおれた切り花を復活させる方法</Link>、茎を切る道具は<Link href="/guides/hanabasami/" className={a}>花ばさみの選び方</Link>、水揚げ後に加える延命剤は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花束で受け取った花は<Link href="/guides/hanataba/" className={a}>花束をもらったら最初にすること</Link>、花瓶に入れる水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>をご覧ください。花の種類別の手入れは<Link href="/guides/bara/" className={a}>バラの切り花</Link>・<Link href="/guides/tulip/" className={a}>チューリップの切り花</Link>に掲載しています。</>}
       headline="花の水揚げの方法｜水切り・深水・湯揚げの手順をメーカー公式で比較"
       description="切り花の水揚げの方法（水切り・水折り・深水・割る・湯揚げ）を、ハイポネックス・クリザールと、hanameku・日比谷花壇・LIFFTなどの公式ページで2026年12月3日に確認しました。茎を切る長さ、吸水させる時間、湯揚げに対する各社の見解の違いをまとめています。"
     />

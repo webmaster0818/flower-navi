@@ -285,3 +285,25 @@ export const SRC1215D = {
   kumamotoAllium932: "https://www.pref.kumamoto.jp/uploaded/attachment/144941.pdf",
   kumamotoAllium746: "https://www.pref.kumamoto.jp/uploaded/attachment/224734.pdf",
 } as const;
+
+// 2026-12-16（深夜2時の回）に開いて確認した公式・公的資料（guides/casablanca・hana-kouka・fukkatsu・kabin-okibasho・bupleurum で使用）
+export const SRC1216 = {
+  naroManual: "https://www.naro.go.jp/publicity_report/publication/files/edcb9923a9466fcdda29000057daa99e.pdf",
+  naroVaseLife: "https://www.naro.go.jp/publicity_report/publication/archive/files/NIFS15-02.pdf",
+  naroStress: "https://www.naro.go.jp/publicity_report/press/laboratory/nivfs/135407.html",
+  chibaFlower: "https://www.h.chiba-u.jp/lab/fc/naturetherapy/pdf/flower2015.pdf",
+  maffAff: "https://www.maff.go.jp/j/pr/aff/2106/spe1_04.html",
+  niigataLily: "https://www.pref.niigata.lg.jp/site/nogyo-navi/flower-lily.html",
+  naganoKamiina: "https://www.pref.nagano.lg.jp/kamichi/nosei-aec/r6/hananoosewa.html",
+  naganoFlower: "https://www.pref.nagano.lg.jp/enchiku/sangyo/nogyo/engei-suisan/kaki/flower-market-2.html",
+  hyponex: "https://www.hyponex.co.jp/plantia/plantia-16997/",
+  afmCare: `${AFM}005.html`,
+  flowerCasablanca: "https://flowr.is/articles/219",
+  flowerLily: "https://flowr.is/articles/53",
+  flowerKusabana: "https://flowr.is/articles/225",
+  flowerBottle: "https://flowr.is/articles/174",
+  flowerIdea: "https://flowr.is/articles/148",
+  flowerHydrangea: "https://flowr.is/articles/252",
+  flowerGerbera: "https://flowr.is/articles/315",
+  flowerTulip: "https://flowr.is/articles/119",
+} as const;

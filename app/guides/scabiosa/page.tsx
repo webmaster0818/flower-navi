@@ -70,7 +70,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>同じく草花のように繊細な花は<Link href="/guides/nigella/" className={a}>ニゲラの切り花の手入れ</Link>・<Link href="/guides/delphinium/" className={a}>デルフィニウムの切り花の手入れ</Link>と<Link href="/guides/kasumisou/" className={a}>かすみ草の切り花の手入れ</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>と<Link href="/services/hanameku/" className={a}>hanameku</Link>をご覧ください。</>}
+      related={<>同じく延命剤の効果が小さい花は<Link href="/guides/bupleurum/" className={a}>ブプレウルムの切り花の手入れ</Link>、同じく草花のように繊細な花は<Link href="/guides/nigella/" className={a}>ニゲラの切り花の手入れ</Link>・<Link href="/guides/delphinium/" className={a}>デルフィニウムの切り花の手入れ</Link>と<Link href="/guides/kasumisou/" className={a}>かすみ草の切り花の手入れ</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>と<Link href="/services/hanameku/" className={a}>hanameku</Link>をご覧ください。</>}
       headline="スカビオサの切り花の手入れ｜湯揚げ・首が曲がる理由・日持ちの目安を公式で確認"
       description="スカビオサの切り花の手入れを、FLOWER・hanamekuの公式ページと農研機構の資料で2026年12月5日に確認しました。細い茎の扱い、しおれたときの湯揚げ、首が曲がって見える理由、葉の整理、日持ちの目安をまとめています。"
     />

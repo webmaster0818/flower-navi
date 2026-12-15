@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import Header from "@/app/components/Header";
 import PageHero from "@/app/components/PageHero";
@@ -145,7 +146,7 @@ export default function MeritDemeritGuidePage() {
                     <span className="bg-[#2F5B43] text-white text-xs font-bold rounded-md w-6 h-6 flex items-center justify-center shrink-0">{item.num}</span>
                     <h3 className="text-sm font-bold text-[#1F2420]">{item.title}</h3>
                   </div>
-                  <p className="text-sm text-[#4A4F49] leading-relaxed pl-8">{item.text}</p>
+                  <p className="text-sm text-[#4A4F49] leading-relaxed pl-8">{item.text}{item.num === "5" && <>実験の人数や条件は<Link href="/guides/hana-kouka/" className="text-[#2F5B43] underline">花を飾る効果</Link>にまとめています。</>}</p>
                 </div>
               ))}
             </div>
