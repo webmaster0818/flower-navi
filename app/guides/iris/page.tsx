@@ -59,7 +59,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>同じアヤメ科アヤメ属の花は<Link href="/guides/hanashobu/" className={a}>花菖蒲の切り花の手入れ</Link>、同じアヤメ科の花は<Link href="/guides/freesia/" className={a}>フリージアの切り花の手入れ</Link>、花の種類ごとの日持ちの日数は<Link href="/guides/nagamochi-shurui/" className={a}>長持ちする切り花の種類</Link>をご覧ください。</>}
+      related={<>同じく球根の花は<Link href="/guides/allium/" className={a}>アリウムの切り花の手入れ</Link>、同じアヤメ科アヤメ属の花は<Link href="/guides/hanashobu/" className={a}>花菖蒲の切り花の手入れ</Link>、同じアヤメ科の花は<Link href="/guides/freesia/" className={a}>フリージアの切り花の手入れ</Link>、花の種類ごとの日持ちの日数は<Link href="/guides/nagamochi-shurui/" className={a}>長持ちする切り花の種類</Link>をご覧ください。</>}
       headline="アイリスの切り花の手入れ｜切り戻す長さと球根切り花用の栄養剤を公式で確認"
       description="アイリスの切り花の手入れを、クリザールとFLOWERの公式ページ、青山フラワーマーケットの案内で2026年12月15日に確認しました。茎元を2〜5cm切り戻す手順、球根切り花用の栄養剤、置き場所、水の継ぎ足し方、花が保つ日数をまとめています。"
     />

@@ -66,7 +66,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>同じくエチレンに敏感な花は<Link href="/guides/kingyosou/" className={a}>金魚草の切り花の手入れ</Link>と<Link href="/guides/bluestar/" className={a}>ブルースターの切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、水揚げの基本は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>をご覧ください。</>}
+      related={<>同じくエチレンに敏感な花は<Link href="/guides/nigella/" className={a}>ニゲラの切り花の手入れ</Link>・<Link href="/guides/allium/" className={a}>アリウムの切り花の手入れ</Link>・<Link href="/guides/kingyosou/" className={a}>金魚草の切り花の手入れ</Link>と<Link href="/guides/bluestar/" className={a}>ブルースターの切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、水揚げの基本は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>をご覧ください。</>}
       headline="カンパニュラの切り花の手入れ｜日持ちの日数とつぼみを咲かせる延命剤を公的資料で確認"
       description="カンパニュラの切り花の手入れを、農研機構の資料とFLOWER・青山フラワーマーケットの公式ページで2026年12月14日に確認しました。茎の切り戻し、延命剤でつぼみの花が大きくなる理由、エチレンへの注意、出典によって異なる日持ちの日数をまとめています。"
     />

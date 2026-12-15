@@ -60,7 +60,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>ほかの枝ものの手入れは<Link href="/guides/edamono-mizuage/" className={a}>枝ものの水揚げ方法</Link>・<Link href="/guides/lilac/" className={a}>ライラック</Link>・<Link href="/guides/kodemari/" className={a}>コデマリ</Link>・<Link href="/guides/smoketree/" className={a}>スモークツリー</Link>の各ページをご覧ください。延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>にまとめています。</>}
+      related={<>同じく花木の切り花は<Link href="/guides/annabelle/" className={a}>アナベルの切り花の手入れ</Link>、ほかの枝ものの手入れは<Link href="/guides/edamono-mizuage/" className={a}>枝ものの水揚げ方法</Link>・<Link href="/guides/lilac/" className={a}>ライラック</Link>・<Link href="/guides/kodemari/" className={a}>コデマリ</Link>・<Link href="/guides/smoketree/" className={a}>スモークツリー</Link>の各ページをご覧ください。延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>にまとめています。</>}
       headline="ビバーナムの切り花の手入れ｜スノーボール・ティナスの水揚げと水の量を公式で確認"
       description="ビバーナム（スノーボール・ティナス・コンパクタ）の切り花の手入れを、FLOWERの公式ページで2026年12月6日に確認しました。枝の切り方と割り、ワタの取り方、水の量、水換えの間隔、栄養剤の扱いの違い、しおれたときの対処をまとめています。"
     />

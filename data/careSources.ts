@@ -264,3 +264,23 @@ export const SRC1215B = {
   flowerCurcumaKotoba: "https://flowr.is/articles/143",
   maffSolidago: "https://www.maff.go.jp/j/seisan/gizyutu/hukyu/h_zirei/brand/attach/pdf/kyusyu210525-7.pdf",
 } as const;
+
+// 2026-12-15（20:00 の回）に開いて確認した公式・公的資料（guides/cosmos・annabelle・allium・nigella で使用）
+export const SRC1215D = {
+  naroManual: "https://www.naro.go.jp/publicity_report/publication/files/edcb9923a9466fcdda29000057daa99e.pdf",
+  naroVaseLife: "https://www.naro.go.jp/publicity_report/publication/archive/files/NIFS15-02.pdf",
+  afmCare: `${AFM}005.html`,
+  afmHydrangea: `${AFM}025.html`,
+  flowerCosmos: "https://flowr.is/articles/198",
+  flowerHydrangea: "https://flowr.is/articles/252",
+  flowerHydrangeaMonth: "https://flowr.is/articles/13",
+  flowerHydrangeaDry: "https://flowr.is/articles/21",
+  flowerKusabana: "https://flowr.is/articles/225",
+  hortjHydrangea: "https://www.jstage.jst.go.jp/article/hortj/84/2/84_MI-016/_article/-char/ja/",
+  maffTeamAnnabelle: "https://www.maff.go.jp/j/seisan/kaki/flower/attach/pdf/f_japanflower-212.pdf",
+  fukuokaNigella: "https://www.jstage.jst.go.jp/article/fafrc/11/0/11_9/_article/-char/ja/",
+  kumamotoAllium930: "https://www.pref.kumamoto.jp/uploaded/attachment/144770.pdf",
+  kumamotoAllium931: "https://www.pref.kumamoto.jp/uploaded/attachment/144771.pdf",
+  kumamotoAllium932: "https://www.pref.kumamoto.jp/uploaded/attachment/144941.pdf",
+  kumamotoAllium746: "https://www.pref.kumamoto.jp/uploaded/attachment/224734.pdf",
+} as const;
