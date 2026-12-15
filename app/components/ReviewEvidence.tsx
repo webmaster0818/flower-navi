@@ -74,6 +74,8 @@ export function ReviewEvidence({ d, s }: { d: ReviewEvidenceData; s: Service }) 
         </div>
       </div>
 
+      {d.prosCons.length > 0 ? (
+        <>
       <h3 className="text-lg font-bold text-[#1F2420] mb-3">メリット・デメリットの一覧</h3>
       <div className="table-wrapper mb-8">
         <table className="w-full text-sm border-collapse">
@@ -95,6 +97,8 @@ export function ReviewEvidence({ d, s }: { d: ReviewEvidenceData; s: Service }) 
           </tbody>
         </table>
       </div>
+        </>
+      ) : null}
 
       {d.observations ? (
         <>

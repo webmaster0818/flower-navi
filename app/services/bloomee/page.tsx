@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import Header from "@/app/components/Header";
 import { SERVICES } from "@/data/services";
 import { findReviewEvidence } from "@/data/reviewEvidence";
-import { CompareSection, OfficialPlans, ReviewEvidence, ReviewVerdict } from "@/app/components/ReviewEvidence";
+import { CompareSection, ReviewEvidence, ReviewVerdict } from "@/app/components/ReviewEvidence";
 import PageHero from "@/app/components/PageHero";
 
 /* 料金は単一データソース(services.ts)を参照（公式確認済み・ページ間のズレ防止） */
@@ -15,8 +15,8 @@ const RE = findReviewEvidence("bloomee");
 /* ─── FAQ Data ─── */
 const faqItems = [
   {
-    q: "bloomee（ブルーミー）の口コミ・評判は悪いのですか？",
-    a: "良い口コミは「ポスト投函で不在でも受け取れる」「花代980円〜で始めやすい」「季節の花が届く」が中心です。一方で、みん評（掲載562件・2026年10月14日確認）などでは「花がしおれていた・同じ花が続く」「最初の4回は解約できず途中解約料がかかる」「解約がわかりにくい」といった厳しい声も多く見られます。4回受け取る前提であれば有力な候補ですが、1〜2回だけ試したい方には適していません。",
+    q: "ブルーミーの評判は良いですか、悪いですか？",
+    a: "口コミサイトの評価は厳しめです。みん評の掲載562件を数えたブログ記事（2026年10月10日時点）では、★が付いた480件のうち★1が341件（約71%）、★4以上が29件でした。ただし投稿の半数以上は2020〜2021年のもので、みん評自身も厳しい意見が集まりやすいと注記しています。SNSやレビュー記事では、ポストで受け取れる手軽さや、季節の花が届く楽しさを評価する声もあります。4回受け取る前提で試せる方には候補になり、1〜2回だけ試したい方には適していません。",
   },
   {
     q: "ブルーミーライフ（bloomee）のメリット・デメリットは何ですか？",
@@ -24,15 +24,11 @@ const faqItems = [
   },
   {
     q: "ブルーミーの花の品質やボリュームについての口コミはどうですか？",
-    a: "口コミサイトのみん評（掲載562件・2026年10月14日確認）では、しおれ・同じ花が続くといった品質への不満が多く見られます。一方、複数回受け取った方のレビュー記事では、花持ちは1〜2週間程度で回や季節によって差がある、お試しプラン（公式の表記は4本以上・約18〜25cm）は最初は少なく感じても飾ると寂しくない、という記録が中心です。",
-  },
-  {
-    q: "ブルーミーの悪い口コミで多い内容は何ですか？",
-    a: "多いのは、①花の状態のばらつき（しおれ・同じ花が続く。夏場のポスト投函で増える傾向があります）、②最初の4回の受け取りが必要で、4回未満の解約は途中解約料がかかること、③解約・スキップの手続きがわかりにくいこと、の3点です。送料が毎回別にかかるため、「980円」という表記から受ける印象より高いという声もあります。",
+    a: "口コミサイトのみん評（掲載562件・2026年10月10日時点）では、しおれ・同じ花が続くといった品質への不満が多く見られます。一方、複数回受け取った方のレビュー記事では、花持ちは1〜2週間程度で回や季節によって差がある、お試しプラン（公式の表記は4本以上・約18〜25cm）は最初は少なく感じても飾ると寂しくない、という記録が中心です。",
   },
   {
     q: "ブルーミーは「ひどい」という口コミは本当ですか？",
-    a: "みん評（掲載562件・2026年10月14日確認）では「花がしおれていた」「同じ花が続く」「写真より少ない」「解約がわかりにくい」といった厳しい声が多く、そうした口コミがあるのは事実です。一方、複数回受け取ったレビュー記事では、花持ちは1〜2週間程度で回や季節による差があるという記録が中心です。公式の特定商取引法に基づく表記では、定期便は到着予定日から2週間以内に問い合わせフォームで連絡すれば、不具合があれば返金または代品発送の対象です（2026年10月27日確認）。",
+    a: "「花がしおれていた」「同じ花が続く」「写真より少ない」「解約がわかりにくい」という厳しい口コミがあるのは事実です。一方、複数回受け取ったレビュー記事では、花持ちは1〜2週間程度で、回や季節による差があるという記録が中心です。傷んだ花が届いた場合は、マイページの品質保証フォームから申請でき、不具合が認められれば返金または代品発送の対象です。規約上の期限は2週間以内ですが、届いた当日に写真を撮って申請するのが確実です（2026年12月15日 公式サイトで確認）。",
   },
   {
     q: "ブルーミーをやめた人の理由は何ですか？",
@@ -40,7 +36,7 @@ const faqItems = [
   },
   {
     q: "ブルーミーのスキップとストップ（解約）の違いは何ですか？",
-    a: "公式のよくある質問では、スキップは特定の週だけお届けを休む機能、ストップは週単位でお届けを停止する手続き（再開も可能）と案内されています。最初の4回を受け取る前に解約・配送停止すると、残りの回数分の商品代金が途中解約料になります（特定商取引法に基づく表記）。スキップ・ストップの締切は公式の表記に記載がないため、マイページの表示をご確認ください（2026年10月27日確認）。",
+    a: "スキップは特定の週だけお届けを休む機能、ストップはお届け自体を止める手続きで、どちらもマイページから行います。スキップの締切は「お届け週の前週木曜日まで」です。ストップは4回分を受け取る前に行うと、残り回数分の花代が途中解約料になります（2026年12月15日 公式お問い合わせページ・特定商取引法に基づく表記で確認）。",
   },
   {
     q: "ブルーミー（bloomee）の値段・料金はいくらですか？",
@@ -55,24 +51,16 @@ const faqItems = [
     a: "公式サイトの「単品購入」は、お試し・グリーンが1,780円＋送料385円、ベーシックが3,300円＋送料550円です（2026年11月22日確認）。継続コースより1回あたり800円（ベーシックは1,120円）高くなりますが、最初の4回の受け取り条件はありません。",
   },
   {
-    q: "ブルーミーの値段は税込みですか？",
-    a: "公式の特定商取引法に基づく表記では、商品代金は「消費税込み」で表示し、配送料を別に表示すると定められています。980円・2,180円などの花代は税込みの表記で、送料は花代とは別にかかります（2026年11月22日確認）。",
-  },
-  {
     q: "4回未満で解約するとどうなりますか？",
-    a: "公式の特定商取引法に基づく表記では、最初の4回の途中で解約する場合「4回分のうち残回数分の商品代金（税込）」を途中解約料として支払うと定められています。5回目以降は途中解約料なしで解約できます。解約の締切は規約上「当社が定める時点」とされているため、マイページで次回の締切日を確認してください。",
+    a: "4回分のうち残り回数分の商品代金（税込）が途中解約料になります。お試しプラン（花代980円）を1回だけ受け取って止めた場合は、残り3回分の2,940円です。5回目以降は途中解約料なしで止められます（2026年12月15日 特定商取引法に基づく表記で確認。金額は当サイトの計算）。",
   },
   {
-    q: "bloomeeのお花が傷んで届いた場合はどうすればいいですか？",
-    a: "公式の特定商取引法に基づく表記では、商品に不良があった場合、定期便は2週間以内に連絡すれば返金または交換の対象になります（単品購入は到着後2日以内）。届いた時点の写真を撮影しておくと、申請を円滑に進められます。",
+    q: "ブルーミーの花が傷んで届いた場合はどうすればいいですか？",
+    a: "定期便はマイページにログインし、品質保証フォームから申請します。特定商取引法に基づく表記では、到着予定日から2週間以内に連絡し、不具合が認められれば返金または代品発送の対象です。日時指定のないお試し・グリーンプランは、発送した週の金曜日から数えます。単品購入は到着日の翌々日までです（2026年12月15日 公式確認）。",
   },
   {
     q: "bloomeeのお花はポストに届きますか？",
     a: "お試しプランとグリーンプランはポストに半投函の形で届き、水〜金曜日のお届けで日時指定はできません。ベーシックプランは手渡しで、水〜日曜日から日付と時間帯を指定できます（一部エリアは宅配便）。",
-  },
-  {
-    q: "bloomeeはどのくらいの頻度で届きますか？",
-    a: "公式サイトでは毎週のお届けが基本で、4回目のお届け以降は隔週に変更できると案内されています。",
   },
   {
     q: "ブルーミーの「体験プラン」「レギュラープラン」はもうないのですか？",
@@ -80,7 +68,7 @@ const faqItems = [
   },
   {
     q: "旅行などで受け取れない週はどうすればいいですか？",
-    a: "公式FAQでは、特定の週だけお届けをスキップできる機能があると案内されています。また決済は配送のある週ごとのため、4回目以降は週単位でお届けのストップ・再開ができます（2026年10月15日確認）。",
+    a: "マイページで、先の週のお届けをスキップできます。締切はお届け週の前週木曜日までで、スキップの取り消しもできます（2026年12月15日 公式お問い合わせページで確認）。",
   },
   {
     q: "ブルーミーの支払い方法を教えてください。",
@@ -96,7 +84,15 @@ const faqItems = [
   },
   {
     q: "ブルーミーに初回のキャンペーンやクーポンはありますか？",
-    a: "2026年12月15日時点の公式キャンペーンページには、新規ユーザー向けの「初回お届け無料クーポン」（有効期限 2026年12月27日23時59分）が掲載されています。登録時に、ページに表示されている合言葉をクーポン欄へ入力する方式です。期限後は内容が変わるため、申し込み前に公式サイトでご確認ください。",
+    a: "2026年12月15日時点の公式キャンペーンページには、新規ユーザー向けの「初回お届け無料クーポン」（有効期限 2026年12月27日23時59分）が掲載されています。登録時に合言葉をクーポン欄へ入力すると、初回のお届け内容が確定した時点で登録しているプランが初回無料になります。無料になった初回も、最初の4回のうちの1回に数えられます（公式お問い合わせページ）。",
+  },
+  {
+    q: "初回無料や再送のお届けは「最初の4回」に数えられますか？",
+    a: "公式お問い合わせページでは、クーポンによる初回無料と、品質保証で「次回1回無料」を使ったお届けは1回分に数え、品質保証で再送されたお届けは1回分に数えないと案内されています（2026年12月15日確認）。",
+  },
+  {
+    q: "ブルーミーは年末年始も届きますか？",
+    a: "公式の案内では、2026年最後のお届けは12月16日〜20日または23日〜27日、2027年最初のお届けは1月6日〜10日または13日〜17日です（お届け間隔によって異なります）。お問い合わせ窓口は12月26日〜1月3日が休業です（2026年12月15日確認）。",
   },
   {
     q: "bloomeeの運営会社はどこですか？",
@@ -115,9 +111,9 @@ export default function BloomeePage() {
       {/* SERVICE_SCHEMA_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"name\":\"bloomee（ブルーミー）\",\"serviceType\":\"お花の定期便\",\"provider\":{\"@type\":\"Organization\",\"name\":\"bloomee（ブルーミー）\"},\"areaServed\":\"JP\",\"url\":\"https://ohana-delivery.com/services/bloomee/\"}" }} />
       {/* JSONLD_INJECTED_v1 #0 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"bloomee（ブルーミー）の評判・口コミ・料金プラン\",\"item\":\"https://ohana-delivery.com/services/bloomee/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ブルーミー（bloomee）の口コミ・評判\",\"item\":\"https://ohana-delivery.com/services/bloomee/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"bloomee（ブルーミー）の評判・口コミ・料金プラン\",\"description\":\"bloomee（ブルーミー）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-15T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/bloomee/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"ブルーミー（bloomee）の口コミ・評判\",\"description\":\"ブルーミー（bloomee）の口コミ・評判について、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-15T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/bloomee/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <Header />
@@ -151,14 +147,14 @@ export default function BloomeePage() {
               花のサブスク個別レビュー｜{RE.updatedAt}更新
             </p>
             <h1 className="text-2xl md:text-4xl font-bold text-[#1F2420] mb-4 leading-tight">
-              ブルーミー（bloomee）の口コミ・評判とメリット・デメリット<br className="hidden md:block" />
-              悪い口コミの傾向・やめた人の理由と値段、サブスクの仕組み
+              ブルーミー（bloomee・旧ブルーミーライフ）の口コミ・評判｜メリット・デメリットと悪い口コミへの対応
             </h1>
             <div className="text-left text-sm md:text-base text-[#4A4F49] mb-8 max-w-2xl mx-auto leading-relaxed bg-white rounded-md border border-[#DEDAD2] p-4 md:p-5">
-              <p className="mb-2"><strong className="text-[#1F2420]">口コミの結論：</strong>良い口コミは「ポストに届くので不在でも受け取れる」「花代980円からで始めやすい」「季節の花が届く」。悪い口コミは「花がしおれていた・同じ花が続く」「最初の4回は途中解約料がかかる」「解約がわかりにくい」が中心です。</p>
-              <p className="mb-2"><strong className="text-[#1F2420]">メリット：</strong>ポスト投函（お試し・グリーン）／花代980円〜／4回目以降は週単位でストップ・再開・隔週変更・スキップができる。</p>
-              <p className="mb-2"><strong className="text-[#1F2420]">デメリット：</strong>送料が毎回別（お試しは送料込み1回1,365円）／最初の4回は受け取りが前提／日時指定・花の種類の指定ができない（お試し・グリーン）。</p>
-              <p className="text-xs text-[#6B6F6A]">口コミはみん評・レビュー記事など出典を明記して要約し、料金・解約条件・品質保証は公式サイト（よくある質問・特定商取引法に基づく表記）で確認した内容です（2026年10月27日確認）。</p>
+              <p className="mb-2">ブルーミーの評判は、<strong className="text-[#1F2420]">口コミサイトでは厳しく、SNSやレビュー記事では良し悪しが分かれています</strong>。みん評では★付き480件のうち★1が約71%を占めますが、投稿の半数以上は2020〜2021年のものです（2026年10月10日時点の集計）。</p>
+              <p className="mb-2"><strong className="text-[#1F2420]">良い口コミ：</strong>ポストに届くので不在でも受け取れる、花代980円から始められる、季節の花を楽しめる。</p>
+              <p className="mb-2"><strong className="text-[#1F2420]">悪い口コミ：</strong>花がしおれていた、同じ花が続く、4回受け取る前の解約に途中解約料がかかる。</p>
+              <p className="mb-2"><strong className="text-[#1F2420]">申し込みの目安：</strong>お試しプランは送料込みで1回1,365円、4回で5,460円です。この金額で4回受け取れる方に適しています。</p>
+              <p className="text-xs text-[#6B6F6A]">口コミは<a href="#review-sources" className="text-[#2F5B43] underline">掲載先ごとの件数と出典</a>を示して要約し、料金と条件は公式サイトで確認しています（2026年12月15日確認）。</p>
             </div>
             <div className="flex flex-wrap justify-center gap-4 md:gap-6">
               <div className="bg-white rounded-md px-5 py-3">
@@ -183,67 +179,6 @@ export default function BloomeePage() {
 
         <ReviewVerdict d={RE} s={S} />
 
-        {/* ─── Price answer (2026-10-23 公式確認) ─── */}
-        <section id="price" className="py-10 md:py-12 bg-white border-b border-[#DEDAD2]">
-          <div className="max-w-3xl mx-auto px-4">
-            <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-4 pb-3 border-b-2 border-[#2F5B43]">
-              ブルーミーの値段は1回1,365円から（お試しプラン・送料込み）
-            </h2>
-            <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
-              ブルーミーの値段は、継続コースのお試しプランで花代980円＋送料385円の<strong>1回1,365円（税込）</strong>です。料金は月額ではなく配送ごとに決済され、最初の4回は毎週のお届けのため、最初の1か月（4回）は<strong>5,460円</strong>です。
-              ベーシックプランは花代2,180円＋送料550円の1回2,730円です。継続コースではなく1回だけ購入する「単品購入」は、お試し・グリーンが1,780円＋送料385円、ベーシックが3,300円＋送料550円です（2026年11月22日 公式サイトで確認）。
-            </p>
-            <div className="table-wrapper overflow-x-auto rounded-md border border-[#DEDAD2] bg-white mb-4">
-              <table className="w-full text-sm text-[#3F443E]">
-                <caption className="sr-only">ブルーミーのプラン別の値段（2026年11月22日 公式確認）</caption>
-                <thead className="bg-[#EDF1EC] text-[#1F2420]">
-                  <tr>
-                    <th className="px-3 py-2 text-left font-bold">プラン</th>
-                    <th className="px-3 py-2 text-left font-bold">継続コース（1回）</th>
-                    <th className="px-3 py-2 text-left font-bold">送料込み（1回）</th>
-                    <th className="px-3 py-2 text-left font-bold">毎週・月4回</th>
-                    <th className="px-3 py-2 text-left font-bold">毎週・月5回</th>
-                    <th className="px-3 py-2 text-left font-bold">隔週・月2回</th>
-                    <th className="px-3 py-2 text-left font-bold">単品購入（1回）</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    ["お試しプラン", "980円＋送料385円", "1,365円", "5,460円", "6,825円", "2,730円", "1,780円＋送料385円"],
-                    ["グリーンプラン", "980円＋送料385円", "1,365円", "5,460円", "6,825円", "2,730円", "1,780円＋送料385円"],
-                    ["ベーシックプラン", "2,180円＋送料550円", "2,730円", "10,920円", "13,650円", "5,460円", "3,300円＋送料550円"],
-                  ].map(([name, ...cells]) => (
-                    <tr key={name} className="border-t border-[#EEE] align-top">
-                      <td className="px-3 py-2 font-medium text-[#1F2420] whitespace-nowrap">{name}</td>
-                      {cells.map((c, i) => (
-                        <td key={i} className="px-3 py-2 whitespace-nowrap">{c}</td>
-                      ))}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <ul className="text-xs text-[#6B6F6A] leading-relaxed space-y-1 mb-2">
-              <li>※ 1回あたりの花代・送料・単品購入の値段は、公式トップの料金表の表記です。特定商取引法に基づく表記では、商品代金は「消費税込み」で表示すると定められています。</li>
-              <li>※ 月額は当サイトが「送料込みの1回の値段×回数」で計算した目安です。公式の料金は月額ではなく配送ごとの決済で、毎週のお届けは月によって4回の月と5回の月があります。公式の料金表にある「1ヶ月で¥3,200 OFF」（ベーシックは¥4,480）は、単品購入との差額の4回分です。</li>
-              <li>※ 隔週への変更は4回目のお花を受け取った後からです。4回未満で解約すると「4回分のうち残回数分の商品代金（消費税込み）」が途中解約料になります。</li>
-            </ul>
-            <p className="text-xs text-[#6B6F6A] leading-relaxed">
-              出典：<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="underline">bloomee公式サイト（料金表・よくある質問）</a>・<a href="https://bloomeelife.com/contacts/law" target="_blank" rel="noopener noreferrer nofollow" className="underline">特定商取引法に基づく表記</a>（いずれも2026年11月22日確認）。料金は変更される場合があるため、お申し込み前に公式サイトでご確認ください。
-            </p>
-            <h3 className="text-base font-bold text-[#1F2420] mt-6 mb-2">新規ユーザー向けの初回お届け無料クーポン（2026年12月27日まで）</h3>
-            <p className="text-sm text-[#4A4F49] leading-relaxed mb-2">
-              公式キャンペーンページには「初回お届け無料クーポン」（有効期限 2026年12月27日23時59分）が掲載され、登録時にクーポン（合言葉）欄へ入力する方式です。対象プランなどの詳しい適用条件は、ページの文字情報では確認できませんでした。継続コースには「最初の4回分のお届け」の約束があるため、割引後の金額と4回の条件を登録画面でご確認ください。
-            </p>
-            <p className="text-xs text-[#6B6F6A] leading-relaxed">
-              出典：<a href="https://bloomeelife.com/lp_series/campaign/new2020" target="_blank" rel="noopener noreferrer nofollow" className="underline">bloomee公式 新規ユーザー向けキャンペーン</a>・<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="underline">よくある質問</a>（2026年12月15日確認）。
-            </p>
-            <p className="text-xs text-[#6B6F6A] leading-relaxed mt-4">
-              ブルーミーと他社（medelu・AND PLANTS・hanameku など）の値段を送料込みの総額・1本あたりの単価で並べた比較は、<a href="/compare/ryokin/" className="text-[#2F5B43] underline">花の定期便 料金比較表</a>にまとめています。
-            </p>
-          </div>
-        </section>
-
         {/* ─── Table of Contents ─── */}
         <section className="bg-white py-8 border-b border-[#DEDAD2]">
           <div className="max-w-3xl mx-auto px-4">
@@ -251,26 +186,105 @@ export default function BloomeePage() {
               <p className="text-sm font-bold text-[#1F2420] mb-3">本ページの内容</p>
               <nav>
                 <ol className="text-sm text-[#4A4F49] space-y-2">
-                  <li><a href="#price" className="hover:text-[#2F5B43] transition-colors">1. ブルーミーの値段（プラン別・送料込み・月額）</a></li>
-                  <li><a href="#reviews" className="hover:text-[#2F5B43] transition-colors">2. ブルーミーの口コミ・評判・利用者の感想（出典付き）</a></li>
-                  <li><a href="#review-sources" className="hover:text-[#2F5B43] transition-colors">3. 口コミの出典ごとの件数・評価の内訳</a></li>
-                  <li><a href="#bad-reviews" className="hover:text-[#2F5B43] transition-colors">4. 悪い口コミの傾向と公式の対応</a></li>
-                  <li><a href="#quit-reasons" className="hover:text-[#2F5B43] transition-colors">5. やめた人（解約した人）の口コミと理由</a></li>
-                  <li><a href="#flower-reviews" className="hover:text-[#2F5B43] transition-colors">6. ブルーミーの花の口コミ（品質・ボリュームの記録と掲載先）</a></li>
-                  <li><a href="#overview" className="hover:text-[#2F5B43] transition-colors">7. bloomeeのサービス概要</a></li>
-                  <li><a href="#pricing" className="hover:text-[#2F5B43] transition-colors">8. 料金プラン・送料（公式確認）</a></li>
-                  <li><a href="#subscription" className="hover:text-[#2F5B43] transition-colors">9. ブルーミーのサブスクの仕組み（スキップ・ストップ・解約・決済）</a></li>
-                  <li><a href="#merit-demerit" className="hover:text-[#2F5B43] transition-colors">10. ブルーミーライフ（bloomee）のメリット・デメリット（公式情報で整理）</a></li>
-                  <li><a href="#pros" className="hover:text-[#2F5B43] transition-colors">11. メリット（良い評判の理由）</a></li>
-                  <li><a href="#cons" className="hover:text-[#2F5B43] transition-colors">12. デメリット（悪い評判の理由）</a></li>
-                  <li><a href="#recommend" className="hover:text-[#2F5B43] transition-colors">13. おすすめできる方・おすすめできない方</a></li>
-                  <li><a href="#comparison" className="hover:text-[#2F5B43] transition-colors">14. 競合サービスとの比較</a></li>
-                  <li><a href="#how-to-start" className="hover:text-[#2F5B43] transition-colors">15. bloomeeの始め方</a></li>
-                  <li><a href="#faq" className="hover:text-[#2F5B43] transition-colors">16. よくある質問</a></li>
-                  <li><a href="#cancellation" className="hover:text-[#2F5B43] transition-colors">17. 解約・お届けストップの手順</a></li>
+                  <li><a href="#review-sources" className="hover:text-[#2F5B43] transition-colors">1. 口コミの件数と点数（みん評・楽天市場・SNS）</a></li>
+                  <li><a href="#reviews" className="hover:text-[#2F5B43] transition-colors">2. 良い口コミ・悪い口コミの傾向（出典付き）</a></li>
+                  <li><a href="#bad-reviews" className="hover:text-[#2F5B43] transition-colors">3. 悪い口コミへの公式の条件と対応</a></li>
+                  <li><a href="#quit-reasons" className="hover:text-[#2F5B43] transition-colors">4. やめた人の口コミと理由</a></li>
+                  <li><a href="#flower-reviews" className="hover:text-[#2F5B43] transition-colors">5. 花の口コミ（花持ち・ボリューム）</a></li>
+                  <li><a href="#price" className="hover:text-[#2F5B43] transition-colors">6. 値段・本数と、4回未満でやめた場合の支払額</a></li>
+                  <li><a href="#overview" className="hover:text-[#2F5B43] transition-colors">7. サービス概要</a></li>
+                  <li><a href="#subscription" className="hover:text-[#2F5B43] transition-colors">8. スキップ・ストップ・決済の仕組み</a></li>
+                  <li><a href="#merit-demerit" className="hover:text-[#2F5B43] transition-colors">9. ブルーミーライフ（bloomee）のメリット・デメリット</a></li>
+                  <li><a href="#recommend" className="hover:text-[#2F5B43] transition-colors">10. 向いている方・向いていない方</a></li>
+                  <li><a href="#comparison" className="hover:text-[#2F5B43] transition-colors">11. 他のサービスとの比較</a></li>
+                  <li><a href="#how-to-start" className="hover:text-[#2F5B43] transition-colors">12. 始め方</a></li>
+                  <li><a href="#faq" className="hover:text-[#2F5B43] transition-colors">13. よくある質問</a></li>
+                  <li><a href="#cancellation" className="hover:text-[#2F5B43] transition-colors">14. 解約・お届けストップの手順</a></li>
                 </ol>
               </nav>
             </div>
+          </div>
+        </section>
+
+        {/* ─── Review numbers by source (2026-12-15) ─── */}
+        <section id="review-sources" className="py-12 md:py-16 bg-[#F6F4EF]">
+          <div className="max-w-3xl mx-auto px-4">
+            <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
+              ブルーミーの口コミの件数と点数｜みん評・楽天市場・SNS
+            </h2>
+            <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
+              定期便の口コミがもっとも多く集まっているのは、みん評の562件です。★が付いた480件のうち★1が341件（約71%）と厳しい評価ですが、投稿の半数以上は2020〜2021年のもので、2024年以降は53件です。楽天市場の高い点数は、ギフト商品を含む店舗全体の評価のため、定期便の評判とは分けて読む必要があります。
+            </p>
+            <div className="table-wrapper overflow-x-auto rounded-md border border-[#DEDAD2] bg-white mb-4">
+              <table className="w-full text-sm text-[#3F443E]">
+                <caption className="sr-only">ブルーミーの口コミの掲載先ごとの件数・点数</caption>
+                <thead className="bg-[#EDF1EC] text-[#1F2420]">
+                  <tr>
+                    <th className="px-3 py-2 text-left font-bold">掲載先</th>
+                    <th className="px-3 py-2 text-left font-bold">件数・点数</th>
+                    <th className="px-3 py-2 text-left font-bold">評価の対象</th>
+                    <th className="px-3 py-2 text-left font-bold">多い内容</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    { name: "みん評「ブルーミーライフ」", url: "https://minhyo.jp/bloomeelife", count: "562件・総合点の表示は3.29。★5が9件、★4が20件、★3が26件、★2が84件、★1が341件、★なしが82件（※1）", what: "定期便", body: "花のしおれ・傷み、同じ花が続く、解約や問い合わせ対応への不満" },
+                    { name: "楽天市場「お花ギフト ブルーミー」ショップレビュー", url: "https://review.rakuten.co.jp/shop/4/413515_413515/2.0/", count: "4.74・8,570件（2026年12月15日確認）", what: "花束・アレンジメントなどのギフトを含む店舗全体（定期便ではない）", body: "発送の早さ、花の見た目、連絡の丁寧さへの評価" },
+                    { name: "X（旧Twitter）の投稿（花と私。の記事内の引用）", url: "https://hanatowatashi.com/bloomee/", count: "件数・点数の記載なし（2026年12月15日確認）", what: "定期便・ギフト", body: "良い声はブーケのかわいさ・受け取りやすさ、悪い声は「しょぼい」・同じ花・しおれ" },
+                  ].map((r) => (
+                    <tr key={r.name} className="border-t border-[#EEE] align-top">
+                      <td className="px-3 py-2"><a href={r.url} target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">{r.name}</a></td>
+                      <td className="px-3 py-2">{r.count}</td>
+                      <td className="px-3 py-2">{r.what}</td>
+                      <td className="px-3 py-2">{r.body}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <h3 className="text-base font-bold text-[#1F2420] mt-6 mb-2">みん評の口コミで多い話題（本文を読める560件）</h3>
+            <div className="table-wrapper overflow-x-auto rounded-md border border-[#DEDAD2] bg-white mb-4">
+              <table className="w-full text-sm text-[#3F443E]">
+                <caption className="sr-only">みん評の口コミに含まれる話題の件数</caption>
+                <thead className="bg-[#EDF1EC] text-[#1F2420]">
+                  <tr>
+                    <th className="px-3 py-2 text-left font-bold">話題</th>
+                    <th className="px-3 py-2 text-left font-bold">全期間（560件）</th>
+                    <th className="px-3 py-2 text-left font-bold">2024年以降（51件）</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ["解約・退会", "276件（約49%）", "25件（約49%）"],
+                    ["届いた花の状態（しおれ・枯れ・傷みなど）", "210件（約38%）", "18件（約35%）"],
+                    ["最初の4回・解約料", "138件（約25%）", "8件（約16%）"],
+                    ["量・本数", "138件（約25%）", "6件（約12%）"],
+                    ["問い合わせ・返信", "112件（20%）", "24件（約47%）"],
+                    ["届かない・遅れ", "78件（約14%）", "14件（約27%）"],
+                    ["似た花が続く", "73件（約13%）", "9件（約18%）"],
+                  ].map(([a, b, c]) => (
+                    <tr key={a} className="border-t border-[#EEE] align-top">
+                      <td className="px-3 py-2 font-medium text-[#1F2420]">{a}</td>
+                      <td className="px-3 py-2">{b}</td>
+                      <td className="px-3 py-2">{c}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-sm text-[#4A4F49] leading-relaxed mb-3">
+              全期間では「解約・退会」と「花の状態」が多く、2024年以降は「問い合わせ・返信」の割合が約20%から約47%に上がっています。公式のお問い合わせページには、返信に2〜3日かかる場合があると書かれています（2026年12月15日確認）。
+            </p>
+            <h3 className="text-base font-bold text-[#1F2420] mt-6 mb-2">2025年12月以降のSNSの声</h3>
+            <ul className="text-sm text-[#4A4F49] leading-relaxed space-y-1.5 mb-4">
+              <li>・良い声：バラやチューリップの入ったブーケがかわいい（2026年3月）、1週間たっても花が元気（2026年2月）</li>
+              <li>・悪い声：花が小さく、つぶれて届いた（2026年3月・ギフト付きの注文）、8回ほどのうち4回は花が届かない・折れている・枯れているなどの問題があった（2026年5月）</li>
+              <li>・やめた声：約2年続けたが、似た花が続くようになって解約した（2025年12月）</li>
+            </ul>
+            <p className="text-xs text-[#6B6F6A] leading-relaxed">
+              ※1 みん評の★の内訳と話題の件数は、ブログ「漁師のおさむ」の<a href="https://ameblo.jp/fisherman036/entry-12981196014.html" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">集計記事</a>（2026年10月10日時点・2026年12月15日確認）の数字です。話題は、その言葉を含む投稿の数で、苦情の件数ではありません。1件が複数の話題に入る場合があり、割合は当サイトで計算しました。みん評は、厳しい意見が集まりやすいことをサイト自身が注記しています。
+              SNSの声は、<a href="https://hanatowatashi.com/bloomee/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">花と私。</a>に引用されたXの投稿の要約です（2026年12月15日確認）。公式アプリは停止中と案内されているため（公式お問い合わせページ）、アプリストアの点数は扱っていません。
+            </p>
           </div>
         </section>
 
@@ -282,51 +296,6 @@ export default function BloomeePage() {
         </section>
 
 
-        {/* ─── Review sources breakdown (2026-10-27) ─── */}
-        <section id="review-sources" className="py-12 md:py-16 bg-[#F6F4EF]">
-          <div className="max-w-3xl mx-auto px-4">
-            <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
-              ブルーミーの口コミの出典ごとの件数・評価の内訳
-            </h2>
-            <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
-              「ブルーミー 口コミ」で上位に出る口コミサイト・レビュー記事を、口コミの集め方・件数・評価の示し方ごとに整理しました。件数がもっとも多いのはみん評（掲載562件）で、厳しい声が中心です。レビュー記事の多くは筆者本人の利用記録とSNS投稿の引用で、口コミの総件数や星の内訳は示されていません。
-            </p>
-            <div className="table-wrapper overflow-x-auto rounded-md border border-[#DEDAD2] bg-white mb-4">
-              <table className="w-full text-sm text-[#3F443E]">
-                <caption className="sr-only">ブルーミーの口コミの出典ごとの件数・評価の内訳（2026年10月27日確認）</caption>
-                <thead className="bg-[#EDF1EC] text-[#1F2420]">
-                  <tr>
-                    <th className="px-3 py-2 text-left font-bold">出典</th>
-                    <th className="px-3 py-2 text-left font-bold">口コミの集め方</th>
-                    <th className="px-3 py-2 text-left font-bold">件数・評価の内訳</th>
-                    <th className="px-3 py-2 text-left font-bold">多い内容</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    { name: "みん評「ブルーミーライフ」", url: "https://minhyo.jp/bloomeelife", how: "利用者が投稿する口コミサイト", count: "掲載562件（2026年10月14日確認）。平均点・星ごとの件数は取得できませんでした（10月27日は閲覧制限で再取得できず）", body: "しおれ・同じ花が続く・写真よりボリュームが少ない・解約や問い合わせ対応への不満が中心。届いた花がきれいだったという高評価もあります" },
-                    { name: "花と私。（hanatowatashi.com）", url: "https://hanatowatashi.com/bloomee/", how: "X・Instagramの投稿の引用＋筆者の1年以上の利用記録", count: "口コミの総件数・星の内訳の記載なし。別途、花のサブスク利用経験者100人へのアンケート（クラウドワークス・調査時期の記載なし）で「58%がブルーミーを利用したことがある」と掲載", body: "良い声はポスト投函・おしゃれな組み合わせ、悪い声は「しょぼい」・同じ花（カーネーション・ガーベラ）・しおれ" },
-                    { name: "サブスクプラス（e-reikinet.jp）", url: "https://e-reikinet.jp/bloomee/", how: "Xの投稿の引用＋サイトが集めた利用者の声", count: "良い口コミ5件（星4.5〜5）・悪い口コミ5件（星1〜2.5）を抜粋して掲載。総件数の記載なし（記事の日付は2023年9月26日）", body: "手軽さ・季節の花が好評、花の状態・本数への不満" },
-                    { name: "サブスクスタイル（subsc-style.jp）", url: "https://subsc-style.jp/bloomee-kuchikomi/", how: "筆者の5回分の利用記録（2021年・写真付き）", count: "外部の口コミの件数・評価点の記載なし（2026年10月18日更新）", body: "同じ種類の花が続く回がある、送料込みでは1回1,365円" },
-                    { name: "楽天市場「お花ギフト ブルーミー（bloomee）」ショップレビュー", url: "https://review.rakuten.co.jp/shop/4/413515_413515/2.0/", how: "楽天市場の店舗で購入した人が投稿するショップレビュー", count: "総合4.74・8,490件（2026年11月20日確認）。花束・アレンジメントのギフトや観葉植物の購入者の評価で、ポストに届く定期便（サブスク）だけの評価ではありません", body: "梱包の丁寧さ・発送の早さ・アレンジの見た目を評価する声が中心（11月の新着レビューで確認）" },
-                    { name: "bloomee公式「ご利用者様の声」", url: "https://bloomeelife.com/", how: "事業者が選んで掲載", count: "件数・評価点の記載なし", body: "好意的な声のみ（事業者の選定のため、評価の判断材料にはしていません）" },
-                  ].map((r) => (
-                    <tr key={r.name} className="border-t border-[#EEE] align-top">
-                      <td className="px-3 py-2 whitespace-nowrap"><a href={r.url} target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">{r.name}</a></td>
-                      <td className="px-3 py-2">{r.how}</td>
-                      <td className="px-3 py-2">{r.count}</td>
-                      <td className="px-3 py-2">{r.body}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <p className="text-xs text-[#6B6F6A] leading-relaxed">
-              ※ 各サイトの表示は2026年10月27日に確認しました（みん評の件数のみ10月14日、楽天市場のショップレビューは11月20日）。楽天市場の評価はギフト商品を含む店舗全体の値のため、定期便の口コミとは分けて読んでください。みん評は、厳しい意見が集まりやすいことをサイト自身が注記しています。アンケートの数値は各サイトの独自調査で、当サイトの調査ではありません。当サイトでは、体験談の創作や独自の星評価の掲載は行っていません。
-            </p>
-          </div>
-        </section>
-
         {/* ─── Bad reviews vs official policy (2026-10-27) ─── */}
         <section id="bad-reviews" className="py-12 md:py-16 bg-white">
           <div className="max-w-3xl mx-auto px-4">
@@ -334,37 +303,40 @@ export default function BloomeePage() {
               ブルーミーの悪い口コミ（ひどい・しょぼい）の傾向と公式の対応
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
-              「ひどい」「しょぼい」といった悪い口コミの多くは、花の状態・花の種類・ボリューム・途中解約料・解約手続きの5つに分かれます。それぞれについて、公式サイトのよくある質問・特定商取引法に基づく表記に書かれている対応を並べました。悪い口コミに対する公式の個別の回答は確認できませんでした。
+              「ひどい」「しょぼい」といった悪い口コミは、花の状態・花の種類・量・途中解約料・手続きの5つに大きく分かれます。それぞれについて、公式の条件と、申し込む前後にできる対応をまとめました。
             </p>
             <div className="table-wrapper overflow-x-auto rounded-md border border-[#E3D3C8] bg-white mb-4">
               <table className="w-full text-sm text-[#3F443E]">
-                <caption className="sr-only">ブルーミーの悪い口コミと公式の対応（2026年10月27日確認）</caption>
+                <caption className="sr-only">ブルーミーの悪い口コミと公式の条件・対応（2026年12月15日確認）</caption>
                 <thead className="bg-[#F7F1EC] text-[#1F2420]">
                   <tr>
-                    <th className="px-3 py-2 text-left font-bold">悪い口コミの傾向</th>
-                    <th className="px-3 py-2 text-left font-bold">公式の記載・対応</th>
+                    <th className="px-3 py-2 text-left font-bold">悪い口コミ</th>
+                    <th className="px-3 py-2 text-left font-bold">公式の条件</th>
+                    <th className="px-3 py-2 text-left font-bold">できる対応</th>
                   </tr>
                 </thead>
                 <tbody>
                   {[
-                    ["花がしおれていた・傷んでいた", "定期便は商品到着予定日から2週間以内に問い合わせフォームで連絡すると、不具合がある場合は返金または代品発送（同じ・類似の商品が手配できない場合は返金）。単品購入は到着日の翌々日まで。配送業者の保管期限（初回お届け日から3日間）内に受け取らなかった場合は対象外（特定商取引法に基づく表記）"],
-                    ["同じ花が続く・花を選べない", "花の組み合わせ・色味はおまかせで、季節に合わせたアレンジが届くと案内。花の種類を指定する方法は公式に記載なし（よくある質問）"],
-                    ["写真より少ない・しょぼい", "サイズの目安はお試し・グリーンが約18〜25cm、ベーシックが約25〜30cm。プランは登録後にマイページから変更でき、変更できる時期は出荷状況・キャンペーンの適用状況による（よくある質問）"],
-                    ["4回縛り・途中解約料がかかる", "契約成立から4回分を受け取る前に解約・配送停止すると、残りの回数分の商品代金（税込）が「お試し途中解約料」。注文完了後のキャンセルは原則不可（特定商取引法に基づく表記）。5回目以降は週単位でいつでも停止・再開できる（よくある質問）"],
-                    ["解約がわかりにくい・問い合わせの返事が遅い", "解約は「当社が定める方法」で申し出ると規定され、具体的な手順は公式の表記に記載なし。問い合わせは問い合わせフォームのみで受け付け（特定商取引法に基づく表記）"],
-                    ["ポストで潰れていた", "ポストへは半投函で、目安は投函口が縦4.5cm×横16cm・奥行15cm。一部エリアは宅配便。ベーシックは手渡しで日時指定ができる（よくある質問）"],
-                    ["送料込みだと高い", "花代とは別に送料（お試し・グリーン385円、ベーシック550円）。お試しは送料込みで1回1,365円（公式料金表）"],
-                  ].map(([k, v]) => (
-                    <tr key={k} className="border-t border-[#EEE] align-top">
-                      <td className="px-3 py-2 font-medium text-[#1F2420]">{k}</td>
-                      <td className="px-3 py-2">{v}</td>
+                    ["花がしおれていた・傷んでいた", "到着予定日から2週間以内に連絡し、不具合が認められれば返金または代品発送。日時指定のないお試し・グリーンは、発送した週の金曜日から数える", "届いた当日に写真を撮り、マイページの品質保証フォームから申請する"],
+                    ["同じ花が続く・花を選べない", "花の種類や色は花屋におまかせで、指定できない", "4回目の後に隔週へ変更する、または花を選べる他社を検討する"],
+                    ["写真より少ない・しょぼい", "お試しは4本以上・約18〜25cm、ベーシックは8本以上・約25〜30cm", "量を重視する場合はベーシックにする。プランはマイページで変更できる"],
+                    ["4回縛り・途中解約料がかかる", "4回分を受け取る前に止めると、残り回数分の商品代金が途中解約料", "お試しは4回で5,460円と見積もって申し込む。4回の条件を避けるなら単品購入（1,780円＋送料385円）"],
+                    ["解約がわかりにくい", "お届けの停止はマイページで本人が行う。問い合わせは専用フォームのみで、返信に2〜3日かかる場合がある", "4回目を受け取ったら、次のお届けの前週木曜日までを目安にマイページで止める"],
+                    ["花が届かない", "水〜金曜日に届かない場合は、品質保証フォームから連絡するよう案内", "ポストの投函口側も確認し、金曜日を過ぎたら連絡する"],
+                    ["ポストに入りきらない・つぶれていた", "箱を途中まで差し込む半投函。目安は投函口が縦4.5cm×横16cm、奥行15cm。宅配ボックス・ドアノブへの配達は確約されない", "ポストが小さい場合は、手渡しのベーシックにする"],
+                    ["送料込みだと高い", "送料は毎回別。1回の請求額はお試し・グリーン1,365円、ベーシック2,730円（地域により異なる場合がある）", "送料込みの金額で他社と比べる"],
+                  ].map(([a, b, c]) => (
+                    <tr key={a} className="border-t border-[#EEE] align-top">
+                      <td className="px-3 py-2 font-medium text-[#1F2420]">{a}</td>
+                      <td className="px-3 py-2">{b}</td>
+                      <td className="px-3 py-2">{c}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
             <p className="text-xs text-[#6B6F6A] leading-relaxed">
-              出典：<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">bloomee公式サイト（よくある質問・料金表）</a>・<a href="https://bloomeelife.com/contacts/law" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">特定商取引法に基づく表記</a>（いずれも2026年10月27日確認）。レビュー記事（<a href="https://hanatowatashi.com/bloomee/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">花と私。</a>）では、マイページから花の状態がわかる写真を添えて申請し「再送」か「次回分無料」を選べる品質保証制度として紹介されています（公式の表記は「返金または代品発送」）。届いた時点で写真を残しておくと申請しやすくなります。
+              出典：<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">公式サイトのよくある質問</a>・<a href="https://bloomeelife.com/contacts/new" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">公式お問い合わせページ</a>・<a href="https://bloomeelife.com/contacts/law" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">特定商取引法に基づく表記</a>（いずれも2026年12月15日確認）。単品購入の値段のみ2026年11月22日の確認です。品質保証の申請期限を「当日か翌日まで」と紹介しているブログ（<a href="https://ameblo.jp/fisherman036/entry-12981196014.html" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">漁師のおさむ</a>・2026年10月10日時点の公式FAQをもとにした記載）もあるため、傷みに気づいたら当日中の申請をおすすめします。
             </p>
           </div>
         </section>
@@ -390,7 +362,7 @@ export default function BloomeePage() {
                 </thead>
                 <tbody>
                   {[
-                    ["花を自分で選べない・好みの花が届かない（4回とも薔薇が届いたという投稿）", "A（2021年5月の投稿）・B", "花の組み合わせ・色味はおまかせ。種類を指定する方法は公式に記載なし"],
+                    ["花を自分で選べない・好みの花が届かない（4回とも薔薇が届いたという投稿）", "A（2021年5月の投稿）・B", "花の種類や色は花屋におまかせで、指定できない"],
                     ["送料込みで1,000円近く払うなら、近所の花屋で選んで買うほうがよい", "A（2021年12月の投稿）", "お試しは花代980円＋送料385円＝1回1,365円（税込・公式料金表）"],
                     ["自分で選んだ花のほうが気分が上がる", "A（2021年12月の投稿）・B", "好みの問題。4回目以降は週単位でストップ・再開できる"],
                     ["量が少なそうで始めなかった（記事掲載時の旧料金・500円台のコースについて）", "B", "サイズ目安はお試し・グリーン約18〜25cm、ベーシック約25〜30cm（2026年10月20日 公式FAQ）"],
@@ -422,7 +394,7 @@ export default function BloomeePage() {
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
               ブルーミーの花そのもの（鮮度・花持ち・本数）についての口コミは、件数の多い口コミサイトでは厳しい声が目立ち、複数回受け取った方のレビュー記事では「花持ちは1〜2週間程度、回や季節によって差がある」という記録が中心です。
-              お試しプランの公式のサイズ目安は約18〜25cm（ベーシックは約25〜30cm）で、花の組み合わせ・色味はおまかせです（2026年10月20日 公式FAQで確認）。
+              お試しプランの公式のサイズ目安は約18〜25cm（ベーシックは約25〜30cm）で、花の組み合わせ・色味はおまかせです（2026年12月15日 公式サイトで確認）。
             </p>
             <div className="table-wrapper overflow-x-auto rounded-md border border-[#E8DFD5] bg-white mb-4">
               <table className="w-full text-sm text-[#3F443E]">
@@ -435,11 +407,10 @@ export default function BloomeePage() {
                 </thead>
                 <tbody>
                   {[
-                    { name: "みん評「ブルーミーライフ」", url: "https://minhyo.jp/bloomeelife", count: "掲載562件（2026年10月14日確認。平均点は取得できませんでした）", body: "個別の口コミには、しおれ・同じ花が続くといった品質への不満と、解約・問い合わせ対応への不満が多く見られます。" },
                     { name: "かおりハピネス", url: "https://kaori-happiness.jp/bloomee-review/", count: "お試しプラン4回（2022年9月）", body: "各回3種類の花材。花持ちは1週間〜10日程度で、1週間もたずに傷み始めた種類もあった。" },
                     { name: "Nana's Petunia", url: "https://nanas-petunia.com/bloomee_review/", count: "お試しプラン4回（2026年3月時点の情報）", body: "4回とも4本。保水ジェル付きで傷みなく届き、約3週間もった回もあった。" },
                     { name: "サブスクスタイル", url: "https://subsc-style.jp/bloomee-kuchikomi/", count: "5回（2021年・旧プランを含む）", body: "届いた花は4〜7種類。3〜4日目で元気がなくなった回と、約2週間飾れた回があった。" },
-                    { name: "メモノテ", url: "https://memo-note.jp/bloomee/", count: "1年間", body: "花持ちは夏場で約1週間、冬場で約2週間。届いた当日の連絡で1回分が無料になった。" },
+                    { name: "メモノテ", url: "https://memo-note.jp/bloomee/", count: "1年間", body: "花持ちは夏場で約1週間、冬場で約2週間。届いた当日の連絡で1回分が無料になり、2日後の連絡には対応されなかった。" },
                     { name: "GFGreen お花", url: "https://gfgreenblog.com/bloomee/bloomee-review/", count: "約3年半（お試しプラン）", body: "花の長さは20〜25cmほど、花持ちはおおむね2週間。利用開始から1年半ほどは鮮度・ボリュームにばらつきがあった。" },
                   ].map((r) => (
                     <tr key={r.name} className="border-t border-[#EEE] align-top">
@@ -452,7 +423,103 @@ export default function BloomeePage() {
               </table>
             </div>
             <p className="text-xs text-[#6B6F6A] leading-relaxed">
-              ※ レビュー記事は各筆者個人の記録の要約で、時期・地域・季節によって変わります（各記事は2026年10月14日〜20日に確認）。口コミサイトの件数は確認日時点の表示です。公式サイトにも「ご利用者様の声」が掲載されていますが、事業者が選んで掲載したものです。当サイトでは、体験談の創作や独自の星評価の掲載は行っていません。
+              ※ レビュー記事は各筆者個人の記録の要約で、時期・地域・季節によって変わります（各記事は2026年10月14日〜20日に確認）。当サイトでは、体験談の創作や独自の星評価の掲載は行っていません。
+            </p>
+          </div>
+        </section>
+
+        {/* ─── Price answer (2026-10-23 公式確認) ─── */}
+        <section id="price" className="py-10 md:py-12 bg-white border-b border-[#DEDAD2]">
+          <div className="max-w-3xl mx-auto px-4">
+            <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-4 pb-3 border-b-2 border-[#2F5B43]">
+              ブルーミーの値段は1回1,365円から（お試しプラン・送料込み）
+            </h2>
+            <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
+              ブルーミーの値段は、継続コースのお試しプランで花代980円＋送料385円の<strong>1回1,365円（税込）</strong>です。料金は月額ではなく配送ごとに決済され、最初の4回は毎週のお届けのため、最初の1か月（4回）は<strong>5,460円</strong>です。
+              ベーシックプランは花代2,180円＋送料550円の1回2,730円です。継続コースではなく1回だけ購入する「単品購入」は、お試し・グリーンが1,780円＋送料385円、ベーシックが3,300円＋送料550円です（2026年11月22日 公式サイトで確認）。
+            </p>
+            <div className="table-wrapper overflow-x-auto rounded-md border border-[#DEDAD2] bg-white mb-4">
+              <table className="w-full text-sm text-[#3F443E]">
+                <caption className="sr-only">ブルーミーのプラン別の本数と値段</caption>
+                <thead className="bg-[#EDF1EC] text-[#1F2420]">
+                  <tr>
+                    <th className="px-3 py-2 text-left font-bold">プラン</th>
+                    <th className="px-3 py-2 text-left font-bold">本数・サイズ</th>
+                    <th className="px-3 py-2 text-left font-bold">継続コース（1回）</th>
+                    <th className="px-3 py-2 text-left font-bold">送料込み（1回）</th>
+                    <th className="px-3 py-2 text-left font-bold">毎週・月4回</th>
+                    <th className="px-3 py-2 text-left font-bold">毎週・月5回</th>
+                    <th className="px-3 py-2 text-left font-bold">隔週・月2回</th>
+                    <th className="px-3 py-2 text-left font-bold">単品購入（1回）</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ["お試しプラン", "4本以上・約18〜25cm", "980円＋送料385円", "1,365円", "5,460円", "6,825円", "2,730円", "1,780円＋送料385円"],
+                    ["グリーンプラン", "グリーン中心・約18〜25cm", "980円＋送料385円", "1,365円", "5,460円", "6,825円", "2,730円", "1,780円＋送料385円"],
+                    ["ベーシックプラン", "8本以上・約25〜30cm", "2,180円＋送料550円", "2,730円", "10,920円", "13,650円", "5,460円", "3,300円＋送料550円"],
+                  ].map(([name, ...cells]) => (
+                    <tr key={name} className="border-t border-[#EEE] align-top">
+                      <td className="px-3 py-2 font-medium text-[#1F2420] whitespace-nowrap">{name}</td>
+                      {cells.map((c, i) => (
+                        <td key={i} className="px-3 py-2 whitespace-nowrap">{c}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <h3 className="text-base font-bold text-[#1F2420] mt-6 mb-2">4回受け取る前にやめた場合の支払額</h3>
+            <div className="table-wrapper overflow-x-auto rounded-md border border-[#DEDAD2] bg-white mb-4">
+              <table className="w-full text-sm text-[#3F443E]">
+                <caption className="sr-only">ブルーミーを4回未満でやめた場合の途中解約料と支払総額</caption>
+                <thead className="bg-[#EDF1EC] text-[#1F2420]">
+                  <tr>
+                    <th className="px-3 py-2 text-left font-bold">やめる時期</th>
+                    <th className="px-3 py-2 text-left font-bold">お試し・グリーンの途中解約料</th>
+                    <th className="px-3 py-2 text-left font-bold">支払総額</th>
+                    <th className="px-3 py-2 text-left font-bold">ベーシックの途中解約料</th>
+                    <th className="px-3 py-2 text-left font-bold">支払総額</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ["1回受け取った後", "2,940円", "4,305円", "6,540円", "9,270円"],
+                    ["2回受け取った後", "1,960円", "4,690円", "4,360円", "9,820円"],
+                    ["3回受け取った後", "980円", "5,075円", "2,180円", "10,370円"],
+                    ["4回受け取った後", "0円", "5,460円", "0円", "10,920円"],
+                  ].map(([a, b, c, d, e]) => (
+                    <tr key={a} className="border-t border-[#EEE] align-top">
+                      <td className="px-3 py-2 font-medium text-[#1F2420]">{a}</td>
+                      <td className="px-3 py-2">{b}</td>
+                      <td className="px-3 py-2">{c}</td>
+                      <td className="px-3 py-2">{d}</td>
+                      <td className="px-3 py-2">{e}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-sm text-[#4A4F49] leading-relaxed mb-4">
+              特定商取引法に基づく表記の「残回数分の商品代金（税込）」をもとに当サイトで計算しました（割引なし・送料込みの総額）。お試しプランを1回で止めても、4回受け取る場合との差は1,155円です。
+            </p>
+            <ul className="text-xs text-[#6B6F6A] leading-relaxed space-y-1 mb-2">
+              <li>※ 1回あたりの花代・送料・単品購入の値段は、公式トップの料金表の表記です。特定商取引法に基づく表記では、商品代金は「消費税込み」で表示すると定められています。</li>
+              <li>※ 月額は当サイトが「送料込みの1回の値段×回数」で計算した目安です。公式の料金は月額ではなく配送ごとの決済で、毎週のお届けは月によって4回の月と5回の月があります。公式の料金表にある「1ヶ月で¥3,200 OFF」（ベーシックは¥4,480）は、単品購入との差額の4回分です。</li>
+              <li>※ 隔週への変更は4回目のお花を受け取った後からです。4回未満で解約すると「4回分のうち残回数分の商品代金（消費税込み）」が途中解約料になります。</li>
+            </ul>
+            <p className="text-xs text-[#6B6F6A] leading-relaxed">
+              出典：<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="underline">bloomee公式サイト（料金表・よくある質問）</a>・<a href="https://bloomeelife.com/contacts/law" target="_blank" rel="noopener noreferrer nofollow" className="underline">特定商取引法に基づく表記</a>（いずれも2026年11月22日確認）。料金は変更される場合があるため、お申し込み前に公式サイトでご確認ください。
+            </p>
+            <h3 className="text-base font-bold text-[#1F2420] mt-6 mb-2">新規ユーザー向けの初回お届け無料クーポン（2026年12月27日まで）</h3>
+            <p className="text-sm text-[#4A4F49] leading-relaxed mb-2">
+              公式キャンペーンページには「初回お届け無料クーポン」（有効期限 2026年12月27日23時59分）が掲載され、登録時にクーポン（合言葉）欄へ入力する方式です。初回のお届け内容が確定した時点で登録しているプランが、初回無料になります。無料になった初回も「最初の4回」の1回に数えられます。マイページの合計金額には通常料金が表示されると案内されています。
+            </p>
+            <p className="text-xs text-[#6B6F6A] leading-relaxed">
+              出典：<a href="https://bloomeelife.com/lp_series/campaign/new2020" target="_blank" rel="noopener noreferrer nofollow" className="underline">bloomee公式 新規ユーザー向けキャンペーン</a>・<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="underline">よくある質問</a>・<a href="https://bloomeelife.com/contacts/new" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">公式お問い合わせページ</a>（2026年12月15日確認）。
+            </p>
+            <p className="text-xs text-[#6B6F6A] leading-relaxed mt-4">
+              ブルーミーと他社（medelu・AND PLANTS・hanameku など）の値段を送料込みの総額・1本あたりの単価で並べた比較は、<a href="/compare/ryokin/" className="text-[#2F5B43] underline">花の定期便 料金比較表</a>にまとめています。
             </p>
           </div>
         </section>
@@ -494,29 +561,6 @@ export default function BloomeePage() {
           </div>
         </section>
 
-        {/* ─── Pricing Table ─── */}
-        <section id="pricing" className="py-12 md:py-16 bg-white">
-          <div className="max-w-3xl mx-auto px-4">
-            <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
-              bloomeeの料金プランと送料
-            </h2>
-            <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-6">
-              公式サイトの料金表（継続コース）は、お試しプラン・グリーンプランが花代980円＋送料385円、ベーシックプランが花代2,180円＋送料550円です。
-              「980円」は花代のみの表記であるため、送料を含めた金額で比較することが重要です。
-            </p>
-            <OfficialPlans s={S} />
-            <div className="bg-[#F6F4EF] rounded-md border border-[#E8DFD5] p-5 mt-6">
-              <h3 className="text-sm font-bold text-[#1F2420] mb-3">送料込みの金額と最初の4回の総額</h3>
-              <ul className="text-sm text-[#4A4F49] space-y-2">
-                <li>・お試し／グリーン：980円＋送料385円＝<strong>1,365円/回</strong>（4回で5,460円）</li>
-                <li>・ベーシック：2,180円＋送料550円＝<strong>2,730円/回</strong>（4回で10,920円）</li>
-                <li>・4回未満で解約すると「4回分のうち残回数分の商品代金（税込）」が途中解約料になります（公式・特定商取引法に基づく表記）。</li>
-              </ul>
-            </div>
-          </div>
-        </section>
-
-
         {/* ─── Subscription mechanism (2026-10-27) ─── */}
         <section id="subscription" className="py-12 md:py-16 bg-white">
           <div className="max-w-3xl mx-auto px-4">
@@ -524,11 +568,11 @@ export default function BloomeePage() {
               ブルーミーのサブスクの仕組み｜スキップ・ストップ・解約・決済
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
-              ブルーミーは月額制ではなく、お届けのある週ごとに決済される花の定期便です。最初の4回は毎週届き、4回目を受け取った後は隔週への変更や週単位のストップ・再開ができます。以下は2026年11月22日に公式サイト（よくある質問・料金表・特定商取引法に基づく表記）で確認した内容です。
+              ブルーミーは月額制ではなく、お届けのある週ごとに決済される花の定期便です。最初の4回は毎週届き、4回目を受け取った後は隔週への変更や週単位のストップ・再開ができます。以下は2026年12月15日に公式サイトで確認した内容です。
             </p>
             <div className="table-wrapper overflow-x-auto rounded-md border border-[#DEDAD2] bg-white mb-4">
               <table className="w-full text-sm text-[#3F443E]">
-                <caption className="sr-only">ブルーミーのサブスクの仕組み（2026年11月22日 公式確認）</caption>
+                <caption className="sr-only">ブルーミーのサブスクの仕組み（2026年12月15日 公式確認）</caption>
                 <thead className="bg-[#EDF1EC] text-[#1F2420]">
                   <tr>
                     <th className="px-3 py-2 text-left font-bold">項目</th>
@@ -539,11 +583,13 @@ export default function BloomeePage() {
                   {[
                     ["契約期間・最低回数", "最初の4回分は確約。それ以降は週単位でいつでも停止・再開でき、半年・1年などの長期契約ではない"],
                     ["お届けの頻度", "毎週。4回目のお花を受け取った後、マイページから隔週に変更できる"],
-                    ["スキップ", "特定の週だけお届けをスキップする機能がある（よくある質問）。スキップの締切は公式の表記に記載なし"],
+                    ["スキップ", "マイページで先々のお届けを休める。締切はお届け週の前週木曜日まで。スキップの取り消しもできる"],
                     ["決済のタイミング", "月額ではなく配送のある週ごと。定期便は商品を出荷した週の金曜日に請求（クレジットカードはカード会社の決済日）"],
-                    ["解約・お届けストップ", "解約または配送停止を申し出るまで継続。4回分を受け取る前の解約・停止は、残りの回数分の商品代金（税込）が途中解約料。申し出は「当社が定める方法」で、手順・締切は公式の表記に記載なし"],
+                    ["解約・お届けストップ", "解約または配送停止を申し出るまで継続。4回分を受け取る前の解約・停止は、残りの回数分の商品代金（税込）が途中解約料。お届けの停止はマイページで本人が行う"],
+                    ["4回の数え方", "クーポンによる初回無料と、品質保証の「次回1回無料」は1回分に数える。品質保証で再送されたお届けは数えない"],
+                    ["年末年始", "2026年最後のお届けは12月16日〜20日または23日〜27日、2027年最初は1月6日〜10日または13日〜17日（お届け間隔による）。お問い合わせ窓口は12月26日〜1月3日が休業"],
                     ["プラン変更", "登録後にマイページから変更できる。変更できる時期は出荷状況・キャンペーンの適用状況による"],
-                    ["単品購入", "継続コースとは別に1回だけ購入できる（お試し・グリーン1,780円＋送料385円、ベーシック3,300円＋送料550円）。4回の条件なし"],
+                    ["単品購入", "継続コースとは別に1回だけ購入できる（お試し・グリーン1,780円＋送料385円、ベーシック3,300円＋送料550円。2026年11月22日確認）。4回の条件なし"],
                     ["お届け曜日", "お試し・グリーンは水〜金曜（日時指定不可）、ベーシックは水〜日曜から日付・時間帯を指定"],
                   ].map(([k, v]) => (
                     <tr key={k} className="border-t border-[#EEE] align-top">
@@ -555,7 +601,7 @@ export default function BloomeePage() {
               </table>
             </div>
             <p className="text-xs text-[#6B6F6A] leading-relaxed">
-              出典：<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">bloomee公式サイト（よくある質問・料金表）</a>・<a href="https://bloomeelife.com/contacts/law" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">特定商取引法に基づく表記</a>（いずれも2026年11月22日確認）。スキップ・ストップの締切は公式の表記に記載がないため、マイページに表示される次回分の締切をご確認ください。レビュー記事（<a href="https://hanatowatashi.com/bloomee/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">花と私。</a>・2026年6月15日更新）では「お届けの前の週の金曜日まで」と紹介されています。
+              出典：<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">bloomee公式サイト（よくある質問・料金表）</a>・<a href="https://bloomeelife.com/contacts/law" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">特定商取引法に基づく表記</a>・<a href="https://bloomeelife.com/contacts/new" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">公式お問い合わせページ</a>（いずれも2026年12月15日確認）。ストップの締切は公式お問い合わせページに日付の記載がなく、レビュー記事では「前週の木曜日まで」（<a href="https://ameblo.jp/fisherman036/entry-12981196014.html" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">漁師のおさむ</a>）と「金曜日まで」（<a href="https://hanatowatashi.com/bloomee/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">花と私。</a>）に分かれます。スキップと同じ前週木曜日までに手続きすると確実です。
             </p>
           </div>
         </section>
@@ -569,7 +615,7 @@ export default function BloomeePage() {
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-6">
               ブルーミー（旧ブルーミーライフ）のメリットは、ポストに届く受け取りやすさ、花代980円からの始めやすさ、4回目以降は週単位で停止・再開できる柔軟さです。
               デメリットは、送料が毎回別にかかること、最初の4回の受け取りが必要なこと、お試し・グリーンは日時指定ができず花も選べないことです。
-              以下は、2026年10月20日に公式サイト（トップページのよくある質問・特定商取引法に基づく表記）で確認した内容だけを項目ごとに整理したものです。
+              以下は、2026年12月15日に公式サイトで確認した内容を項目ごとに整理したものです。
             </p>
             <div className="table-wrapper overflow-x-auto rounded-md border border-[#DEDAD2] bg-white mb-4">
               <table className="w-full text-sm text-[#3F443E]">
@@ -586,9 +632,9 @@ export default function BloomeePage() {
                     ["料金", "花代980円/回から（お試し・グリーン）。月額ではなく配送ごとの決済", "送料が毎回別（385円、ベーシックは550円）。お試しは送料込みで1,365円/回"],
                     ["契約の条件", "半年・1年などの長期契約はない。4回目以降は週単位でストップ・再開でき、隔週への変更や特定の週のスキップもできる", "最初の4回は受け取りが前提。4回未満で解約すると「4回分のうち残回数分の商品代金」が途中解約料になり、4回目までは隔週に変更できない"],
                     ["花の内容", "市場で仕入れた季節の花を束ねて届ける。ガイドブックと栄養剤が同封される", "花の組み合わせ・色味はおまかせで選べない。サイズ目安はお試し・グリーンが約18〜25cm、ベーシックが約25〜30cm"],
-                    ["品質の保証", "定期便は到着予定日から2週間以内に問い合わせフォームで連絡し、不具合が認められれば返金または代品発送", "問い合わせフォームからの申請が必要で、期限を過ぎると対象外"],
+                    ["品質の保証", "定期便は到着予定日から2週間以内に問い合わせフォームで連絡し、不具合が認められれば返金または代品発送", "マイページの品質保証フォームから申請が必要で、期限を過ぎると対象外"],
                     ["支払い方法", "クレジットカード（VISA・Mastercard・JCB・American Express・ダイナースクラブ）またはAmazon Payで支払える（特定商取引法に基づく表記）", "銀行振込・コンビニ払い・キャリア決済・電子マネー・デビットカードは使えない（PayPayは定期購入では使えない）。公式FAQのカードブランドにはダイナースクラブの記載がない"],
-                    ["お届けエリア", "本州・北海道・四国・九州・沖縄本島に届く", "離島は対象外"],
+                    ["お届けエリア", "本州・北海道・四国・九州・沖縄本島に届く", "離島は対象外。冬の北海道・夏の沖縄は、一定期間お届けを休む場合がある"],
                     ["プレゼント", "「プレゼントとして送る」を選ぶと自分以外の住所に届け、送り主の名前を登録できる", "2か所以上に届ける場合は、別のメールアドレスでそれぞれ登録が必要"],
                   ].map(([k, m, d]) => (
                     <tr key={k} className="border-t border-[#EEE] align-top">
@@ -601,90 +647,8 @@ export default function BloomeePage() {
               </table>
             </div>
             <p className="text-xs text-[#6B6F6A] leading-relaxed">
-              出典：<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="underline">bloomee公式サイト（よくある質問）</a>・<a href="https://bloomeelife.com/contacts/law" target="_blank" rel="noopener noreferrer nofollow" className="underline">特定商取引法に基づく表記</a>（いずれも2026年10月20日確認）。料金は公式の料金表（継続コース）の値です。口コミで多い評価・不満は、次の「メリット（良い評判の理由）」「デメリット（悪い評判の理由）」でご説明します。
+              出典：<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="underline">bloomee公式サイト（よくある質問）</a>・<a href="https://bloomeelife.com/contacts/law" target="_blank" rel="noopener noreferrer nofollow" className="underline">特定商取引法に基づく表記</a>・<a href="https://bloomeelife.com/contacts/new" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">公式お問い合わせページ</a>（いずれも2026年12月15日確認）。料金は継続コースの値です。
             </p>
-          </div>
-        </section>
-
-        {/* ─── Pros Section ─── */}
-        <section id="pros" className="py-12 md:py-16 bg-[#F6F4EF]">
-          <div className="max-w-3xl mx-auto px-4">
-            <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
-              bloomeeのメリット（良い評判の理由）
-            </h2>
-            <div className="space-y-5">
-              {[
-                {
-                  title: "ポスト投函で不在でも受け取れる",
-                  text: "お試しプランとグリーンプランはポストに半投函の形で届くため、仕事で帰宅が遅い方や一人暮らしの方でも受け取りの手間がかかりません。口コミで最も多く挙げられている利点です。",
-                },
-                {
-                  title: "花代980円〜で始めやすい",
-                  text: "お試しプランは花代980円（送料385円別）です。花瓶一つに飾れる小ぶりの花束のため、花を飾る習慣がない方の最初の一歩として選ばれています。",
-                },
-                {
-                  title: "季節の花に出会える",
-                  text: "市場で仕入れた季節の花が届くため、自分では選ばない花に出会えるという声が多く見られます。",
-                },
-                {
-                  title: "不良品は返金・交換の対象になる",
-                  text: "公式の特定商取引法に基づく表記では、定期便は2週間以内に連絡すれば不良品の返金または交換の対象になります。届いた時点で写真を撮影しておくことをおすすめします。",
-                },
-              ].map((item, i) => (
-                <div key={i} className="bg-[#EDF1EC] rounded-md p-5">
-                  <div className="flex items-start gap-3">
-                    <span className="bg-[#2F5B43] text-white text-xs font-bold rounded-md w-6 h-6 flex items-center justify-center shrink-0 mt-0.5">
-                      {i + 1}
-                    </span>
-                    <div>
-                      <h3 className="text-base font-bold text-[#1F2420] mb-2">{item.title}</h3>
-                      <p className="text-sm text-[#4A4F49] leading-relaxed">{item.text}</p>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* ─── Cons Section ─── */}
-        <section id="cons" className="py-12 md:py-16 bg-white">
-          <div className="max-w-3xl mx-auto px-4">
-            <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#E3D3C8]">
-              bloomeeのデメリット（悪い評判の理由）
-            </h2>
-            <div className="space-y-5">
-              {[
-                {
-                  title: "最初の4回は解約できない（途中解約料あり）",
-                  text: "最初の4回は受け取りが必要で、途中で解約すると「4回分のうち残回数分の商品代金（税込）」を支払う決まりです。お試しプランの場合、送料込みで総額5,460円を支払う前提でお申し込みください。",
-                },
-                {
-                  title: "送料が毎回別にかかる",
-                  text: "花代とは別に送料が毎回かかります（お試し・グリーン385円、ベーシック550円）。送料込みのmedelu（748円〜）などと比べると、負担額は大きくなります。",
-                },
-                {
-                  title: "花の状態・種類にばらつきがある",
-                  text: "口コミサイトでは「しおれていた」「同じ花が続く」という声が多く見られます。とくに夏場はポスト内の暑さで傷みやすいため、届いたら早めに取り出して水に挿してください。",
-                },
-                {
-                  title: "本数が少なく感じる場合がある",
-                  text: "お試しプランは4本以上・約18〜25cmの小ぶりの花束です。テーブルを華やかに飾りたい方は、8本以上のベーシックプランや、ボリュームのある他社サービスもあわせてご検討ください。",
-                },
-              ].map((item, i) => (
-                <div key={i} className="bg-[#F7F1EC] rounded-md p-5 border border-[#E3D3C8]">
-                  <div className="flex items-start gap-3">
-                    <span className="bg-[#D9BFB1] text-white text-xs font-bold rounded-md w-6 h-6 flex items-center justify-center shrink-0 mt-0.5">
-                      {i + 1}
-                    </span>
-                    <div>
-                      <h3 className="text-base font-bold text-[#1F2420] mb-2">{item.title}</h3>
-                      <p className="text-sm text-[#4A4F49] leading-relaxed">{item.text}</p>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
           </div>
         </section>
 
@@ -692,73 +656,62 @@ export default function BloomeePage() {
         <section id="recommend" className="py-12 md:py-16 bg-[#F6F4EF]">
           <div className="max-w-3xl mx-auto px-4">
             <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
-              bloomeeをおすすめできる方・おすすめできない方
+              ブルーミーが向いている方・向いていない方
             </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-              {/* おすすめの人 */}
-              <div className="bg-white rounded-md p-5 border border-[#DEDAD2]">
-                <h3 className="text-base font-bold text-[#2F5B43] mb-4 flex items-center gap-2">
-                  <span className="w-7 h-7 rounded-md bg-[#EDF1EC] flex items-center justify-center text-sm">
-                    ○
-                  </span>
-                  おすすめできる方
-                </h3>
-                <ul className="text-sm text-[#4A4F49] space-y-3">
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#2F5B43] mt-1 shrink-0">--</span>
-                    <span>お花のサブスクを初めて利用する方</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#2F5B43] mt-1 shrink-0">--</span>
-                    <span>日中不在が多く、ポスト投函で受け取りたい方</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#2F5B43] mt-1 shrink-0">--</span>
-                    <span>手軽に少額からお花を楽しみたい方</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#2F5B43] mt-1 shrink-0">--</span>
-                    <span>品質保証のある安心なサービスを選びたい方</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#2F5B43] mt-1 shrink-0">--</span>
-                    <span>SNSにお花の写真を投稿したい方</span>
-                  </li>
-                </ul>
-              </div>
-
-              {/* おすすめしない人 */}
-              <div className="bg-white rounded-md p-5 border border-[#DEDAD2]">
-                <h3 className="text-base font-bold text-[#D9BFB1] mb-4 flex items-center gap-2">
-                  <span className="w-7 h-7 rounded-md bg-[#F7F1EC] flex items-center justify-center text-sm">
-                    x
-                  </span>
-                  おすすめできない方
-                </h3>
-                <ul className="text-sm text-[#4A4F49] space-y-3">
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#D9BFB1] mt-1 shrink-0">--</span>
-                    <span>ボリュームのある豪華なお花が欲しい方</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#D9BFB1] mt-1 shrink-0">--</span>
-                    <span>送料を含めた費用対効果を最も重視する方</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#D9BFB1] mt-1 shrink-0">--</span>
-                    <span>継続回数の条件なしで気軽に試したい方</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#D9BFB1] mt-1 shrink-0">--</span>
-                    <span>お花の種類やスタイルを自分で選びたい方</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#D9BFB1] mt-1 shrink-0">--</span>
-                    <span>シックな雰囲気の花が好みの方、自分で花を組み合わせたい方（3年半利用した方の<a href="https://gfgreenblog.com/bloomee/osusume-can-not/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">レビュー記事</a>の見解・2026年12月3日確認）</span>
-                  </li>
-                </ul>
-              </div>
+            <div className="table-wrapper overflow-x-auto rounded-md border border-[#DEDAD2] bg-white mb-4">
+              <table className="w-full text-sm text-[#3F443E]">
+                <caption className="sr-only">ブルーミーが向いている方・向いていない方</caption>
+                <thead className="bg-[#EDF1EC] text-[#1F2420]">
+                  <tr>
+                    <th className="px-3 py-2 text-left font-bold"></th>
+                    <th className="px-3 py-2 text-left font-bold">向いている方</th>
+                    <th className="px-3 py-2 text-left font-bold">理由</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ["○", "日中不在が多い方", "お試し・グリーンはポストに届く（公式）。SNSでも受け取りやすさが評価されている"],
+                    ["○", "4回で5,460円を前提に、花のある生活を試したい方", "5回目以降は途中解約料なしで止められ、隔週にも変更できる（公式）"],
+                    ["○", "花選びを任せたい方", "季節の花が組み合わせて届き、花の名前はマイページで確認できる（公式）"],
+                  ].map(([a, b, c]) => (
+                    <tr key={a} className="border-t border-[#EEE] align-top">
+                      <td className="px-3 py-2 font-medium text-[#1F2420]">{a}</td>
+                      <td className="px-3 py-2">{b}</td>
+                      <td className="px-3 py-2">{c}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
+            <div className="table-wrapper overflow-x-auto rounded-md border border-[#E3D3C8] bg-white mb-4">
+              <table className="w-full text-sm text-[#3F443E]">
+                <caption className="sr-only">ブルーミーが向いていない方と理由</caption>
+                <thead className="bg-[#F7F1EC] text-[#1F2420]">
+                  <tr>
+                    <th className="px-3 py-2 text-left font-bold"></th>
+                    <th className="px-3 py-2 text-left font-bold">向いていない方</th>
+                    <th className="px-3 py-2 text-left font-bold">理由</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ["×", "1〜2回だけ試したい方", "4回未満で止めると、残り回数分の花代がかかる（公式）。単品購入なら4回の条件はない"],
+                    ["×", "花の種類や色を選びたい方", "花は指定できない（公式）。やめた理由としても挙がっている"],
+                    ["×", "ボリュームを重視する方", "お試しは4本以上・約18〜25cm（公式）。みん評では量に触れた投稿が138件ある"],
+                    ["×", "離島にお住まいの方", "お届けの対象外（公式）"],
+                  ].map(([a, b, c]) => (
+                    <tr key={a} className="border-t border-[#EEE] align-top">
+                      <td className="px-3 py-2 font-medium text-[#1F2420]">{a}</td>
+                      <td className="px-3 py-2">{b}</td>
+                      <td className="px-3 py-2">{c}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-[#6B6F6A] leading-relaxed">
+              約3年半利用した方の<a href="https://gfgreenblog.com/bloomee/osusume-can-not/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">レビュー記事</a>では、シックな雰囲気の花が好みの方、自分で花を組み合わせたい方にも向かないとされています（2026年12月3日確認）。公式の条件は2026年12月15日、みん評の件数は2026年10月10日時点です。
+            </p>
           </div>
         </section>
 
@@ -769,7 +722,7 @@ export default function BloomeePage() {
         <section id="how-to-start" className="py-12 md:py-16 bg-[#F6F4EF]">
           <div className="max-w-3xl mx-auto px-4">
             <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
-              bloomeeの始め方（申し込み手順）
+              ブルーミーの始め方（申し込み手順）
             </h2>
             <div className="space-y-4">
               {[
@@ -822,13 +775,14 @@ export default function BloomeePage() {
         <section id="faq" className="py-12 md:py-16 bg-white">
           <div className="max-w-3xl mx-auto px-4">
             <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
-              bloomeeに関するよくある質問
+              ブルーミーに関するよくある質問
             </h2>
             <div className="space-y-3">
               {faqItems.map((item, i) => (
                 <div key={i} className="border border-[#DEDAD2] rounded-md overflow-hidden">
                   <button
                     onClick={() => setOpenFaq(openFaq === i ? null : i)}
+                    aria-expanded={openFaq === i}
                     className="w-full flex items-center justify-between px-5 py-4 bg-[#F6F4EF] hover:bg-[#EDF1EC] transition-colors text-left"
                   >
                     <span className="text-sm font-medium text-[#1F2420] pr-4">
@@ -844,13 +798,11 @@ export default function BloomeePage() {
                       <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
                     </svg>
                   </button>
-                  {openFaq === i && (
-                    <div className="px-5 py-4 bg-white">
-                      <p className="text-sm text-[#4A4F49] leading-relaxed">
-                        A. {item.a}
-                      </p>
-                    </div>
-                  )}
+                  <div className="px-5 py-4 bg-white" hidden={openFaq !== i}>
+                    <p className="text-sm text-[#4A4F49] leading-relaxed">
+                      A. {item.a}
+                    </p>
+                  </div>
                 </div>
               ))}
             </div>
@@ -864,11 +816,12 @@ export default function BloomeePage() {
               bloomee（ブルーミー）の解約・お届けストップの手順
             </h2>
             <div className="bg-white rounded-md border border-[#DEDAD2] p-5 mb-5">
-              <h3 className="text-sm font-bold text-[#1F2420] mb-2">公式の条件（2026年10月27日確認）</h3>
+              <h3 className="text-sm font-bold text-[#1F2420] mb-2">公式の条件（2026年12月15日確認）</h3>
               <ul className="text-sm text-[#4A4F49] leading-relaxed space-y-1.5">
                 <li>・定期便は、解約または配送停止を申し出るまで継続します。</li>
                 <li>・4回分を受け取る前に解約・配送停止すると、残りの回数分の商品代金（税込）が途中解約料になります。5回目以降は週単位でいつでも停止・再開できます。</li>
-                <li>・申し出は「当社が定める方法」と規定されており、公式の表記には具体的な手順・締切の記載がありません。問い合わせは問い合わせフォームのみで受け付けています。</li>
+                <li>・お届けの停止は、マイページで本人が行います。問い合わせは問い合わせフォームのみで、返信に2〜3日かかる場合があります。</li>
+                <li>・1週だけ休む場合はスキップを使います。締切はお届け週の前週木曜日までです。</li>
               </ul>
             </div>
             <div className="bg-white rounded-md border border-[#DEDAD2] p-5 mb-4">
@@ -881,11 +834,11 @@ export default function BloomeePage() {
                 <li>アンケートに回答し「お届けをストップする」で確定する</li>
               </ol>
               <p className="text-xs text-[#6B6F6A] mt-3 leading-relaxed">
-                出典：<a href="https://hanatowatashi.com/bloomee/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">花と私。「ブルーミーの口コミ・評判まとめ」</a>（2026年6月15日更新・10月27日確認）。同記事では、アカウントの削除はマイページではできず問い合わせフォームから依頼すること、次の注文は土曜日に確定するため金曜日までに手続きすることが案内されています。画面の名称・締切は変わる場合があるため、マイページの表示をご確認ください。
+                出典：<a href="https://hanatowatashi.com/bloomee/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">花と私。「ブルーミーの口コミ・評判まとめ」</a>（2026年12月15日確認）。同記事では、アカウントの削除はマイページではできず問い合わせフォームから依頼すること、次の注文は土曜日に確定するため金曜日までに手続きすることが案内されています。画面の名称・締切は変わる場合があるため、マイページの表示をご確認ください。
               </p>
             </div>
             <p className="text-xs text-[#6B6F6A]">
-              出典：<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">bloomee公式サイト（よくある質問）</a>・<a href="https://bloomeelife.com/contacts/law" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">特定商取引法に基づく表記</a>。詳しくは<a href="/service-guides/bloomee-kaiyaku/" className="text-[#2F5B43] underline">bloomeeの解約方法</a>もご覧ください。
+              出典：<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">bloomee公式サイト（よくある質問）</a>・<a href="https://bloomeelife.com/contacts/new" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">公式お問い合わせページ</a>・<a href="https://bloomeelife.com/contacts/law" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">特定商取引法に基づく表記</a>。詳しくは<a href="/service-guides/bloomee-kaiyaku/" className="text-[#2F5B43] underline">bloomeeの解約方法</a>もご覧ください。
             </p>
           </div>
         </section>
