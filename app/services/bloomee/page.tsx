@@ -92,11 +92,11 @@ const faqItems = [
   },
   {
     q: "ブルーミーで届く花の種類や色は選べますか？",
-    a: "選べません。公式FAQでは、花の組み合わせ・色味はおまかせで、毎週季節に合わせたアレンジが届くと案内されています。選べるのはプラン（お試し・グリーン・ベーシック）で、サイズの目安はお試しとグリーンが約18〜25cm、ベーシックが約25〜30cmです（2026年12月3日 公式サイトで確認）。",
+    a: "選べません。公式FAQでは、花の組み合わせ・色味はおまかせで、毎週季節に合わせたアレンジが届くと案内されています。選べるのはプラン（お試し・グリーン・ベーシック）で、サイズの目安はお試しとグリーンが約18〜25cm、ベーシックが約25〜30cmです（2026年12月15日 公式サイトで確認）。",
   },
   {
     q: "ブルーミーに初回のキャンペーンやクーポンはありますか？",
-    a: "2026年12月3日時点の公式キャンペーンページには、新規ユーザー向けの「初回お届け無料クーポン」（有効期限 2026年12月13日23時59分）が掲載されています。登録時に、ページに表示されている合言葉をクーポン欄へ入力する方式です。期限後は内容が変わるため、申し込み前に公式サイトでご確認ください。",
+    a: "2026年12月15日時点の公式キャンペーンページには、新規ユーザー向けの「初回お届け無料クーポン」（有効期限 2026年12月27日23時59分）が掲載されています。登録時に、ページに表示されている合言葉をクーポン欄へ入力する方式です。期限後は内容が変わるため、申し込み前に公式サイトでご確認ください。",
   },
   {
     q: "bloomeeの運営会社はどこですか？",
@@ -117,7 +117,7 @@ export default function BloomeePage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"bloomee（ブルーミー）の評判・口コミ・料金プラン\",\"item\":\"https://ohana-delivery.com/services/bloomee/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"bloomee（ブルーミー）の評判・口コミ・料金プラン\",\"description\":\"bloomee（ブルーミー）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-03T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/bloomee/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"bloomee（ブルーミー）の評判・口コミ・料金プラン\",\"description\":\"bloomee（ブルーミー）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-15T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/bloomee/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <Header />
@@ -231,12 +231,12 @@ export default function BloomeePage() {
             <p className="text-xs text-[#6B6F6A] leading-relaxed">
               出典：<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="underline">bloomee公式サイト（料金表・よくある質問）</a>・<a href="https://bloomeelife.com/contacts/law" target="_blank" rel="noopener noreferrer nofollow" className="underline">特定商取引法に基づく表記</a>（いずれも2026年11月22日確認）。料金は変更される場合があるため、お申し込み前に公式サイトでご確認ください。
             </p>
-            <h3 className="text-base font-bold text-[#1F2420] mt-6 mb-2">新規ユーザー向けの初回お届け無料クーポン（2026年12月13日まで）</h3>
+            <h3 className="text-base font-bold text-[#1F2420] mt-6 mb-2">新規ユーザー向けの初回お届け無料クーポン（2026年12月27日まで）</h3>
             <p className="text-sm text-[#4A4F49] leading-relaxed mb-2">
-              公式キャンペーンページには「初回お届け無料クーポン」（有効期限 2026年12月13日23時59分）が掲載され、登録時にクーポン（合言葉）欄へ入力する方式です。対象プランなどの詳しい適用条件は、ページの文字情報では確認できませんでした。継続コースには「最初の4回分のお届け」の約束があるため、割引後の金額と4回の条件を登録画面でご確認ください。
+              公式キャンペーンページには「初回お届け無料クーポン」（有効期限 2026年12月27日23時59分）が掲載され、登録時にクーポン（合言葉）欄へ入力する方式です。対象プランなどの詳しい適用条件は、ページの文字情報では確認できませんでした。継続コースには「最初の4回分のお届け」の約束があるため、割引後の金額と4回の条件を登録画面でご確認ください。
             </p>
             <p className="text-xs text-[#6B6F6A] leading-relaxed">
-              出典：<a href="https://bloomeelife.com/lp_series/campaign/new2020" target="_blank" rel="noopener noreferrer nofollow" className="underline">bloomee公式 新規ユーザー向けキャンペーン</a>・<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="underline">よくある質問</a>（2026年12月3日確認）。
+              出典：<a href="https://bloomeelife.com/lp_series/campaign/new2020" target="_blank" rel="noopener noreferrer nofollow" className="underline">bloomee公式 新規ユーザー向けキャンペーン</a>・<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="underline">よくある質問</a>（2026年12月15日確認）。
             </p>
             <p className="text-xs text-[#6B6F6A] leading-relaxed mt-4">
               ブルーミーと他社（medelu・AND PLANTS・hanameku など）の値段を送料込みの総額・1本あたりの単価で並べた比較は、<a href="/compare/ryokin/" className="text-[#2F5B43] underline">花の定期便 料金比較表</a>にまとめています。
