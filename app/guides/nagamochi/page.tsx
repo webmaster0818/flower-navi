@@ -45,7 +45,6 @@ export default function NagamochiGuidePage() {
     <div className="flex flex-col min-h-screen">
       <Header />
 
-      <title>切り花を長持ちさせる方法10選｜水切りから温度管理まで【2026年】</title>
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

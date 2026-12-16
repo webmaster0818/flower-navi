@@ -44,7 +44,6 @@ export default function MeritDemeritGuidePage() {
     <div className="flex flex-col min-h-screen">
       <Header />
 
-      <title>花のサブスクのメリット・デメリット7選｜始める前に確認すべき点</title>
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

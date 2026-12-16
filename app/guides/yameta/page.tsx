@@ -40,7 +40,6 @@ export default function YametaGuidePage() {
       <Header />
 
       {/* ─── Head (SEO) ─── */}
-      <title>花のサブスクをやめた理由5選｜続けるかどうかの判断基準【2026年】</title>
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

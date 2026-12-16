@@ -43,7 +43,6 @@ export default function MothersDayGuidePage() {
     <div className="flex flex-col min-h-screen">
       <Header />
 
-      <title>花のサブスクを母の日のプレゼントに｜おすすめギフト3選【2026年】</title>
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

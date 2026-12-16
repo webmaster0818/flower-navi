@@ -52,7 +52,6 @@ export default function ShoboboiGuidePage() {
       <Header />
 
       {/* ─── Head (SEO) ─── */}
-      <title>花のサブスクは「しょぼい」「ひどい」？届く本数と送料込み料金を検証【2026年】</title>
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

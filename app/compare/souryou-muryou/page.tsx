@@ -81,7 +81,6 @@ export default function SouryouMuryouPage() {
     <div className="flex flex-col min-h-screen">
       <Header />
 
-      <title>送料無料のお花の定期便3選｜総額で比較【2026年】｜flowerデリ</title>
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

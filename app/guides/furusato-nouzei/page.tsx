@@ -43,7 +43,6 @@ export default function FurusatoNouzeiGuidePage() {
     <div className="flex flex-col min-h-screen">
       <Header />
 
-      <title>お花の定期便をふるさと納税で受け取る方法｜花のある暮らしをお得に始める【2026年】｜flowerデリ</title>
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

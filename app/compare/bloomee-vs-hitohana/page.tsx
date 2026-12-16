@@ -53,7 +53,6 @@ export default function BloomeeVsHitohanaPage() {
     <div className="flex flex-col min-h-screen">
       <Header />
 
-      <title>bloomee vs HitoHana 比較【2026年】目的別のおすすめを解説｜flowerデリ</title>
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

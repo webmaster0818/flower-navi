@@ -62,7 +62,6 @@ export default function KabinGuidePage() {
     <div className="flex flex-col min-h-screen">
       <Header />
 
-      <title>花のサブスクに合う花瓶・一輪挿しの選び方｜価格・高さを公式で確認した3点</title>
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}
