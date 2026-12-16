@@ -63,6 +63,10 @@ const faqItems = [
     a: "エリアにより異なりますが、金曜日〜日曜日から選べます。2回目以降は初回と同じ曜日のお届けになります（2026年10月15日 公式ページで確認）。",
   },
   {
+    q: "AND PLANTSは年末年始も届きますか？",
+    a: "公式のお知らせによると、生花の到着は年内が2026年12月28日（月）・29日（火）まで、年始が2027年1月7日（木）・8日（金）からです。一部の商品は年内12月25日〜27日まで、年始1月8日〜11日からとなります。観葉植物は年内12月28日・29日まで、年始1月6日・7日からです。定期便に限った日程の記載はないため、お届け予定日はマイページで確認してください。12月30日〜1月3日は休業で、問い合わせには1月4日から順次対応します（2026年12月16日公式確認）。",
+  },
+  {
     q: "AND PLANTSとAND FLOWERの違いは何ですか？",
     a: "どちらも株式会社Domuzのブランドです。2026年5月から花の事業が「AND FLOWER」として展開され、観葉植物は「AND PLANTS」で販売されています。花の定期便のページは現在もandplants.jp配下にあります。",
   },
@@ -107,7 +111,7 @@ export default function AndPlantsPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"AND PLANTS（アンドプランツ）の評判・口コミ・料金プラン\",\"item\":\"https://ohana-delivery.com/services/and-plants/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"AND PLANTS（アンドプランツ）の評判・口コミ・料金プラン\",\"description\":\"AND PLANTS（アンドプランツ）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-14T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/and-plants/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"AND PLANTS（アンドプランツ）の評判・口コミ・料金プラン\",\"description\":\"AND PLANTS（アンドプランツ）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-16T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/and-plants/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <Header />
@@ -248,6 +252,7 @@ export default function AndPlantsPage() {
                   ["花の定期便", "1,980円〜（送料込み）"],
                   ["お届け頻度", "1週・2週・4週ごと"],
                   ["届く曜日", "金〜日曜から選択（エリアによる）"],
+                  ["年末年始の生花", "年内12/28・29到着まで、年始1/7・8到着から"],
                   ["解約", "いつでも可能"],
                   ["生花の交換申請", "到着後1日以内"],
                   ["観葉植物の交換", "到着後14日以内"],

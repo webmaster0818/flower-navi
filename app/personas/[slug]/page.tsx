@@ -186,6 +186,18 @@ export default async function PersonaPage({ params }: Props) {
                 </details>
               ))}
             </div>
+            {p.sources && (
+              <p className="mt-4 text-xs text-[#6B6F6A] leading-relaxed">
+                出典：
+                {p.sources.map((s, i) => (
+                  <span key={s.url}>
+                    {i > 0 && "／"}
+                    <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="underline">{s.label}</a>
+                  </span>
+                ))}
+                （いずれも2026年12月16日確認）
+              </p>
+            )}
           </section>
 
           {/* Related */}

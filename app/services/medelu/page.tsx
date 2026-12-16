@@ -67,6 +67,10 @@ const faqItems = [
     a: "月〜金曜日に申し込むと翌週、土・日曜日に申し込むと翌々週のお届けです。出荷手続きは金曜日に始まり、コースごとに決まった曜日に届きます（2026年12月3日 公式ヘルプで確認）。",
   },
   {
+    q: "medeluは年末年始も届きますか？",
+    a: "公式のお知らせ（2026年11月24日付）によると、年明けは2027年1月4日（月）以降、契約の周期に合わせて順次配送を再開します。年内最後のお届け日は、このお知らせに記載がありません。マイページで次回のお届けを確認してください（2026年12月16日公式確認）。",
+  },
+  {
     q: "「mederu」「メデル」の花の定期便は、medeluと同じサービスですか？",
     a: "同じサービスです。公式サイト（medelu.flowers）の表記は「medelu（メデル）」で、英字のつづりは「medelu」です。「mederu」は読みをローマ字にした表記ゆれで、検索するときや公式サイトのURLを入力するときは「medelu」とご入力ください（2026年10月28日 公式サイトで確認）。",
   },
@@ -99,7 +103,7 @@ export default function MedeluPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"medelu（メデル）の評判・口コミ・料金プラン\",\"item\":\"https://ohana-delivery.com/services/medelu/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"medelu（メデル）の評判・口コミ・料金プラン\",\"description\":\"medelu（メデル）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-14T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/medelu/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"medelu（メデル）の評判・口コミ・料金プラン\",\"description\":\"medelu（メデル）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-16T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/medelu/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <Header />
@@ -241,6 +245,7 @@ export default function MedeluPage() {
                   ["届き方", "Miniはポスト投函、Liteはポスト投函か手渡し、Lite+・Basicは手渡し"],
                   ["お届け日", "日付は指定不可（曜日はコース別の候補から選択）"],
                   ["お届け頻度", "毎週・隔週"],
+                  ["年末年始", "2027年1月4日（月）以降、順次再開"],
                   ["支払い方法", "クレジットカードのみ"],
                   ["配送地域", "沖縄県・一部離島を除く全国"],
                   ["最低利用回数", "縛りなし（公式に明記）"],

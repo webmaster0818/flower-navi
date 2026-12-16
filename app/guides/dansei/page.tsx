@@ -34,7 +34,7 @@ export default function DanseiGuidePage() {
         {/* JSONLD_INJECTED_v1 #0 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ガイド\",\"item\":\"https://ohana-delivery.com/guides/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"男性におすすめの花のサブスク\",\"item\":\"https://ohana-delivery.com/guides/dansei/\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"一人暮らしの男性が部屋に花を飾る方法と花のサブスクの選び方\",\"description\":\"男性におすすめの花のサブスクを解説します。受け取り方法・回数の条件・1回あたりの費用と、飾り方を説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-06T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/dansei/\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"一人暮らしの男性が部屋に花を飾る方法と花のサブスクの選び方\",\"description\":\"男性におすすめの花のサブスクを解説します。受け取り方法・回数の条件・1回あたりの費用と、飾り方を説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-16T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/dansei/\"}}" }} />
         {/* JSONLD_INJECTED_v1 #2 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"男性が花のサブスクを使うのは変ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"問題ありません。花のサブスクに性別の条件はなく、申し込みも受け取りもどなたでも同じです。一人暮らしの方が気にされる点は「不在が多い」「部屋に合う色か」「途中でやめられるか」の3点のため、ポスト投函の有無、色やコースの選び方、回数の条件で選ぶことをおすすめします（各サービスの条件は本文の表をご参照ください）。\"}},{\"@type\":\"Question\",\"name\":\"男性向けのシンプルな花が届くサービスはありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"HitoHanaは、6色とおまかせの中から毎回色を指定できます（花の種類は指定できません。公式FAQによる）。medeluには部屋のテイスト別にANYROOM・NATURAL・MODERNのコースがあり、MODERNはシックな色合いの花が中心であると公式サイトで案内されています。\"}},{\"@type\":\"Question\",\"name\":\"花瓶を持っていませんが、代わりになるものはありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"空き瓶やグラス、マグカップなど、家にあるもので十分に代用できます。特にジャムの空き瓶やワインボトルは、一輪挿しとして見栄えよく使えます。ダイソー公式ネットストアではガラス花瓶を110円（税込）から販売しているため（2026年10月26日公式確認）、最初は安価なものから始める方法もあります。\"}},{\"@type\":\"Question\",\"name\":\"花の手入れが面倒そうですが、最低限何をすればよいですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"最低限必要な作業は3つです。(1)届いたら茎を水中で斜めに切る（水切り）、(2)花瓶の水をできるだけ毎日替える（日比谷花壇の案内・2026年12月6日公式確認）、(3)直射日光とエアコンの風を避けて飾る、の3点です。切り花延命剤を入れると、さらに長持ちします。\"}}]}" }} />
     <div className="flex flex-col min-h-screen">
@@ -160,7 +160,7 @@ export default function DanseiGuidePage() {
             <div className="space-y-4">
               {[
                 { num: "1", title: "部屋の印象が大きく向上する", text: "花を1輪飾るだけで、一人暮らしの部屋の雰囲気は大きく変わります。家具を買い替えるよりも手軽に部屋の印象を変えられる点が、花の利点です。最も安いプランはmedeluのMini（748円・送料込み）で、小さな花瓶一つ分から始められます。" },
-                { num: "2", title: "リラックス効果・ストレス軽減", text: "仕事から帰宅して部屋の花が目に入ると、気持ちの切り替えにつながります。水替えの際に花の状態を確認する数分間が、生活のリズムにもなります。" },
+                { num: "2", title: "帰宅後に花を眺められる", text: "仕事から帰宅したとき、部屋で季節の花を眺められます。花の画像を使った農研機構の実験では、ストレスを受けたあとの気分が改善し、上がっていた血圧が下がりました（2026年12月16日確認）。" },
                 { num: "3", title: "季節感を感じられる", text: "一人暮らしでは季節の変化を感じにくくなりがちです。花のサブスクを利用すると、春はチューリップ、夏はひまわり、秋はダリア、冬はアネモネと、自然に季節を感じられます。忙しい日々の暮らしに彩りが加わります。" },
                 { num: "4", title: "自分で選ぶ手間がない", text: "花屋に入ること自体に抵抗がある男性も少なくありません。サブスクでは専門スタッフが選んだ花が自宅に届くため、「何を買えばよいかわからない」「花屋に入りにくい」という悩みを解消できます。medeluのMini・Lite、hanamekuのライト、bloomeeのお試し・グリーンはポスト投函のため、不在時でも受け取れます。" },
                 { num: "5", title: "会話のきっかけになる", text: "部屋に花を飾っていると、友人やパートナーとの会話のきっかけになります。花のサブスクの話題から交友関係が広がることもあります。SNSに投稿すれば、暮らしぶりを紹介する機会にもなります。" },
@@ -169,7 +169,7 @@ export default function DanseiGuidePage() {
                   <span className="bg-[#2F5B43] text-white text-xs font-bold rounded-lg px-2.5 py-1 shrink-0">{item.num}</span>
                   <div>
                     <h3 className="text-sm font-bold text-[#1F2420] mb-1">{item.title}</h3>
-                    <p className="text-sm text-[#4A4F49] leading-relaxed">{item.text}</p>
+                    <p className="text-sm text-[#4A4F49] leading-relaxed">{item.text}{item.title === "帰宅後に花を眺められる" && <>実験の人数や条件は<a href="/guides/hana-kouka/" className="text-[#2F5B43] underline">花を飾る効果</a>にまとめています。</>}</p>
                   </div>
                 </div>
               ))}
@@ -213,7 +213,7 @@ export default function DanseiGuidePage() {
             <div className="space-y-4">
               {[
                 { num: "1", title: "シンプルな花瓶を選ぶ", text: "透明なガラスの花瓶、マットなセラミック、ダークカラーの陶器など、シンプルなデザインの花瓶をおすすめします。一輪挿しであれば、花1本でも見栄えよく飾れます。ダイソーのガラス花瓶（110円から・税込）（2026年10月26日公式確認）やIKEAの花瓶も選択肢です。" },
-                { num: "2", title: "飾る場所を決めておく", text: "デスクの隅、テレビボードの上、洗面台など、花を飾る定位置を決めておくと習慣にしやすくなります。目に入りやすい場所に飾ることで、リラックス効果も高まります。窓際は直射日光で花が傷みやすいため、避けてください。" },
+                { num: "2", title: "飾る場所を決めておく", text: "デスクの隅、テレビボードの上、洗面台など、花を飾る定位置を決めておくと習慣にしやすくなります。目に入りやすい場所に飾ると、水替えの時期にも気づきやすくなります。窓際は直射日光で花が傷みやすいため、避けてください。" },
                 { num: "3", title: "グリーン系・ホワイト系を基調にする", text: "男性の部屋に合わせやすい色は、グリーン・ホワイト・ブラウン系です。派手なピンクや赤が好みでない方は、HitoHanaで色を指定するか、medeluのMODERNコースを選ぶと、落ち着いた色合いの花が届きます。" },
               ].map((item, i) => (
                 <div key={i} className="bg-[#FFF8F0] rounded-md p-5 border border-[#F0E0D0] flex items-start gap-4">
@@ -264,7 +264,7 @@ export default function DanseiGuidePage() {
               男性にも花のある暮らしをおすすめします
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4 max-w-2xl mx-auto text-left">
-              花のサブスクは、男性にもおすすめできるサービスです。部屋の雰囲気が良くなるだけでなく、リラックス効果や季節感を得られるメリットがあります。「花屋に入りにくい」「何を選べばよいかわからない」という悩みも、サブスクで解消できます。
+              花のサブスクは、男性にもおすすめできるサービスです。部屋の雰囲気が変わり、季節の花を楽しめるメリットがあります。「花屋に入りにくい」「何を選べばよいかわからない」という悩みも、サブスクで解消できます。
             </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8 max-w-2xl mx-auto text-left">
               まずは<strong>medelu</strong>の748円プランから始めるか、色を選べる<strong>HitoHana</strong>で好みの花をお試しください。花1本でも、部屋の印象は大きく変わります。
