@@ -168,7 +168,7 @@ const p: ServiceProfile = {
     { href: "/regions/yokohama/", label: "横浜で利用できる花のサブスク" },
     { href: "/guides/nagamochi/", label: "切り花を長持ちさせる方法" },
     { href: "/services/pureflower/", label: "ピュアフラワー（スタッフが届ける定期便）" },
-    { href: "/services/hibiya-kadan/", label: "日比谷花壇オンラインショップ（花を贈る通販）の配送料・お届け日数" },
+    { href: "/services/hibiya-kadan/", label: "日比谷花壇の口コミ・評判（花を贈る通販）と配送料・お届け日数" },
   ],
 };
 

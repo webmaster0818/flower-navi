@@ -244,6 +244,7 @@ export default function OsonaePage() {
               <li><Link href="/guides/ohigan/" className="text-[#2F5B43] underline">お彼岸の花・2026年の日程と手配時期</Link></li>
               <li><Link href="/compare/ryokin/" className="text-[#2F5B43] underline">花のサブスク料金を総額で比較</Link></li>
               <li><Link href="/services/hanaprime/" className="text-[#2F5B43] underline">ハナプライムの口コミ・評判とお供え花コースの料金</Link></li>
+              <li><Link href="/services/hibiya-kadan/" className="text-[#2F5B43] underline">日比谷花壇の口コミ・評判と通販の配送料・お届け日数</Link></li>
             </ul>
           </div>
         </section>

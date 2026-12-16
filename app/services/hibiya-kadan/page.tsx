@@ -10,8 +10,13 @@ import PageHero from "@/app/components/PageHero";
 //   特定商取引法に基づく表示 /ext/asct.html（販売業者・所在地・支払い方法）
 //   お知らせ info_id=635（年末年始のお届け不可期間）・info_id=634（コールセンター休業）
 // 配送不可地域は guide と faq で一部の記載が異なる（guide：西之表市・熊毛郡あり／faq：壱岐市あり）。両方を載せる。
-// ASP の案件説明は使っていない。★・口コミ・aggregateRating は載せない。
+// ASP の案件説明は使っていない。★・aggregateRating は載せない。
+// 2026-12-16 口コミ・評判の節を追加：公式の商品ページのレビュー欄（トップページ掲載の51商品で0件）と、胡蝶蘭の比較サイト2つの要約。
+// みん評・楽天市場のレビューは規約などの都合で使わない。
 const V = "2026年12月15日";
+const V2 = "2026年12月16日";
+const REV1 = "https://kochorangift.tokyo/hibiyakadan/";
+const REV2 = "https://xs475206.xsrv.jp/hibiyakadan-review/";
 const TOP = "https://www.hibiyakadan.com/";
 const GUIDE = "https://www.hibiyakadan.com/ext/guide.html";
 const FAQ = "https://www.hibiyakadan.com/ext/faq.html";
@@ -32,6 +37,9 @@ const a = "text-[#2F5B43] underline";
 const ext = { target: "_blank", rel: "noopener noreferrer nofollow" } as const;
 
 const faq = [
+  { q: "日比谷花壇の通販の口コミ・評判は良いですか？悪いですか？", a: "良い声と気になる声の両方があります。口コミを紹介している2つのサイトでは、老舗の安心感、花の状態の良さ、丁寧な梱包が良い声でした。気になる声は、写真との違い、花の折れや傷み、値段の高さです（2026年12月16日確認）。公式の商品ページのレビュー欄は、トップページに載っていた51商品すべてで0件でした。" },
+  { q: "届いた花が写真と違うことはありますか？", a: "あります。公式の商品ページには、商品の色・形態は多少写真と異なる場合があり、お花の開花状況には個体差があると書かれています（2026年12月16日確認）。口コミでも、つぼみが多かった、花の数が少なく見えたという声が紹介されています。" },
+  { q: "届いた花が折れていたり傷んでいたりしたら、交換できますか？", a: "お届けの際に商品の劣化や破損があった場合は、同等の商品を再度届けると案内されています。お問い合わせフォームか電話（0120-15-4487、9:30〜17:30）で、注文番号を伝えて連絡します。注文した側の都合による返品・交換は、原則として受け付けていません（特定商取引法に基づく表示・2026年12月16日確認）。" },
   { q: "日比谷花壇の通販の配送料はいくらですか？", a: "宅配便は本州・四国・九州が1,210円（税込）、北海道が1,540円（税込）、沖縄が2,750円（税込）です。手渡しでのお届けは全国1,210円（税込）です。大型商品は、どちらも550円（税込）が加わります。配送料は商品1点ごとにかかり、同じお届け先でも点数分が必要です（安心お買い物ガイド・2026年12月15日確認）。" },
   { q: "注文してから何日で届きますか？", a: "生花（アレンジメント・花束）とプリザーブドフラワーは3日後以降、鉢物は5日後以降のお届けです。11時までのご注文で翌日に届けるクイック配送の商品もあります。母の日やクリスマスなどのイベント商品は、決められた期間内のお届けになります（安心お買い物ガイド・2026年12月15日確認）。" },
   { q: "お届けの時間帯は指定できますか？", a: "午前中・午後（14〜18時）・夜間（18〜21時）から指定できます。一部の商品は対象外で、状況によって希望の時間帯に届かない場合があると案内されています（よくあるご質問・2026年12月15日確認）。" },
@@ -50,16 +58,16 @@ const ld = [
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "ホーム", item: "https://ohana-delivery.com" },
-      { "@type": "ListItem", position: 2, name: "日比谷花壇オンラインショップの配送料・お届け日数・支払い方法", item: URL },
+      { "@type": "ListItem", position: 2, name: "日比谷花壇の口コミ・評判と配送料・お届け日数", item: URL },
     ],
   },
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "日比谷花壇オンラインショップの配送料・お届け日数・支払い方法",
-    description: "日比谷花壇のフラワーギフト通販の配送料・お届け日数・届けられない地域・支払い方法を、公式サイトで確認してまとめました。",
+    headline: "日比谷花壇の口コミ・評判｜通販の良い声・気になる声と配送料・お届け日数",
+    description: "日比谷花壇のフラワーギフト通販の口コミ・評判の傾向と、配送料・お届け日数・届けられない地域・支払い方法をまとめました。",
     datePublished: "2026-12-15T00:00:00+09:00",
-    dateModified: "2026-12-15T00:00:00+09:00",
+    dateModified: "2026-12-16T00:00:00+09:00",
     author: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com/about/" },
     publisher: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": URL },
@@ -102,13 +110,13 @@ export default function HibiyaKadanPage() {
 
           <PageHero path="/services/hibiya-kadan/">
             <div className="max-w-5xl mx-auto px-4 text-center">
-              <p className="text-sm text-[#2F5B43] font-medium mb-3 tracking-wide">花を贈る通販｜2026年12月15日公開</p>
+              <p className="text-sm text-[#2F5B43] font-medium mb-3 tracking-wide">花を贈る通販｜2026年12月16日更新</p>
               <h1 className="text-2xl md:text-4xl font-bold text-[#1F2420] mb-4 leading-tight">
-                日比谷花壇オンラインショップ<br className="hidden md:block" />
-                配送料・お届け日数・支払い方法のまとめ
+                日比谷花壇の口コミ・評判<br className="hidden md:block" />
+                通販の良い声・気になる声と配送料・お届け日数
               </h1>
               <p className="text-sm md:text-base text-[#4A4F49] mb-6 max-w-2xl mx-auto leading-relaxed">
-                日比谷花壇のオンラインショップ（hibiyakadan.com）は、花束やアレンジメント、プリザーブドフラワー、鉢物などを相手に届けられるフラワーギフトの通販です。運営する株式会社日比谷花壇は1872年（明治5年）の創業で、全国の主要駅や百貨店、ホテルなどに約100店舗を展開しています（公式のご利用ガイド）。贈る前に知っておきたい配送料やお届けまでの日数、届けられない地域と時期を、{V}に公式サイトで確認してまとめました。
+                日比谷花壇の通販の口コミには、老舗の安心感や花の状態を評価する声と、写真との違いや花の傷みを指摘する声の両方があります（{V2}確認）。オンラインショップ（hibiyakadan.com）は、花束やアレンジメント、プリザーブドフラワー、鉢物などを相手に届けられるフラワーギフトの通販です。運営する株式会社日比谷花壇は1872年（明治5年）の創業で、全国の主要駅や百貨店、ホテルなどに約100店舗を展開しています（公式のご利用ガイド）。口コミの傾向に続けて、配送料やお届けまでの日数、届けられない地域と時期を、{V}に公式サイトで確認した内容でまとめました。
               </p>
               <div className="flex flex-wrap justify-center gap-4 md:gap-6 mb-6">
                 {[
@@ -132,9 +140,10 @@ export default function HibiyaKadanPage() {
           <section className="bg-white py-8 border-b border-[#DEDAD2]">
             <div className="max-w-3xl mx-auto px-4">
               <div className="rounded-md border-2 border-[#2F5B43] bg-[#F3F6F2] p-5 md:p-6">
-                <p className="text-xs text-[#2F5B43] font-bold mb-1">最終更新：{V}（配送料・条件は同日に公式サイトで確認）</p>
+                <p className="text-xs text-[#2F5B43] font-bold mb-1">最終更新：{V2}（配送料・条件は{V}に公式サイトで確認）</p>
                 <h2 className="text-lg md:text-xl font-bold text-[#1F2420] mb-3">日比谷花壇の通販で、注文前に確かめておきたいこと</h2>
                 <ul className="text-sm md:text-base text-[#444] leading-relaxed space-y-2">
+                  <li>・口コミでは、<strong>届いた花が写真と違った</strong>という声があります。公式の商品ページにも、色・形態は多少写真と異なる場合があると書かれています。</li>
                   <li>・配送料は<strong>商品1点ごと</strong>にかかります。宅配便は本州・四国・九州で1,210円（税込）、手渡しは全国1,210円（税込）です。</li>
                   <li>・生花は<strong>3日後以降</strong>、鉢物は5日後以降のお届けです。急ぐときは、11時までの注文で翌日に届く<strong>クイック配送</strong>の商品から選びます。</li>
                   <li>・<strong>2026年12月30日〜2027年1月8日はお届けができません</strong>（公式のお知らせ）。</li>
@@ -143,6 +152,91 @@ export default function HibiyaKadanPage() {
                 </ul>
               </div>
               <div className="mt-6"><PrBox /></div>
+            </div>
+          </section>
+
+          <section id="reviews" className="py-12 md:py-16 bg-[#F6F4EF]">
+            <div className="max-w-3xl mx-auto px-4">
+              <h2 className={h2}>日比谷花壇の口コミ・評判（{V2}確認）</h2>
+              <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-6">
+                通販の口コミを、掲載元ごとに整理しました。紹介サイトの口コミは掲載した側が選んだもので、胡蝶蘭についての声が中心です。利用者全体の評価を示すものではありません。
+              </p>
+              <div className="overflow-x-auto mb-8">
+                <table className="w-full text-sm border-collapse bg-white">
+                  <thead>
+                    <tr className="bg-[#2F5B43] text-white">
+                      <th className="px-4 py-3 font-medium text-left">掲載元</th>
+                      <th className="px-4 py-3 font-medium text-left">件数・点数</th>
+                      <th className="px-4 py-3 font-medium text-left">口コミの出どころ</th>
+                    </tr>
+                  </thead>
+                  <tbody className="text-[#4A4F49] align-top">
+                    <tr className="border-b border-[#DEDAD2]">
+                      <td className="px-4 py-3"><a href={TOP} {...ext} className={a}>公式オンラインショップ</a>の「購入者レビュー」</td>
+                      <td className="px-4 py-3">0件（トップページに載っていた51商品を確認）</td>
+                      <td className="px-4 py-3">会員が商品ページに投稿する欄</td>
+                    </tr>
+                    <tr className="border-b border-[#DEDAD2]">
+                      <td className="px-4 py-3"><a href={REV1} {...ext} className={a}>胡蝶蘭の通販おすすめランキング！</a>（2025年12月4日）</td>
+                      <td className="px-4 py-3">良い口コミ4件・悪い口コミ4件。利用者の点数はなし（サイト運営者の評価は2.5）</td>
+                      <td className="px-4 py-3">「購入者レビュー」とあり、投稿元の記載なし</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-3"><a href={REV2} {...ext} className={a}>母の日胡蝶蘭おすすめ5サイトを比較！</a>（2023年9月24日更新・広告あり）</td>
+                      <td className="px-4 py-3">良い口コミ9件・中立〜悪い口コミ3件。点数はなし</td>
+                      <td className="px-4 py-3">X（旧Twitter）3件、Instagram 3件、ほかは投稿元の記載なし。店舗やハナノヒの声も含む</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div className="grid md:grid-cols-2 gap-4 mb-8">
+                <div className="bg-white rounded-md p-5 border border-[#DEDAD2]">
+                  <h3 className="text-base font-bold text-[#1F2420] mb-3">良い口コミの傾向</h3>
+                  <ul className="text-sm text-[#4A4F49] leading-relaxed space-y-2">
+                    <li>・有名な老舗なので安心して注文できた（<a href={REV1} {...ext} className={a}>胡蝶蘭の通販おすすめランキング！</a>が、良い口コミで最も多かったと紹介）</li>
+                    <li>・花びらが厚く、元気な胡蝶蘭が届いた（同上）</li>
+                    <li>・母の日に贈って喜ばれ、また利用した（同上）</li>
+                    <li>・希望した日に届き、梱包も丁寧だった（<a href={REV2} {...ext} className={a}>母の日胡蝶蘭おすすめ5サイトを比較！</a>）</li>
+                  </ul>
+                </div>
+                <div className="bg-white rounded-md p-5 border border-[#DEDAD2]">
+                  <h3 className="text-base font-bold text-[#1F2420] mb-3">気になる口コミの傾向</h3>
+                  <ul className="text-sm text-[#4A4F49] leading-relaxed space-y-2">
+                    <li>・画像より花の数が少なく、寂しい印象だった（<a href={REV1} {...ext} className={a}>胡蝶蘭の通販おすすめランキング！</a>）</li>
+                    <li>・母の日に届いた花は、つぼみがとても多かった（同上）</li>
+                    <li>・値段のわりに小ぶりで、ほかの店の花より見劣りした（同上）</li>
+                    <li>・花が折れていた、枯れかけた花が混ざっていた（<a href={REV2} {...ext} className={a}>母の日胡蝶蘭おすすめ5サイトを比較！</a>）</li>
+                    <li>・箱に送り状が直接貼られていて、贈り物には向かないと感じた（同上）</li>
+                  </ul>
+                </div>
+              </div>
+              <h3 className="text-base font-bold text-[#1F2420] mb-3">気になる口コミと、公式サイトの記載</h3>
+              <div className="overflow-x-auto mb-4">
+                <table className="w-full text-sm border-collapse bg-white">
+                  <thead>
+                    <tr className="bg-[#2F5B43] text-white">
+                      <th className="px-4 py-3 font-medium text-left">気になる点</th>
+                      <th className="px-4 py-3 font-medium text-left">公式サイトの記載</th>
+                      <th className="px-4 py-3 font-medium text-left">注文前にできること</th>
+                    </tr>
+                  </thead>
+                  <tbody className="text-[#4A4F49] align-top">
+                    {[
+                      ["写真との違い・つぼみの多さ", "商品の色・形態は多少写真と異なる場合があり、開花状況には個体差がある（商品ページ）", "商品ページの高さ・幅と、公式のサイズイメージ表で大きさを確かめる"],
+                      ["花の折れ・傷み", "劣化や破損があれば、同等の商品を再度届ける（特定商取引法に基づく表示）", "贈る相手に、傷みがあれば知らせてもらうよう伝えておく"],
+                      ["箱や包装の見た目", "セロファンラッピングや贈答用の包装はしていない（よくあるご質問）", "見た目を重視するなら、手渡しのアイコンがある商品も候補にする"],
+                      ["値段の高さ", "配送料は商品1点ごとに必要。宅配便は本州・四国・九州で1,210円（税込）", "商品代に配送料を足した総額で、ほかの店と比べる"],
+                    ].map((r, i) => (
+                      <tr key={r[0]} className={`border-b border-[#DEDAD2] ${i % 2 === 1 ? "bg-[#F6F4EF]" : ""}`}>
+                        <td className="px-4 py-3 font-bold text-[#1F2420]">{r[0]}</td>
+                        <td className="px-4 py-3">{r[1]}</td>
+                        <td className="px-4 py-3">{r[2]}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-[#6B6F68]">口コミは要約で、原文の転載ではありません。紹介サイトに載っている日比谷花壇の送料や店舗数は、いまの公式サイトの記載と違うため使っていません。みん評と楽天市場のレビューは、件数と点数を確認していないため掲載していません。公式の記載は{V2}に確認しました。</p>
             </div>
           </section>
 

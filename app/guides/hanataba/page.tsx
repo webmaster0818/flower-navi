@@ -71,7 +71,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>しおれた花の戻し方は<Link href="/guides/fukkatsu/" className={a}>しおれた切り花を復活させる方法</Link>と<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、花瓶の素材や大きさは<Link href="/guides/kabin/" className={a}>花瓶の選び方</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>をご覧ください。</>}
+      related={<>しおれた花の戻し方は<Link href="/guides/fukkatsu/" className={a}>しおれた切り花を復活させる方法</Link>と<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、花瓶の素材や大きさは<Link href="/guides/kabin/" className={a}>花瓶の選び方</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>をご覧ください。花束を贈る側の方は<Link href="/services/hibiya-kadan/" className={a}>日比谷花壇の口コミ・評判と配送料</Link>もあわせてご確認ください。</>}
       headline="花束をもらったら最初にすること｜長持ちさせる手順・花瓶の大きさ・冷蔵庫での保管【2026年】"
       description="花束をもらったら、包装と保水剤を外し、茎を切り直して花瓶に移します。生花を冷蔵庫に入れてよいかを、農研機構と福岡県の試験の温度と日数で確認しました。花束に合う花瓶の高さ、大きな花束の分け方、水替えの頻度も、日比谷花壇などの公式ページをもとにまとめています。"
     />

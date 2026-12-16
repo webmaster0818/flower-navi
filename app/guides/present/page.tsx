@@ -669,6 +669,7 @@ export default function PresentGuidePage() {
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8 max-w-2xl mx-auto text-left">
               贈る場面や贈り先の生活スタイルに合わせて、サービスをお選びください。
               ギフト対応の詳細は、ご利用前に、公式サイトにて最新情報をご確認ください。
+              定期便ではなく花束やアレンジメントを1回だけ贈りたい方は、<a href="/services/hibiya-kadan/" className="text-[#2F5B43] underline">日比谷花壇の口コミ・評判と配送料</a>もご覧ください。
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a
