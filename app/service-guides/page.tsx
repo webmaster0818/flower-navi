@@ -7,8 +7,8 @@ import { serviceGuides } from "@/data/serviceGuides";
 const SITE_URL = "https://ohana-delivery.com";
 
 export const metadata: Metadata = {
-  title: "サービス別の解約方法ガイド｜花のサブスク8サービスの解約手順と締切｜flowerデリ",
-  description: "bloomee・medelu・AND PLANTS・LIFFT・HitoHana・タスハナ・ハナメク・日本総合園芸の8サービスの解約方法を解説します。口コミ・評判は、各サービスの詳細ページに出典を明記してまとめています。",
+  title: "サービス別の解約方法ガイド｜花のサブスク7サービスを1社ずつ解説｜flowerデリ",
+  description: "bloomee・AND PLANTS・LIFFT・HitoHana・タスハナ・ハナメク・日本総合園芸の7サービスの解約方法を、1社ずつ別のページで解説します。口コミ・評判は、各サービスの詳細ページに出典を明記してまとめています。",
   alternates: { canonical: "/service-guides/" },
 };
 
@@ -59,6 +59,9 @@ export default function ServiceGuidesIndexPage() {
             <p className="text-base text-[#4A4F49] leading-relaxed">
               サービスごとの解約方法をまとめています。申し込み前の最終確認にご活用ください。
               各サービスの口コミ・評判は、料金や解約条件とあわせてサービス詳細ページにまとめています。
+              締切や違約金を複数のサービスで比べたい方と、medeluの解約方法を知りたい方は、
+              <Link href="/guides/kaiyaku/" className="text-[#2F5B43] underline mx-1">花のサブスクの解約方法（5社の比較表）</Link>
+              をご覧ください。
             </p>
           </PageHero>
 

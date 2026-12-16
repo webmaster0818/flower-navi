@@ -14,6 +14,11 @@ function renderBold(text: string) {
   );
 }
 
+/** 表のセル。[文字](/path/) だけを内部リンクにする */
+function renderCell(text: string) {
+  const m = text.match(/^\[([^\]]+)\]\((\/[^)]*)\)$/);
+  return m ? <Link href={m[2]} className="text-[#2F5B43] underline">{m[1]}</Link> : text;
+}
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -107,6 +112,30 @@ export default async function KnowGuidePage({ params }: Props) {
                     {s.heading}
                   </h2>
                   <p className="text-sm text-[#4A4F49] leading-relaxed whitespace-pre-line">{renderBold(s.body)}</p>
+                  {s.table && (
+                    <div className="overflow-x-auto mt-4">
+                      <table className="w-full text-sm border-collapse" style={{ minWidth: "480px" }}>
+                        <thead>
+                          <tr className="bg-[#2F5B43] text-white">
+                            {s.table.headers.map((h) => <th key={h} className="px-3 py-2 text-left font-medium">{h}</th>)}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {s.table.rows.map((r, ri) => (
+                            <tr key={ri} className="border-t border-[#DEDAD2]">
+                              {r.map((c, ci) => <td key={ci} className={`px-3 py-2 text-[#4A4F49] ${ci === 0 ? "font-medium whitespace-nowrap" : ""}`}>{renderCell(c)}</td>)}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+                  {s.note && <p className="text-xs text-[#6B6F6A] leading-relaxed mt-3">※ {s.note}</p>}
+                  {s.sources && s.sources.map((src) => (
+                    <p key={src.href} className="text-xs text-[#6B6F6A] mt-2">
+                      出典：<a href={src.href} target="_blank" rel="noopener noreferrer" className="text-[#2F5B43] underline">{src.label}</a>（2026年12月16日確認）
+                    </p>
+                  ))}
                 </div>
               ))}
             </div>

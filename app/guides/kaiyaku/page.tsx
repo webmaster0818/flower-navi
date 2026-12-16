@@ -207,7 +207,7 @@ export default function KaiyakuGuidePage() {
               花のサブスク解約ガイド
             </p>
             <h1 className="text-2xl md:text-4xl font-bold text-[#1F2420] mb-4 leading-tight">
-              花サブスクの解約方法｜<br className="hidden md:block" />
+              花のサブスクの解約方法｜<br className="hidden md:block" />
               各社の解約手順と注意点を解説
             </h1>
             <p className="text-sm md:text-base text-[#4A4F49] mb-8 max-w-2xl mx-auto leading-relaxed">
@@ -321,14 +321,23 @@ export default function KaiyakuGuidePage() {
               解約条件の比較表（5サービス一覧）
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8">
-              主要5サービスの解約条件を一覧にしています。最低受取回数・解約方法・違約金・休止機能の有無をご確認いただけます。
+              主要5サービスの解約条件を一覧にしています。解約の締切・最低受取回数・解約方法・違約金・休止機能の有無をご確認いただけます。
+              1サービスの解約だけを詳しく確認したい方は、
+              <a href="/service-guides/bloomee-kaiyaku/" className="text-[#2F5B43] underline mx-1">bloomee（ブルーミー）の解約方法</a>、
+              <a href="/service-guides/and-plants-kaiyaku/" className="text-[#2F5B43] underline mx-1">AND PLANTSの解約方法</a>、
+              <a href="/service-guides/hanameku-kaiyaku/" className="text-[#2F5B43] underline mx-1">hanamekuの解約方法</a>、
+              <a href="/service-guides/nihon-sogo-engei-kaiyaku/" className="text-[#2F5B43] underline mx-1">日本総合園芸の解約方法</a>
+              をご覧ください。LIFFT・HitoHana・タスハナの解約は
+              <a href="/service-guides/" className="text-[#2F5B43] underline mx-1">サービス別の解約方法ガイド</a>
+              に掲載しています。
             </p>
 
             <div className="overflow-x-auto -mx-4 px-4">
-              <table className="w-full text-sm border-collapse bg-white rounded-md overflow-hidden" style={{ minWidth: "700px" }}>
+              <table className="w-full text-sm border-collapse bg-white rounded-md overflow-hidden" style={{ minWidth: "860px" }}>
                 <thead>
                   <tr className="bg-[#2F5B43] text-white">
                     <th className="px-4 py-3 text-left font-medium">サービス名</th>
+                    <th className="px-4 py-3 text-left font-medium">解約の締切</th>
                     <th className="px-4 py-3 text-center font-medium">最低受取回数</th>
                     <th className="px-4 py-3 text-center font-medium">解約方法</th>
                     <th className="px-4 py-3 text-center font-medium">違約金</th>
@@ -345,6 +354,7 @@ export default function KaiyakuGuidePage() {
                         </a>
                         <p className="text-xs text-[#6B6F6A]">{item.nameJa}</p>
                       </td>
+                      <td className="px-4 py-4 text-xs text-[#4A4F49]" style={{ minWidth: "180px" }}>{item.deadline}</td>
                       <td className="px-4 py-4 text-center">
                         {item.minOrders === "なし" ? (
                           <span className="text-[#2F5B43] font-medium">なし</span>

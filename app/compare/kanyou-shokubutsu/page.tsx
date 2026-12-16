@@ -1,6 +1,14 @@
 import PageHero from "@/app/components/PageHero";
 import Header from "@/app/components/Header";
 
+/* ─── リースとレンタルの違い（リース事業協会・GOOD GREEN 公式 2026-12-16 確認） ─── */
+const leaseRentalRows: string[][] = [
+  ["中途解約", "期間中の解約はできない。解約する場合は残リース料または相当額の違約金を支払う", "借りる側に解約権があるのが一般的。期間の長い契約では解約できない期間を定める場合がある", "1鉢単位のプランは最短利用期間なし。定額セットは年間契約で、途中解約は配送撤去費用22,000円（税込）"],
+  ["契約期間", "比較的長期", "比較的短期で時間・日単位が多いが、数か月や1年を超える契約もある", "1鉢単位は期間の定めなし、定額セットは1年"],
+  ["借りるもの", "利用者が指定し、新たに取得した物件", "貸す側がもともと持つ特定の商品", "貸す側の観葉植物（1鉢990円〜・税込）"],
+  ["修繕・手入れ", "利用者が修繕義務を負い、保守契約は別に結ぶ", "契約の内容によって異なる", "枯れた場合は無制限に無料交換。訪問の水やりはプランによる"],
+];
+
 /* ─── FAQ Data ─── */
 const faqItems = [
   {
@@ -14,6 +22,10 @@ const faqItems = [
   {
     q: "会社で季節ごとに観葉植物を入れ替えてもらうには、見積もりで何を伝えればよいですか？",
     a: "「入れ替えの頻度」「季節に合った植物を使うか」「枯れたときの交換の扱い」「巡回の回数と作業内容」「鉢のサイズと設置場所ごとの鉢数」「水道料金などの負担区分」を依頼文に書いてください。公的な契約の例では、那覇市役所本庁舎の観葉植物等賃貸借仕様書（令和8年度）が、3か月に1回・季節に合った植物への取り替え、枯れた場合は時期にかかわらず貸す側の責任で交換、月2回以上の巡回、水道料金は借りる側の負担と定めています（2026年10月21日確認）。公開プランで3か月に1回の交換を定めているのはGOOD GREENです（2026年10月19日公式確認）。",
+  },
+  {
+    q: "観葉植物のリースとレンタルは何が違いますか？",
+    a: "観葉植物を月額で借りるサービスは、リース・レンタル・サブスクのどの名前でも呼ばれるため、契約の条件で比べる必要があります。一般に、設備などのファイナンス・リースは期間中の解約ができず、解約する場合は残りのリース料などを支払います。レンタルは借りる側に解約権があるのが一般的です（リース事業協会、2026年12月16日確認）。観葉植物のレンタルの例では、GOOD GREENの1鉢単位のプランは最短利用期間がなく、定額セットの途中解約は配送撤去費用22,000円（税込）がかかります（2026年12月16日公式確認）。",
   },
   {
     q: "月額制の観葉植物サブスクは、購入と比べてどちらがお得ですか？",
@@ -106,19 +118,19 @@ export default function KanyouShokubutsuPage() {
           <div className="max-w-5xl mx-auto px-4 text-center">
             <p className="text-sm text-[#2F5B43] font-medium mb-3 tracking-wide">観葉植物サブスク・レンタルの比較</p>
             <h1 className="text-2xl md:text-4xl font-bold text-[#1F2420] mb-4 leading-tight">
-              観葉植物のサブスク・レンタル比較【2026年】<br className="hidden md:block" />
+              観葉植物のリース・レンタル・サブスク比較【2026年】<br className="hidden md:block" />
               季節の入れ替え・メンテナンス込みで選ぶ
             </h1>
             <p className="text-sm md:text-base text-[#4A4F49] mb-6 max-w-2xl mx-auto leading-relaxed">
               当サイトでは、<strong>観葉植物を「買って育てる」か「借りて任せる」かを判断するための情報</strong>をまとめています。
-              植物の入れ替え頻度・訪問メンテナンスの回数・月額・契約条件を各社の公式サイトで確認し、確認日を付けて比較しています（最終更新：2026年12月5日）。
+              植物の入れ替え頻度・訪問メンテナンスの回数・月額・契約条件を各社の公式サイトで確認し、確認日を付けて比較しています（最終更新：2026年12月16日）。
             </p>
             <p className="text-xs md:text-sm text-[#4A4F49] max-w-2xl mx-auto leading-relaxed">
               置き場所・日当たり・水やりなど<strong>育て方</strong>を知りたい方は
               <a href="/guides/kanyou-shokubutsu/" className="text-[#2F5B43] font-medium underline mx-1">観葉植物の育て方・置き場所ガイド</a>
               、<strong>料金の決まり方・予算の立て方</strong>を知りたい方は
               <a href="/guides/kanyou-shokubutsu-ryokin/" className="text-[#2F5B43] font-medium underline mx-1">観葉植物の料金の考え方</a>
-              をご覧ください。
+              をご覧ください。リースとレンタルの違いは<a href="#lease-rental" className="text-[#2F5B43] font-medium underline mx-1">こちらの表</a>で確認できます。
             </p>
           </div>
         </PageHero>
@@ -339,6 +351,50 @@ export default function KanyouShokubutsuPage() {
             </div>
             <p className="text-xs text-[#6B6F6A] leading-relaxed mt-3">
               出典：<a href="https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/011/330/r8kanyousyokubutsu_shiyousyo.pdf" target="_blank" rel="noopener noreferrer nofollow" className="underline">那覇市役所本庁舎観葉植物等賃貸借仕様書</a>（2026年10月21日確認）。自治体の契約条件の一例であり、民間の各社のプランの内容を示すものではありません。公開プランでは、GOOD GREENが3か月に1回の交換（上の比較表）を定めています。
+            </p>
+          </div>
+        </section>
+
+        {/* ─── リースとレンタルの違い ─── */}
+        <section id="lease-rental" className="py-12 md:py-16 bg-white scroll-mt-20">
+          <div className="max-w-3xl mx-auto px-4">
+            <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
+              観葉植物のリースとレンタルの違い
+            </h2>
+            <p className="text-sm text-[#4A4F49] leading-relaxed mb-4">
+              <strong>観葉植物を月額で借りるサービスは「リース」「レンタル」「サブスク」のいずれの名前でも呼ばれます。確認が必要なのは名前ではなく、中途解約の条件と、交換・手入れが料金に含まれるかどうかです。</strong>
+              設備などのファイナンス・リースは、原則として期間中に解約できず、解約する場合は残りのリース料などを支払う契約です。
+              一方、本ページで比較しているGOOD GREENとHitoHana Rental Greenは、どちらもレンタルとして案内されています。
+            </p>
+            <div className="overflow-x-auto -mx-4 px-4 mb-4">
+              <table className="w-full text-sm border-collapse bg-white" style={{ minWidth: "680px" }}>
+                <thead>
+                  <tr className="bg-[#2F5B43] text-white">
+                    <th className="px-3 py-2 text-left font-medium">比較する項目</th>
+                    <th className="px-3 py-2 text-left font-medium">ファイナンス・リース（一般）</th>
+                    <th className="px-3 py-2 text-left font-medium">レンタル（一般）</th>
+                    <th className="px-3 py-2 text-left font-medium">観葉植物レンタルの例（GOOD GREEN）</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {leaseRentalRows.map((r) => (
+                    <tr key={r[0]} className="border-t border-[#DEDAD2] align-top">
+                      {r.map((c, i) => (
+                        <td key={i} className={`px-3 py-2 text-[#4A4F49] ${i === 0 ? "font-bold" : ""}`}>{c}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-[#6B6F6A] leading-relaxed mb-4">
+              出典（2026年12月16日確認）：
+              <a href="https://www.leasing.or.jp/information/finance.html" target="_blank" rel="noopener noreferrer" className="text-[#2F5B43] underline mx-1">リース事業協会「リース契約の特徴」</a>、
+              <a href="https://goodgreen.jp/price/" target="_blank" rel="noopener noreferrer" className="text-[#2F5B43] underline mx-1">GOOD GREEN 観葉植物レンタル料金</a>。
+              一般の列は設備や動産の契約についての説明で、観葉植物のサービスの条件は各社の契約書で異なります。
+            </p>
+            <p className="text-sm text-[#4A4F49] leading-relaxed">
+              「観葉植物リース」の名前で見積もりを取る場合は、①最低契約期間と中途解約の費用、②枯れたときの交換が無料か、③水やりや剪定の訪問回数、④搬入・撤去の費用の4点を書面で確認すると、レンタルやサブスクの料金と同じ条件で比べられます。
             </p>
           </div>
         </section>
