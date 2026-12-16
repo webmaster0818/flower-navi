@@ -63,7 +63,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>秋に出回る花の手入れは<Link href="/guides/dahlia/" className={a}>ダリアの切り花の手入れ</Link>と<Link href="/guides/kiku/" className={a}>菊（マム）の切り花の手入れ</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
+      related={<>同じヒユ科の花は<Link href="/guides/sennichikou/" className={a}>千日紅（センニチコウ）の切り花の手入れ</Link>、秋に出回る花の手入れは<Link href="/guides/dahlia/" className={a}>ダリアの切り花の手入れ</Link>と<Link href="/guides/kiku/" className={a}>菊（マム）の切り花の手入れ</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
       headline="ケイトウの切り花の手入れ｜葉を取る理由・水の量・黒い粒の正体を公式で確認"
       description="ケイトウ（鶏頭）の切り花の手入れを、FLOWERの公式ページと農研機構の資料で2026年12月5日に確認しました。葉を間引く理由、水揚げ後の水の量、落ちてくる黒い粒、系統ごとの水揚げの違い、日持ちの目安をまとめています。"
     />

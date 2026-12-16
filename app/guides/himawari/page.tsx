@@ -66,7 +66,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>長い花穂の花は<Link href="/guides/gladiolus/" className={a}>グラジオラスの切り花の手入れ</Link>、ほかの花の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、同じく茎に産毛のある花は<Link href="/guides/gerbera/" className={a}>ガーベラの切り花の手入れ</Link>、花瓶の選び方は<Link href="/guides/kabin/" className={a}>花瓶の選び方</Link>、深水の手順は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/aoyama-flower-market/" className={a}>青山フラワーマーケットの定期便</Link>と<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
+      related={<>花の中心が目立つ花は<Link href="/guides/echinacea/" className={a}>エキナセアの切り花の手入れ</Link>、長い花穂の花は<Link href="/guides/gladiolus/" className={a}>グラジオラスの切り花の手入れ</Link>、ほかの花の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、同じく茎に産毛のある花は<Link href="/guides/gerbera/" className={a}>ガーベラの切り花の手入れ</Link>、花瓶の選び方は<Link href="/guides/kabin/" className={a}>花瓶の選び方</Link>、深水の手順は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/aoyama-flower-market/" className={a}>青山フラワーマーケットの定期便</Link>と<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
       headline="ひまわりを花瓶で長持ちさせる手入れ｜水の量・茎の切り方・うつむく花の戻し方"
       description="ひまわりを花瓶に生けるときの水の量と手入れを、クリザール・青山フラワーマーケット・日比谷花壇・FLOWER・hanamekuの公式ページで2026年12月4日に確認しました。浅い水にする理由、茎の切り方の違い、うつむいた花の水揚げ方法をまとめています。"
     />

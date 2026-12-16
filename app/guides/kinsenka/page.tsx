@@ -60,7 +60,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>同じキク科の花は<Link href="/guides/cosmos/" className={a}>コスモスの切り花の手入れ</Link>・<Link href="/guides/aster/" className={a}>アスター（エゾギク）の切り花の手入れ</Link>と<Link href="/guides/kiku/" className={a}>菊（マム）の切り花の手入れ</Link>、春に出回る花は<Link href="/guides/seasonal-flowers/" className={a}>季節の花カレンダー</Link>、花の種類ごとの日持ちの日数は<Link href="/guides/nagamochi-shurui/" className={a}>長持ちする切り花の種類</Link>をご覧ください。</>}
+      related={<>同じキク科の花は<Link href="/guides/cosmos/" className={a}>コスモスの切り花の手入れ</Link>・<Link href="/guides/aster/" className={a}>アスター（エゾギク）の切り花の手入れ</Link>と<Link href="/guides/kiku/" className={a}>菊（マム）の切り花の手入れ</Link>、名前の似ている夏の花は<Link href="/guides/marigold/" className={a}>マリーゴールドの切り花の手入れ</Link>、春に出回る花は<Link href="/guides/seasonal-flowers/" className={a}>季節の花カレンダー</Link>、花の種類ごとの日持ちの日数は<Link href="/guides/nagamochi-shurui/" className={a}>長持ちする切り花の種類</Link>をご覧ください。</>}
       headline="キンセンカの切り花の手入れ｜日持ちの日数と2番目以降の花を咲かせる方法を公的資料で確認"
       description="キンセンカの切り花の手入れを、農研機構の資料とFLOWERの公式ページで2026年12月15日に確認しました。常温で5日間以上とされる日持ち、延命剤が2番目以降の花の開花に効く理由、日持ちの終わりの見分け方、産地をまとめています。"
     />

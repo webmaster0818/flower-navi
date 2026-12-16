@@ -72,7 +72,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>同じキク科の花は<Link href="/guides/himawari/" className={a}>ひまわりの切り花の手入れ</Link>と<Link href="/guides/aster/" className={a}>アスター（エゾギク）の切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、秋に届く花は<Link href="/guides/seasonal-flowers/" className={a}>季節の花カレンダー</Link>、日持ちの長い花は<Link href="/guides/nagamochi-shurui/" className={a}>長持ちする切り花の種類</Link>をご覧ください。</>}
+      related={<>同じキク科の花は<Link href="/guides/himawari/" className={a}>ひまわりの切り花の手入れ</Link>と<Link href="/guides/aster/" className={a}>アスター（エゾギク）の切り花の手入れ</Link>、<Link href="/guides/zinnia/" className={a}>ジニア（百日草）の切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、秋に届く花は<Link href="/guides/seasonal-flowers/" className={a}>季節の花カレンダー</Link>、日持ちの長い花は<Link href="/guides/nagamochi-shurui/" className={a}>長持ちする切り花の種類</Link>をご覧ください。</>}
       headline="コスモスの切り花の手入れ｜日持ちの日数と延命剤の効果を農研機構の試験で確認"
       description="コスモスの切り花の手入れを、農研機構の試験報告とFLOWERの公式ページで2026年12月15日に確認しました。23℃で約6日、延命剤と同じ成分の液で約9日とされる日持ち、暑い部屋で短くなる日数、水替えと置き場所の目安をまとめています。"
     />

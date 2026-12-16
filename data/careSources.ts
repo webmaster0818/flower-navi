@@ -351,3 +351,23 @@ export const SRC1216B = {
   tokyoOshima: `${TOKYO}/b8d4e38fb3e2b266672c3f929a50130b`,
   tokyoFukyu: "https://www.agri.metro.tokyo.lg.jp/fukyu_info/inf2025tosho.pdf",
 } as const;
+
+// 2026-12-16（20:00の回）に開いて確認した大学の試験報告・普及資料（guides/marigold・zinnia・echinacea・sennichikou で使用）。いずれも英語の公開資料で、日数は米国の試験の値
+const NCSU = "https://cutflowers.ces.ncsu.edu/postharvest-trials-by-year";
+const MSU = "https://extension.msstate.edu/publications";
+export const SRC1216E = {
+  ncsu2002: `${NCSU}/2002-postharvest-trials/`,
+  ncsu2004: `${NCSU}/2004-postharvest-trials/`,
+  ncsu2005: `${NCSU}/2005-postharvest-trials/`,
+  ncsu2006: `${NCSU}/2006-postharvest-trials/`,
+  ncsu2009: `${NCSU}/2009-postharvest-trials/`,
+  ncsu2010: `${NCSU}/2010-postharvest-trials/`,
+  ncsu2011: `${NCSU}/2011-postharvest-trials/`,
+  ncsu2012: `${NCSU}/2012-postharvest-trials/`,
+  ncsuZinnia: "https://hortscans.ces.ncsu.edu/uploads/o/p/optimizi_51cb122429a7c.pdf",
+  msuMarigold: `${MSU}/marigolds-tagetes-erecta-for-the-farmer-florist`,
+  msuZinnia: `${MSU}/zinnias-zinnia-elegans-for-the-farmer-florist`,
+  msuCare: `${MSU}/mississippi-grown-cut-flowers-care-guide`,
+  usuGomphrena: "https://extension.usu.edu/productionhort/research/gomphrena-cut-flower-production-in-utah",
+  isuCare: "https://yardandgarden.extension.iastate.edu/how-to/how-harvest-condition-and-care-cut-flowers",
+} as const;
