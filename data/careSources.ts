@@ -389,3 +389,16 @@ export const SRC1217N = {
   msuCare: `${MSU}/mississippi-grown-cut-flowers-care-guide`,
   isuCare: "https://yardandgarden.extension.iastate.edu/how-to/how-harvest-condition-and-care-cut-flowers",
 } as const;
+
+// 2026-12-17（深夜4時の回）に開いて確認した大学・公的機関の資料（guides/poinsettia・ornithogalum・amaranthus で使用）。いずれも英語の資料で、日数は海外の試験の値
+export const SRC1217D = {
+  usda66: SRC1217N.usda66,
+  osuCare: SRC1217N.osuCare,
+  msuCare: SRC1217N.msuCare,
+  msuPoinsettia: `${MSU}/selecting-and-maintaining-poinsettias`,
+  phtPoinsettia: `${PHT}re1100`,
+  phtOrnithogalum: `${PHT}wv098`,
+  scieloOrnithogalum: "https://www.scielo.br/j/oh/a/WgbfQ5pzksYjhSzkcZPFy9k/?lang=en",
+  ncsu2010: `${NCSU}/2010-postharvest-trials/`,
+  ncsu2012: `${NCSU}/2012-postharvest-trials/`,
+} as const;

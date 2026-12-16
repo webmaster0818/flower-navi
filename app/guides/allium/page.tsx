@@ -76,7 +76,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>球根の花の手入れは<Link href="/guides/iris/" className={a}>アイリスの切り花の手入れ</Link>と<Link href="/guides/tulip/" className={a}>チューリップの切り花の手入れ</Link>、エチレンの影響を受ける花は<Link href="/guides/campanula/" className={a}>カンパニュラの切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花の種類ごとの日持ちの日数は<Link href="/guides/nagamochi-shurui/" className={a}>長持ちする切り花の種類</Link>をご覧ください。</>}
+      related={<>球根の花の手入れは<Link href="/guides/ornithogalum/" className={a}>オーニソガラムの切り花の手入れ</Link>・<Link href="/guides/iris/" className={a}>アイリスの切り花の手入れ</Link>と<Link href="/guides/tulip/" className={a}>チューリップの切り花の手入れ</Link>、エチレンの影響を受ける花は<Link href="/guides/campanula/" className={a}>カンパニュラの切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花の種類ごとの日持ちの日数は<Link href="/guides/nagamochi-shurui/" className={a}>長持ちする切り花の種類</Link>をご覧ください。</>}
       headline="アリウムの切り花の手入れ｜日持ちの日数と茎の黄変・エチレンの注意点を熊本県の試験で確認"
       description="アリウムの切り花の手入れを、熊本県農業研究センターの品種「丹頂」の試験結果で2026年12月15日に確認しました。25℃で小花が半分開くまで約11〜12日という日持ちの目安、日持ちの終わりの見分け方、エチレンの影響、出回る時期をまとめています。"
     />

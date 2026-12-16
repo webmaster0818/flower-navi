@@ -73,6 +73,7 @@ export default function ChristmasOshogatsuPage() {
           <section className="mb-4 bg-white rounded-md border border-[#DEDAD2] p-5">
             <h2 className="text-lg font-bold mb-3">関連ガイド</h2>
             <ul className="space-y-2 text-sm">
+              <li><a href="/guides/poinsettia/" className="text-[#5E7F66] underline">ポインセチアの切り花の手入れ</a></li>
               <li><a href="/guides/present/" className="text-[#5E7F66] underline">花のサブスクをプレゼントに贈る方法</a></li>
               <li><a href="/guides/keirou-no-hi/" className="text-[#5E7F66] underline">敬老の日に贈る花のサブスクおすすめ</a></li>
               <li><a href="/guides/seasonal-flowers/" className="text-[#5E7F66] underline">季節の花で選ぶ花のサブスク</a></li>
