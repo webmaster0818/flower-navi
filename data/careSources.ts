@@ -371,3 +371,21 @@ export const SRC1216E = {
   usuGomphrena: "https://extension.usu.edu/productionhort/research/gomphrena-cut-flower-production-in-utah",
   isuCare: "https://yardandgarden.extension.iastate.edu/how-to/how-harvest-condition-and-care-cut-flowers",
 } as const;
+
+// 2026-12-17（深夜2時の回）に開いて確認した公的機関・大学の資料（guides/agapanthus・astilbe・tuberose・waxflower・amaryllis で使用）。いずれも英語の資料で、日数は海外の試験の値
+const PHT = "https://phtnet.agri.cmu.ac.th/research/view-abstract.asp?research_id=";
+export const SRC1217N = {
+  usda66: "https://www.ars.usda.gov/arsuserfiles/oc/np/commercialstorage/commercialstorage.pdf",
+  osuCare: "https://pods.okstate.edu/fact-sheets/HLA-6426pod.pdf",
+  qldWax: "https://era.dpi.qld.gov.au/id/eprint/9746/1/Responses%20of%20Native%20Australian%20Cut%20Flowers%20to%20Treatment%20with%201-Methylcyclopropene%20and%20Ethylene.pdf",
+  bariAmaryllis: "https://banglajol.info/index.php/BJAR/article/view/28217",
+  phtAmaryllis: `${PHT}mg413`,
+  phtTuberoseSts: `${PHT}md576`,
+  phtTuberoseSugar: `${PHT}mc242`,
+  phtTuberoseLoose: `${PHT}mg242`,
+  phtTuberoseTap: `${PHT}wk618`,
+  ncsu2004: `${NCSU}/2004-postharvest-trials/`,
+  ncsu2012: `${NCSU}/2012-postharvest-trials/`,
+  msuCare: `${MSU}/mississippi-grown-cut-flowers-care-guide`,
+  isuCare: "https://yardandgarden.extension.iastate.edu/how-to/how-harvest-condition-and-care-cut-flowers",
+} as const;

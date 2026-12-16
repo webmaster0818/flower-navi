@@ -70,7 +70,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>服についた花粉の落とし方やスカシユリの水の量は<Link href="/guides/yuri/" className={a}>ユリの切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、大きな花に合う花瓶は<Link href="/guides/kabin/" className={a}>花瓶の選び方</Link>、猫や犬のいる家庭での花選びは<Link href="/know-guides/pet-safe/" className={a}>ペットがいる家庭でも安心な花のサブスク</Link>をご覧ください。</>}
+      related={<>香りを楽しむ花は<Link href="/guides/tuberose/" className={a}>チューベローズの切り花の手入れ</Link>、服についた花粉の落とし方やスカシユリの水の量は<Link href="/guides/yuri/" className={a}>ユリの切り花の手入れ</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、大きな花に合う花瓶は<Link href="/guides/kabin/" className={a}>花瓶の選び方</Link>、猫や犬のいる家庭での花選びは<Link href="/know-guides/pet-safe/" className={a}>ペットがいる家庭でも安心な花のサブスク</Link>をご覧ください。</>}
       headline="カサブランカの切り花の手入れ｜日持ちの目安とつぼみを咲かせる方法を新潟県の試験で確認"
       description="カサブランカの切り花の手入れを、新潟県と農研機構の資料、FLOWERの公式ページで2026年12月16日に確認しました。1週間程度とされる日持ち、延命剤でつぼみが大きく咲く一方で葉の黄化が早まる点、届いた日の水揚げ、花粉と香りの扱いをまとめています。"
     />

@@ -77,7 +77,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>大輪の品種は<Link href="/guides/casablanca/" className={a}>カサブランカの切り花の手入れ</Link>、同じ専用の延命剤を使う花は<Link href="/guides/alstroemeria/" className={a}>アルストロメリアの切り花の手入れ</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花束で受け取った場合は<Link href="/guides/hanataba/" className={a}>花束をもらったら最初にすること</Link>、お供えに使う場合は<Link href="/guides/butsudan/" className={a}>仏壇の花の定期便</Link>をご覧ください。花の定期便の内容は<Link href="/services/pureflower/" className={a}>ピュアフラワー</Link>と<Link href="/services/hanameku/" className={a}>hanameku</Link>をご覧ください。</>}
+      related={<>冬から春の大きな花は<Link href="/guides/amaryllis/" className={a}>アマリリスの切り花の手入れ</Link>、大輪の品種は<Link href="/guides/casablanca/" className={a}>カサブランカの切り花の手入れ</Link>、同じ専用の延命剤を使う花は<Link href="/guides/alstroemeria/" className={a}>アルストロメリアの切り花の手入れ</Link>、花の種類別の水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、花束で受け取った場合は<Link href="/guides/hanataba/" className={a}>花束をもらったら最初にすること</Link>、お供えに使う場合は<Link href="/guides/butsudan/" className={a}>仏壇の花の定期便</Link>をご覧ください。花の定期便の内容は<Link href="/services/pureflower/" className={a}>ピュアフラワー</Link>と<Link href="/services/hanameku/" className={a}>hanameku</Link>をご覧ください。</>}
       headline="ユリの切り花の手入れ｜花粉の取り方・服についた花粉・水の量を公式で確認"
       description="ユリ（百合）の切り花の手入れを、クリザール・日比谷花壇・青山フラワーマーケットなどの公式ページと農研機構の資料で2026年12月4日に確認しました。花粉を取る時期と方法、服に花粉がついたときの落とし方、花瓶の水の量、延命剤の要否をまとめています。"
     />
