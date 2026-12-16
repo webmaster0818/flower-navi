@@ -54,7 +54,6 @@ export default function BloomeeVsHitohanaPage() {
       <Header />
 
       <title>bloomee vs HitoHana 比較【2026年】目的別のおすすめを解説｜flowerデリ</title>
-      <meta name="description" content="bloomee（ブルーミー）とHitoHana（ひとはな）を8項目で比較しています。料金・送料・花の本数・色の選択・回数の条件などの違いと、目的別のおすすめを解説します。" />
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

@@ -63,7 +63,6 @@ export default function KabinGuidePage() {
       <Header />
 
       <title>花のサブスクに合う花瓶・一輪挿しの選び方｜価格・高さを公式で確認した3点</title>
-      <meta name="description" content="花のサブスクで届く花に合う花瓶・一輪挿しの選び方と、価格・高さを公式サイトで確認できた3点をご紹介します。" />
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

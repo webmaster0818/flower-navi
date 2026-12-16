@@ -44,7 +44,6 @@ export default function FurusatoNouzeiGuidePage() {
       <Header />
 
       <title>お花の定期便をふるさと納税で受け取る方法｜花のある暮らしをお得に始める【2026年】｜flowerデリ</title>
-      <meta name="description" content="ふるさと納税で花の定期便を受け取る方法を紹介しています。仕組み・メリット・デメリット・返礼品の探し方を解説し、費用を抑えて花のある暮らしを始める方法をご案内します。" />
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

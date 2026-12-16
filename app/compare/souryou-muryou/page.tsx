@@ -82,7 +82,6 @@ export default function SouryouMuryouPage() {
       <Header />
 
       <title>送料無料のお花の定期便3選｜総額で比較【2026年】｜flowerデリ</title>
-      <meta name="description" content="送料無料の花のサブスク・お花の定期便を比較しています。medelu、AND PLANTS、hanamekuの送料込みの総額を一覧表で比較し、総額が最も安いサービスをご紹介します。" />
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

@@ -44,7 +44,6 @@ export default function MothersDayGuidePage() {
       <Header />
 
       <title>花のサブスクを母の日のプレゼントに｜おすすめギフト3選【2026年】</title>
-      <meta name="description" content="花のサブスクを母の日のギフトとして贈る方法を解説します。当サイトでは、おすすめのサービス3選、予算別の選び方、注意点をご紹介します。毎月花が届くため、お母さんに長く楽しんでいただけます。" />
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

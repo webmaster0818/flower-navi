@@ -45,7 +45,6 @@ export default function MeritDemeritGuidePage() {
       <Header />
 
       <title>花のサブスクのメリット・デメリット7選｜始める前に確認すべき点</title>
-      <meta name="description" content="当サイトでは、花のサブスクのメリット7つとデメリット5つを解説します。お花の定期便を始める前に確認すべき点や、おすすめできる方・おすすめしない方の特徴もご紹介します。" />
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

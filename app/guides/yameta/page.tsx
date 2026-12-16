@@ -41,7 +41,6 @@ export default function YametaGuidePage() {
 
       {/* ─── Head (SEO) ─── */}
       <title>花のサブスクをやめた理由5選｜続けるかどうかの判断基準【2026年】</title>
-      <meta name="description" content="当サイトでは、花のサブスクをやめる理由として考えられる5つ（飽きた、費用に見合わない、花が好みに合わない等）と対策、継続をおすすめする方・解約を検討すべき方の判断基準をご紹介します。" />
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}

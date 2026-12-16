@@ -46,7 +46,6 @@ export default function NagamochiGuidePage() {
       <Header />
 
       <title>切り花を長持ちさせる方法10選｜水切りから温度管理まで【2026年】</title>
-      <meta name="description" content="当サイトでは、切り花を長持ちさせる方法10選を解説します。水切り・栄養剤・温度管理・花瓶の清潔さなど、花を長持ちさせる方法と、避けるべき行為をご紹介します。" />
 
       <main className="flex-1">
         {/* ─── Breadcrumbs ─── */}
