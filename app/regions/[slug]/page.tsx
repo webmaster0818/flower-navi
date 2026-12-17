@@ -150,7 +150,7 @@ export default async function RegionPage({ params }: Props) {
           {/* Local preference */}
           <section className="mb-12">
             <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
-              地域の花文化と好まれる傾向
+              地域で変わる送料・届き方と花の好み
             </h2>
             <div className="space-y-3">
               {r.localPreference.map((p, i) => (
