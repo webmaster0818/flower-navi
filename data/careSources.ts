@@ -169,6 +169,7 @@ export const SRC1206B = {
   afmNewYear10: "https://www.aoyamaflowermarket.com/item/COLUMN_SEASON_046.html",
   afmNewYearDeco: "https://www.aoyamaflowermarket.com/item/COLUMN_SEASON_002.html",
   flowerNewYear: "https://flowr.is/collections/41772",
+  hibiyaNewYear: "https://www.hibiyakadan.com/item/LIFESTYLE_Z_0097.html", // 2026-12-17 確認
   flowerSmoke: "https://flowr.is/articles/228",
   flowerSmokeGrower: "https://flowr.is/articles/227",
   flowerLilac: "https://flowr.is/articles/201",

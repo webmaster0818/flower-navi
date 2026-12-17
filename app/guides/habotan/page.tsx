@@ -1,6 +1,6 @@
 import Link from "next/link";
 import CareGuide, { CareTable, Src, careLink as a } from "@/app/components/CareGuide";
-import { SRC1205C as S } from "@/data/careSources";
+import { SRC1205C as S, SRC1206B as N } from "@/data/careSources";
 
 // 2026-12-05 新設（kwexp 20:00 の回・競合 hanalabo.net の棚卸しから「葉牡丹 切り花」月208）。
 // 手入れの方法は、hanameku と FLOWER の公式ページを 2026-12-05 に開いて確認した記載だけを載せる。
@@ -20,14 +20,15 @@ export default function Page() {
       path="/guides/habotan/"
       crumb="葉牡丹の切り花の手入れ"
       date="2026-12-05"
-      dateLabel={V}
-      h1={["葉牡丹（ハボタン）の切り花の手入れ", "水の量・においの対策・日持ちの目安を公式で確認"]}
-      intro={<>葉牡丹（ハボタン）はアブラナ科アブラナ属の植物で、キャベツの一種であるケールを品種改良して作られました（hanameku）。飾りに使うのは花ではなく、色づいた葉の部分です。出回り時期は11月〜12月です（hanameku）。当サイトは{V}に、<strong>hanamekuの花材紹介ページと、FLOWERの葉牡丹のブーケの商品ページ</strong>で、葉牡丹の手入れと日持ちの目安を確認しました。</>}
-      summaryTitle={`葉牡丹の切り花の手入れの要点（${V}公式確認）`}
+      modified="2026-12-17"
+      dateLabel="2026年12月5日・17日"
+      h1={["葉牡丹（ハボタン）の切り花の日持ちと手入れ", "外側の葉の取り方・水の量・においの対策"]}
+      intro={<><strong>葉牡丹の切り花の日持ちは2週間ほどで、変色した外側の葉を取っていくと1か月〜2か月ほど飾れます</strong>（hanameku、2026年12月17日確認）。葉牡丹（ハボタン）はアブラナ科アブラナ属の植物で、キャベツの一種であるケールを品種改良して作られました（hanameku）。飾りに使うのは花ではなく、色づいた葉の部分です。出回り時期は11月〜12月です（hanameku）。当サイトは{V}に、<strong>hanamekuの花材紹介ページと、FLOWERの葉牡丹のブーケの商品ページ</strong>で、葉牡丹の手入れと日持ちの目安を確認しました。</>}
+      summaryTitle="葉牡丹の切り花の日持ちと手入れの要点"
       summary={[
+        <><strong>日持ちは2週間ほどです。</strong>色が悪くなった外側の葉を取っていくと、1か月〜2か月ほどになります（hanameku）。</>,
         <><strong>水揚げは水切りで、茎は斜めに切ります</strong>（hanameku）。</>,
         <><strong>水は浅水〜中水にし、こまめに替えます。</strong>水が汚れやすいためです（FLOWER）。</>,
-        <><strong>色が悪くなった外側の葉は取ります</strong>（hanameku・FLOWER）。</>,
         <><strong>においが気になるときは、水替えと延命剤で水の傷みを抑えます</strong>（hanameku）。</>,
       ]}
       sections={[
@@ -57,11 +58,22 @@ export default function Page() {
           <p>hanamekuは、ハボタンは外側の葉から色を変えながら開いていき、続けて中の葉も開くとしています。葉を取ると小さくなりますが、色が悪くなった葉を取ることできれいな状態を保てます。選ぶときは、開いているものより中心に葉が多く集まっているもののほうが新鮮で長持ちするとしています。</p>
           <p>品種の分け方について、hanamekuは丸葉系・ちりめん系・サンゴ系の3つと、高性（切り花やアレンジメント向き）・中型・小型の大きさを紹介しています。FLOWERの葉牡丹のブーケは、フリンジ系とフェザーホワイトを合わせ、カーネーション・ユーカリ・雲龍柳と組んでいます（{V}確認）。</p>
         </> },
+        { title: "お正月に飾るときの組み合わせと時期", body: <>
+<p>青山フラワーマーケットは、葉牡丹を、正月花の定番だった「牡丹」に代わって用いられるようになった花材と紹介しています。「祝福」「利益」の花言葉に加え、葉が重なり合うことで「吉事が重なる」という意味もあります。</p>
+<CareTable head={["項目", "公式の記載"]} rows={[
+            ["合わせる花（和風）", "千両・松・バラ・竹、千両・カーネーション・ピンポンマム・松・笹など（hanameku）"],
+            ["合わせる花（洋風）", "ちりめん系の葉牡丹に、カスミソウやホワイトレースフラワー（hanameku）"],
+            ["飾り始め", "12月28日が縁起の良い日とされる（青山フラワーマーケット）"],
+            ["外す時期", "松の内の1月7日（地域によっては1月15日）が目安（青山フラワーマーケット）"],
+          ]} />
+          <p>12月28日から1月7日までは11日間で、hanamekuの日持ちの目安（2週間ほど）に収まります。早めに購入した場合は、変色した外側の葉を取りながら飾ってください。一緒に飾ることの多い松の手入れは<Link href="/guides/matsu/" className={a}>松の切り花の日持ちと手入れ</Link>をご覧ください。</p>
+          <p className="text-xs text-[#6B6F6A]">出典：<Src href={S.hanamekuHabotan}>hanameku「ハボタン」のご紹介</Src>／<Src href={N.afmNewYear10}>青山フラワーマーケット「お正月に飾りたい10種の花」</Src>／<Src href={N.afmNewYearDeco}>青山フラワーマーケット「希望とともに迎える新年にふさわしいお正月飾り&縁起の良い花々」</Src>（いずれも2026年12月17日確認）</p>
+        </> },
       ]}
       faq={faq}
       related={<>年末年始の花の準備は<Link href="/guides/christmas-oshogatsu/" className={a}>クリスマス・お正月の花</Link>、葉牡丹と合わせる花材の手入れは<Link href="/guides/kiku/" className={a}>菊（マム）</Link>・<Link href="/guides/carnation/" className={a}>カーネーション</Link>・<Link href="/guides/eucalyptus/" className={a}>ユーカリ</Link>の各ページをご覧ください。花が届くサービスの内容は<Link href="/services/hanameku/" className={a}>hanameku</Link>・<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
-      headline="葉牡丹（ハボタン）の切り花の手入れ｜水の量・においの対策・日持ちの目安を公式で確認"
-      description="葉牡丹（ハボタン）の切り花の手入れを、hanamekuとFLOWERの公式ページで2026年12月5日に確認しました。水の量と水替え、においが強くなる原因と対策、色が悪くなった葉の取り方、日持ちの目安をまとめています。"
+      headline="葉牡丹（ハボタン）の切り花の日持ちは2週間ほど｜外側の葉を取れば1〜2か月、水の量とにおいの対策"
+      description="葉牡丹（ハボタン）の切り花の日持ちは2週間ほどで、変色した外側の葉を取っていくと1か月〜2か月ほどになります（hanameku公式）。水の量と水替え、においの原因と対策、新鮮な葉牡丹の選び方、お正月に一緒に飾る花を公式ページで確認しました。"
     />
   );
 }
