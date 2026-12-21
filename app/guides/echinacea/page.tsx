@@ -72,7 +72,7 @@ export default function Page() {
           <p className="text-xs text-[#6B6F6A]">出典：<Src href={S.ncsu2011}>ノースカロライナ州立大学「2011年 切り花の日持ち試験」</Src>／<Src href={S.isuCare}>アイオワ州立大学「切り花の収穫と手入れ」</Src></p>
         </> },
       ]}
-      related={<>同じ大学の試験で調べた花は<Link href="/guides/astilbe/" className={a}>アスチルベの切り花の手入れ</Link>、中心が目立つ花は<Link href="/guides/himawari/" className={a}>ひまわりの切り花の手入れ</Link>と<Link href="/guides/gerbera/" className={a}>ガーベラの切り花の手入れ</Link>、夏から秋の花は<Link href="/guides/zinnia/" className={a}>ジニア（百日草）の切り花の手入れ</Link>、栄養剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>をご覧ください。</>}
+      related={<>同じ大学の試験で調べた花は<Link href="/guides/astilbe/" className={a}>アスチルベの切り花の手入れ</Link>、中心が目立つ花は<Link href="/guides/himawari/" className={a}>ひまわりの切り花の手入れ</Link>と<Link href="/guides/gerbera/" className={a}>ガーベラの切り花の手入れ</Link>、筒のような小花が輪になって咲く夏の花は<Link href="/guides/monarda/" className={a}>モナルダの切り花の手入れ</Link>、夏から秋の花は<Link href="/guides/zinnia/" className={a}>ジニア（百日草）の切り花の手入れ</Link>、栄養剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>をご覧ください。</>}
       faq={faq}
       headline="エキナセアの切り花の手入れ｜8品種の日持ちと栄養剤・水揚げ剤の効果を大学の試験で確認【2026年】"
       description="エキナセアの切り花は8〜21日もった試験結果があります。米国の大学が調べた8品種の日持ち、栄養剤で日数が延びた品種と水揚げ剤で縮んだ品種、花びらが落ちずに緑色へ変わる終わり方を2026年12月16日に確認してまとめています。"

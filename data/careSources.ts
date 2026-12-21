@@ -403,3 +403,10 @@ export const SRC1217D = {
   ncsu2010: `${NCSU}/2010-postharvest-trials/`,
   ncsu2012: `${NCSU}/2012-postharvest-trials/`,
 } as const;
+
+// 2026-12-22（深夜2時の回）に開いて確認した大学の資料（guides/monarda で使用）。いずれも英語の資料で、日数は米国の試験の値
+export const SRC1222N = {
+  ncsu2009: SRC1216E.ncsu2009,
+  osuCare: SRC1217N.osuCare,
+  msuCare: SRC1217N.msuCare,
+} as const;

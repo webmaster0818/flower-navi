@@ -99,6 +99,7 @@ const groups: { heading: string; note: string; items: { href: string; label: str
       { href: "/guides/poinsettia/", label: "ポインセチアの切り花の手入れ", desc: "約10日から35日まで開く品種別の日持ちと、冷蔵を避ける理由、白い樹液の扱いを解説します。" },
       { href: "/guides/ornithogalum/", label: "オーニソガラムの切り花の手入れ", desc: "水道水だけで平均45日もった試験結果と、横に寝かせると花茎が曲がる理由をまとめています。" },
       { href: "/guides/amaranthus/", label: "アマランサスの切り花の手入れ", desc: "3品種で測った日持ちと、栄養剤で約6日延びた試験結果、垂れる穂に合う花瓶を解説します。" },
+      { href: "/guides/monarda/", label: "モナルダの切り花の手入れ", desc: "平均8.7日の日持ちと栄養剤で9.5日に延びた試験結果、上の小花が落ちたあとの飾り方を解説します。" },
       { href: "/guides/amaryllis/", label: "アマリリスの切り花の手入れ", desc: "つぼみで選ぶほうが長くもつ理由と、冷蔵できる日数、糖の効果が分かれた試験結果をまとめています。" },
       { href: "/guides/agapanthus/", label: "アガパンサスの切り花の手入れ", desc: "10〜11日という日持ちの試験結果と、花が落ちる原因、落ちにくい品種を解説します。" },
       { href: "/guides/astilbe/", label: "アスチルベの切り花の手入れ", desc: "2品種の日持ちと、しおれた穂を栄養剤なしのぬるま湯で戻す理由をまとめています。" },
