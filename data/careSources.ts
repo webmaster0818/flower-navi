@@ -410,3 +410,12 @@ export const SRC1222N = {
   osuCare: SRC1217N.osuCare,
   msuCare: SRC1217N.msuCare,
 } as const;
+
+// 2026-12-23（深夜4時の回）に開いて確認した大学の資料（guides/lace-flower で使用）。いずれも英語の資料で、日数は米国の試験の値
+export const SRC1223D = {
+  ncsu2004: SRC1216E.ncsu2004,
+  ncsu2005: SRC1216E.ncsu2005,
+  ncsu2012: SRC1216E.ncsu2012,
+  afe421: "https://hortscans.ces.ncsu.edu/uploads/e/v/evaluati_5202b307e71cd.pdf",
+  msuCare: SRC1217N.msuCare,
+} as const;

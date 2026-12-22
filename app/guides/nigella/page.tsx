@@ -65,7 +65,7 @@ export default function Page() {
         </> },
       ]}
       faq={faq}
-      related={<>同じ試験で調べられた花は<Link href="/guides/matricaria/" className={a}>マトリカリアの切り花の手入れ</Link>、同じく水が下がりやすい草花は<Link href="/guides/scabiosa/" className={a}>スカビオサの切り花の手入れ</Link>と<Link href="/guides/delphinium/" className={a}>デルフィニウムの切り花の手入れ</Link>、エチレンの影響を受ける花は<Link href="/guides/campanula/" className={a}>カンパニュラの切り花の手入れ</Link>、水揚げの方法の比較は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>をご覧ください。</>}
+      related={<>同じ試験で調べられた花は<Link href="/guides/matricaria/" className={a}>マトリカリアの切り花の手入れ</Link>、同じく水が下がりやすい草花は<Link href="/guides/scabiosa/" className={a}>スカビオサの切り花の手入れ</Link>と<Link href="/guides/lace-flower/" className={a}>レースフラワーの切り花の手入れ</Link>、<Link href="/guides/delphinium/" className={a}>デルフィニウムの切り花の手入れ</Link>、エチレンの影響を受ける花は<Link href="/guides/campanula/" className={a}>カンパニュラの切り花の手入れ</Link>、水揚げの方法の比較は<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>をご覧ください。</>}
       headline="ニゲラの切り花の手入れ｜水揚げの手順と花が落ちる原因を福岡県の試験で確認"
       description="ニゲラの切り花の手入れを、福岡県農林業総合試験場の研究報告とFLOWERの公式ページで2026年12月15日に確認しました。水切りと湯揚げの手順、ふだんの水の量、花びらに見える萼片が落ちる原因になるエチレンと、その避け方をまとめています。"
     />
