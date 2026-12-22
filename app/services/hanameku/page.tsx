@@ -43,6 +43,10 @@ const faqItems = [
     a: "公式の品質保証では、到着日を含めて3日以内に写真を添えて申請すると、返金または代替品で対応すると案内されています。お客様都合の劣化や長期不在は対象外です。",
   },
   {
+    q: "ハナメクは年末年始も届きますか？",
+    a: "公式のお知らせ（2026年12月21日付）によると、休業期間は2026年12月29日（火）〜2027年1月3日（日）です。ライトプランは1月1日（金）と1月8日（金）のお届けを休み、1月15日（金）のお届けに変更します。セルフアレンジプラン（S・L）は1月2日（土）・3日（日）のお届けを1月9日（土）・10日（日）に変更します。休業期間中の問い合わせへの回答は1月4日（月）以降です（2026年12月22日確認）。",
+  },
+  {
     q: "ハナメクの運営会社はどこですか？",
     a: "and factory株式会社（東京都目黒区）です。2026年6月1日にnarrative株式会社から事業が移管されており、カード明細の請求元は当面narrative名義となる場合があると公式に案内されています。",
   },
@@ -63,7 +67,7 @@ export default function HanamekuPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"hanameku（ハナメク）の評判・口コミ・料金プラン\",\"item\":\"https://ohana-delivery.com/services/hanameku/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"hanameku（ハナメク）の評判・口コミ・料金プラン\",\"description\":\"hanameku（ハナメク）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-11T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/hanameku/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"hanameku（ハナメク）の評判・口コミ・料金プラン\",\"description\":\"hanameku（ハナメク）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-22T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/hanameku/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <Header />
@@ -141,6 +145,7 @@ export default function HanamekuPage() {
                   <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">配送地域</th><td className="px-4 py-3">北海道・本州・四国・九州。沖縄県と離島には届きません。</td></tr>
                   <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">支払い方法</th><td className="px-4 py-3">クレジットカード払い・Amazon Pay・atone 翌月払い（コンビニ／口座振替）です。</td></tr>
                   <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">頻度・曜日の変更</th><td className="px-4 py-3">ライトプランはマイページでお届け頻度（毎週／14日ごと）を変更できます。セルフアレンジプランの頻度・曜日の変更は、いまの契約を解約して新しく申し込む必要があります。</td></tr>
+                  <tr className="border-b border-[#DEDAD2]"><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">年末年始（2026〜2027年）</th><td className="px-4 py-3">休業期間は2026年12月29日（火）〜2027年1月3日（日）です。ライトプランは1月1日（金）と1月8日（金）のお届けを休み、1月15日（金）のお届けに変更します。セルフアレンジ（S・L）は1月2日（土）・3日（日）のお届けを1月9日（土）・10日（日）に変更します。お客様ごとのお届け予定日はマイページで確認できます（<a href="https://hanameku.jp/shop/information/holiday_2026-2027" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式のお知らせ 2026年12月21日付</a>・2026年12月22日確認）。</td></tr>
                   <tr><th className="px-4 py-3 text-left bg-[#F3F6F2] font-bold text-[#1F2420]">解約</th><td className="px-4 py-3">定期1回目（初回）は解約できません。2回目以降の解約・スキップの締切は、公式FAQ・ご利用ガイドではお届け予定日の10日前、ライトプランの商品ページでは「9日前まで解約可能」と記載されています（<a href="#cancellation" className="text-[#2F5B43] underline">解約の手順</a>）。</td></tr>
                 </tbody>
               </table>
