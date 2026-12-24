@@ -135,6 +135,7 @@ const vaseSizeData = [
     bestFor: "1〜3本の花、一輪挿し",
     scene: "デスク、洗面台、トイレなど小さなスペース",
     subsc: "medeluのMiniプラン（3〜4本・長さ15〜20cm（2026年11月1日公式確認））に適している",
+    link: { href: "/services/medelu/", label: "medelu（メデル）の口コミ・評判" },
   },
   {
     size: "スタンダード（15〜20cm）",
@@ -147,6 +148,7 @@ const vaseSizeData = [
     bestFor: "5〜10本の花束、枝ものを含むアレンジ",
     scene: "リビングの棚、ダイニングテーブル",
     subsc: "AND PLANTSのStandardプラン（6〜8本（2026年11月1日公式確認））に適している",
+    link: { href: "/services/and-plants/", label: "AND PLANTS（アンドプランツ）の口コミ・評判" },
   },
 ];
 
@@ -341,6 +343,9 @@ export default function FlowerCarePage() {
                     <div>
                       <span className="text-[#6B6F6A] block mb-1">サブスクとの相性</span>
                       <span className="text-[#4A4F49]">{item.subsc}</span>
+                      {item.link && (
+                        <a href={item.link.href} className="block mt-1 text-[#2F5B43] underline">{item.link.label}</a>
+                      )}
                     </div>
                   </div>
                 </div>

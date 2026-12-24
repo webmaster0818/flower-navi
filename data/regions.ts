@@ -103,6 +103,8 @@ export const regions: Region[] = [
       { label: "記念日での活用", href: "/use-cases/anniversary/" },
       { label: "京都の花のサブスク", href: "/regions/kyoto/" },
       { label: "bloomeeの詳細", href: "/services/bloomee/" },
+      { label: "medelu（メデル）の口コミ・評判", href: "/services/medelu/" },
+      { label: "AND PLANTS（アンドプランツ）の口コミ・評判", href: "/services/and-plants/" },
     ],
   },
   {
@@ -445,6 +447,7 @@ export const regions: Region[] = [
       { label: "ハナノヒ（日比谷花壇）の料金・使える店舗", href: "/services/hananohi/" },
       { label: "ピュアフラワーの料金・配達エリア", href: "/services/pureflower/" },
       { label: "ポスト投函できる定期便の比較", href: "/compare/post-delivery/" },
+      { label: "medelu（メデル）の口コミ・評判", href: "/services/medelu/" },
     ],
     sources: [
       { label: "hanameku 公式 ご利用ガイド（送料とお届け可能地域）", url: "https://hanameku.jp/shop/guide", checkedAt: "2026年11月23日" },
@@ -497,6 +500,7 @@ export const regions: Region[] = [
       { label: "ハナノヒ（日比谷花壇）の料金・使える店舗", href: "/services/hananohi/" },
       { label: "ピュアフラワーの料金・配達エリア", href: "/services/pureflower/" },
       { label: "ポスト投函できる定期便の比較", href: "/compare/post-delivery/" },
+      { label: "medelu（メデル）の口コミ・評判", href: "/services/medelu/" },
     ],
     sources: [
       { label: "hanameku 公式 ご利用ガイド（送料とお届け可能地域）", url: "https://hanameku.jp/shop/guide", checkedAt: "2026年11月24日" },
@@ -653,6 +657,7 @@ export const regions: Region[] = [
       { label: "hanamekuの料金・プラン", href: "/services/hanameku/" },
       { label: "bloomeeの料金・プラン", href: "/services/bloomee/" },
       { label: "ポスト投函できる定期便の比較", href: "/compare/post-delivery/" },
+      { label: "medelu（メデル）の口コミ・評判", href: "/services/medelu/" },
     ],
     sources: [
       { label: "hanameku 公式 ご利用ガイド（送料とお届け可能地域）", url: "https://hanameku.jp/shop/guide", checkedAt: "2026年11月24日" },
@@ -755,6 +760,7 @@ export const regions: Region[] = [
       { label: "京都の花のサブスク", href: "/regions/kyoto/" },
       { label: "ピュアフラワーの料金・配達エリア", href: "/services/pureflower/" },
       { label: "ハナノヒ（日比谷花壇）の料金・使える店舗", href: "/services/hananohi/" },
+      { label: "medelu（メデル）の口コミ・評判", href: "/services/medelu/" },
     ],
     sources: [
       { label: "hanameku 公式 ご利用ガイド（送料とお届け可能地域）", url: "https://hanameku.jp/shop/guide", checkedAt: "2026年11月24日" },
@@ -861,6 +867,7 @@ export const regions: Region[] = [
       { label: "福岡の花のサブスク", href: "/regions/fukuoka/" },
       { label: "ピュアフラワーの料金・配達エリア", href: "/services/pureflower/" },
       { label: "ポスト投函できる定期便の比較", href: "/compare/post-delivery/" },
+      { label: "medelu（メデル）の口コミ・評判", href: "/services/medelu/" },
     ],
     sources: [
       { label: "hanameku 公式 ご利用ガイド（送料とお届け可能地域）", url: "https://hanameku.jp/shop/guide", checkedAt: "2026年11月24日" },

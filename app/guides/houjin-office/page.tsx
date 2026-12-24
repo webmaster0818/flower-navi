@@ -430,7 +430,7 @@ export default function HoujinOfficePage() {
             </div>
             <p className="text-xs text-[#6B6F6A] mt-4">
               ※金額は当サイト掲載サービスの公式確認値のみを記載しています。1回748円はmedeluのMiniプラン（送料込み・2026年7月3日確認）、
-              4,980円はAND PLANTSの定期便ラージ（送料込み・2026年8月17日確認）です。鉢植えの観葉植物レンタルは、HitoHana Rental GreenがノーマルプランM 1鉢月1,600円（税別・月2回訪問・訪問1拠点あたり7,800円以上）、GOOD GREENがマイグリーンプランM/L 1鉢月2,178円（税込・水やりは自社）です（2026年10月19日公式確認）。
+              4,980円は<Link href="/services/and-plants/" className="text-[#2F5B43] underline">AND PLANTS（アンドプランツ）</Link>の定期便ラージ（送料込み・2026年8月17日確認）です。鉢植えの観葉植物レンタルは、HitoHana Rental GreenがノーマルプランM 1鉢月1,600円（税別・月2回訪問・訪問1拠点あたり7,800円以上）、GOOD GREENがマイグリーンプランM/L 1鉢月2,178円（税込・水やりは自社）です（2026年10月19日公式確認）。
             </p>
           </div>
         </section>
