@@ -3,7 +3,7 @@ import Header from "@/app/components/Header";
 
 const faqs = [
   { q: "花のサブスクを敬老の日ギフトとして贈れますか？", a: "はい、届け先を祖父母の住所にして申し込めば贈ることができます。bloomeeは、お届け先住所の入力画面で「プレゼントとして送る」を選ぶと、送り主の名前を登録できます。AND PLANTSは、注文時の配送先を相手の住所、請求先をご自身の住所にします（2026年10月20日公式確認）。HitoHanaのギフトでの申し込み方法は、公式サイトでご確認ください。" },
-  { q: "敬老の日当日に届くように指定できますか？", a: "サービスによって異なります。HitoHanaの定期便はお届け日を選んで申し込めます（選べない日もあります）。bloomeeのお試しプラン・グリーンプランは水〜金曜日のお届けで日付は指定できず、ベーシックプランは水〜日曜日の中から日付と時間帯を指定できます（2026年10月20日公式確認）。配送が混み合う時期のため、日付を指定する場合は早めのお申し込みをおすすめします。" },
+  { q: "敬老の日当日に届くように指定できますか？", a: "サービスによって異なります。HitoHanaの定期便はお届け日を選んで申し込めます（選べない日もあります）。bloomeeのお試しプラン・グリーンプランは水〜金曜日のお届けで日付は指定できず、ベーシックプランは水〜日曜日の中から日付と時間帯を指定できます（2026年10月20日公式確認）。締切はサービスごとに異なるため、公式サイトでご確認ください。" },
   { q: "離れて暮らす祖父母にも贈れますか？", a: "はい、贈ることができます。花のサブスクは配送先を指定できるため、遠方の祖父母にも届けられます。ほとんどのサービスが日本全国に対応しています（一部離島を除く）。事前にお届け先の住所をご確認ください。" },
   { q: "予算はどのくらいが目安ですか？", a: "金額に公的な目安はないため、当サイトでは相場を示していません。予算は1回あたりの料金と贈る回数で決まります。例として、LIFFTのギフトチケットは1か月3,850円・3か月10,450円（税込・2026年10月24日公式確認）です。1回分だけでなく3か月分などをまとめて贈ると、敬老の日のあとも長く楽しんでいただけます。" },
   { q: "気に入ってもらえなかった場合は解約できますか？", a: "回数の条件がないサービス（medelu・AND PLANTS・HitoHana など）は、いつでも解約できます。bloomeeは最初の4回分のお届けが約束されており、それ以降は週単位で停止・再開できます（2026年10月20日公式確認）。贈り主が申し込んだ場合、停止・解約の手続きは贈り主が行います。" },
@@ -13,7 +13,7 @@ export default function KeirouNoHiPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ガイド\",\"item\":\"https://ohana-delivery.com/guides/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"敬老の日に贈る花のサブスク\",\"item\":\"https://ohana-delivery.com/guides/keirou-no-hi/\"}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"敬老の日に贈る花のサブスク・花ギフトおすすめ\",\"description\":\"敬老の日に贈る花のサブスクのおすすめと贈り方を解説しています。\",\"datePublished\":\"2026-07-10T00:00:00+09:00\",\"dateModified\":\"2026-10-24T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/keirou-no-hi/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"敬老の日に贈る花のサブスク・花ギフトおすすめ\",\"description\":\"敬老の日に贈る花のサブスクのおすすめと贈り方を解説しています。\",\"datePublished\":\"2026-07-10T00:00:00+09:00\",\"dateModified\":\"2026-12-24T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/keirou-no-hi/\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
 
       <div className="min-h-screen bg-[#FAF8F5] text-[#1F2420]">
@@ -25,12 +25,12 @@ export default function KeirouNoHiPage() {
 
           <PageHero bleed path="/guides/keirou-no-hi/">
             <h1 className="text-2xl md:text-3xl font-bold mb-3 leading-snug">敬老の日に贈る花のサブスク・花ギフトおすすめ【2026年】</h1>
-            <p className="text-sm text-gray-600 mb-6">最終更新日：2026年10月24日 ／ flowerデリ編集部</p>
+            <p className="text-sm text-gray-600 mb-6">最終更新日：2026年12月24日 ／ flowerデリ編集部</p>
           </PageHero>
 
           <div className="bg-white rounded-md border border-[#DEDAD2] p-5 mb-8">
             <p className="font-bold text-[#5E7F66] mb-1">2026年の敬老の日に花のサブスクを贈る際の要点</p>
-            <p className="text-sm leading-relaxed">2026年の敬老の日は<strong>9月21日（月・祝）</strong>です。一度きりの花束より、毎月新しい花が届く<strong>花のサブスク</strong>を贈ると、敬老の日のあとも長く楽しんでいただけます。「プレゼントとして送る」で申し込めるbloomee、お届け日を選べるHitoHana、配送先を相手の住所にして注文できるAND PLANTSなどが適しています。配送が混み合う時期のため、早めのお申し込みをおすすめします。</p>
+            <p className="text-sm leading-relaxed">2026年の敬老の日は<strong>9月21日（月・祝）</strong>です。一度きりの花束より、毎月新しい花が届く<strong>花のサブスク</strong>を贈ると、敬老の日のあとも長く楽しんでいただけます。「プレゼントとして送る」で申し込めるbloomee、お届け日を選べるHitoHana、配送先を相手の住所にして注文できるAND PLANTSなどが適しています。お申し込みの締切は、各公式サイトでご確認ください。</p>
           </div>
 
           <section className="mb-8">

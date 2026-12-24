@@ -143,7 +143,7 @@ const groups: { heading: string; note: string; items: { href: string; label: str
       { href: "/guides/chichi-no-hi/", label: "父の日に贈る", desc: "bloomee の4週分と LIFFT のギフトチケットで、定期便の花を贈る方法と届く時期を解説します。" },
       { href: "/guides/keirou-no-hi/", label: "敬老の日に贈る", desc: "一度きりの花束ではなく、毎月届く形で贈る方法を紹介します。" },
       { href: "/guides/obon/", label: "お盆・新盆（初盆）の花", desc: "お供えに適した花と避けるべき花、月遅れ盆の日程から逆算した注文時期を解説します。" },
-      { href: "/guides/ohigan/", label: "お彼岸の花", desc: "秋彼岸の日程と中日、間に合わせるための注文時期を解説します。" },
+      { href: "/guides/ohigan/", label: "お彼岸の花", desc: "2027年の春彼岸・秋彼岸の日程と中日、間に合わせるための注文時期を解説します。" },
       { href: "/guides/christmas-oshogatsu/", label: "クリスマス・お正月の花", desc: "冬は切り花が長持ちしやすい季節です。松・千両・葉牡丹を使ったお正月のアレンジも紹介します。" },
       { href: "/guides/butsudan/", label: "仏壇の仏花", desc: "仏花に適した花と避けるべき花、交換の周期に合った配送頻度の考え方を解説します。" },
       { href: "/guides/furusato-nouzei/", label: "ふるさと納税で受け取る", desc: "花の定期便の返礼品の探し方と、控除上限額の確認手順を解説します。" },

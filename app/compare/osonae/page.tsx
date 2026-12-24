@@ -18,7 +18,7 @@ const faqItems = [
   },
   {
     q: "お盆やお彼岸に間に合わせるには、いつ注文すればよいですか？",
-    a: "お盆・お彼岸・連休の時期は配送が混み合います。お届け日を指定できる商品は、彼岸入りやお盆前の日付を早めに指定してください。日付指定ができないポスト投函型は、スキップ機能でお届けを前倒しし、数日の余裕をもって手配することをおすすめします。時期については、お盆の花・お彼岸の花の各ガイドで日程と手配時期の目安を解説しています。",
+    a: "お届け日を指定できる商品は、彼岸入りやお盆前の日付を早めに指定してください。日付指定ができないポスト投函型は、スキップ機能でお届けを前倒しし、数日の余裕をもって手配することをおすすめします。時期については、お盆の花・お彼岸の花の各ガイドで日程と手配時期の目安を解説しています。",
   },
 ];
 
@@ -28,7 +28,7 @@ const articleLd = {
   headline: "仏花・お供えの花を定期便/通販で用意する比較【2026年】8社の公式情報を確認",
   description: "お供え・仏花の専用商品の有無、白系の可否、立て札・カード、価格、お届け日指定を、8社の公式サイトで確認して比較しています。",
   datePublished: "2026-07-24T00:00:00+09:00",
-  dateModified: "2026-12-15T00:00:00+09:00",
+  dateModified: "2026-12-24T00:00:00+09:00",
   author: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com/about/" },
   publisher: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://ohana-delivery.com/compare/osonae/" },
@@ -241,7 +241,7 @@ export default function OsonaePage() {
             <ul className="grid sm:grid-cols-2 gap-3 text-sm">
               <li><Link href="/guides/butsudan/" className="text-[#2F5B43] underline">仏壇・仏花に向く花と選び方</Link></li>
               <li><Link href="/guides/obon/" className="text-[#2F5B43] underline">お盆・新盆（初盆）の花の用意</Link></li>
-              <li><Link href="/guides/ohigan/" className="text-[#2F5B43] underline">お彼岸の花・2026年の日程と手配時期</Link></li>
+              <li><Link href="/guides/ohigan/" className="text-[#2F5B43] underline">お彼岸の花・2027年の日程と手配時期</Link></li>
               <li><Link href="/compare/ryokin/" className="text-[#2F5B43] underline">花のサブスク料金を総額で比較</Link></li>
               <li><Link href="/services/hanaprime/" className="text-[#2F5B43] underline">ハナプライムの口コミ・評判とお供え花コースの料金</Link></li>
               <li><Link href="/services/hibiya-kadan/" className="text-[#2F5B43] underline">日比谷花壇の口コミ・評判と通販の配送料・お届け日数</Link></li>

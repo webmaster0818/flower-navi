@@ -133,7 +133,7 @@ export default async function KnowGuidePage({ params }: Props) {
                   {s.note && <p className="text-xs text-[#6B6F6A] leading-relaxed mt-3">※ {s.note}</p>}
                   {s.sources && s.sources.map((src) => (
                     <p key={src.href} className="text-xs text-[#6B6F6A] mt-2">
-                      出典：<a href={src.href} target="_blank" rel="noopener noreferrer" className="text-[#2F5B43] underline">{src.label}</a>（2026年12月16日確認）
+                      出典：<a href={src.href} target="_blank" rel="noopener noreferrer" className="text-[#2F5B43] underline">{src.label}</a>（{src.checked ?? "2026年12月16日"}確認）
                     </p>
                   ))}
                 </div>
