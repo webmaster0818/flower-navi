@@ -93,7 +93,7 @@ export default function OsonaePage() {
                 <li>・<strong>お供え専用商品を確実に用意したい場合や、申し込みやすさを重視する場合</strong>は、当サイト提携の <Link href="/services/bloomee" className="text-[#2F5B43] underline">bloomee</Link>（仏花・お供え専用アレンジ／白を選択可／弔事カード可・<strong>4,060円〜</strong>）または <Link href="/services/and-plants" className="text-[#2F5B43] underline">AND PLANTS</Link>（お供え胡蝶蘭・立て札無料）が適しています。</li>
                 <li>・<strong>お供えの品揃えを重視する場合</strong>は <Link href="/services/hitohana" className="text-[#2F5B43] underline">HitoHana</Link> が胡蝶蘭からスタンド花まで最も充実しています（※当サイトは現時点で未提携のため、内容は公式サイトにてご確認ください）。</li>
                 <li>・<strong>仏壇の花を日常的に絶やさないようにしたい場合</strong>は、日常の切り花定期便で落ち着いた色を選ぶ方法もあります。ただし<strong>白限定のコースや弔事カードはない</strong>ため、お供え専用の用途には上記のサービスが適しています。</li>
-                <li>・お供えの<Link href="/guides/butsudan/" className="text-[#2F5B43] underline">マナー・向く花</Link>、<Link href="/guides/obon/" className="text-[#2F5B43] underline">お盆</Link>・<Link href="/guides/ohigan/" className="text-[#2F5B43] underline">お彼岸</Link>の時期と手配時期の目安もあわせてご確認ください。</li>
+                <li>・お供えの<Link href="/guides/butsudan/" className="text-[#2F5B43] underline">花の選び方</Link>、<Link href="/guides/obon/" className="text-[#2F5B43] underline">お盆</Link>・<Link href="/guides/ohigan/" className="text-[#2F5B43] underline">お彼岸</Link>の時期と手配時期の目安もあわせてご確認ください。</li>
               </ul>
             </div>
           </div>
@@ -124,7 +124,7 @@ export default function OsonaePage() {
               ※タスハナ（新規に申し込める＋liveプラン1,100円〜＋送料330円（2027年1月27日出荷分から358円）。660円の＋actは新規申し込みの受付を終了・2026年11月25日公式確認）はさらに安価ですが、ロスフラワーのおまかせ定期便で、色指定・日時指定・ラッピングに対応していないため、お供えの用途には適していません。価格はいずれも{OSONAE_VERIFIED}時点の公式確認値です。
             </p>
             <p className="mt-3 text-sm text-[#4A4F49] leading-relaxed">
-              仏花に向く花・避ける花やお手入れの基本は、<Link href="/guides/butsudan/" className="text-[#2F5B43] underline">仏壇に供える仏花の選び方・お手入れガイド</Link>で詳しく解説しています。
+              仏花に使う花やお手入れの基本は、<Link href="/guides/butsudan/" className="text-[#2F5B43] underline">仏壇に供える仏花の選び方・お手入れガイド</Link>で詳しく解説しています。
             </p>
           </div>
         </section>
@@ -239,7 +239,7 @@ export default function OsonaePage() {
           <div className="max-w-3xl mx-auto px-4">
             <h2 className="text-lg md:text-xl font-bold text-[#1F2420] mb-4">お供えの花の関連ガイド</h2>
             <ul className="grid sm:grid-cols-2 gap-3 text-sm">
-              <li><Link href="/guides/butsudan/" className="text-[#2F5B43] underline">仏壇・仏花に向く花と選び方</Link></li>
+              <li><Link href="/guides/butsudan/" className="text-[#2F5B43] underline">仏壇に供える仏花の選び方</Link></li>
               <li><Link href="/guides/obon/" className="text-[#2F5B43] underline">お盆・新盆（初盆）の花の用意</Link></li>
               <li><Link href="/guides/ohigan/" className="text-[#2F5B43] underline">お彼岸の花・2027年の日程と手配時期</Link></li>
               <li><Link href="/compare/ryokin/" className="text-[#2F5B43] underline">花のサブスク料金を総額で比較</Link></li>

@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: 'お盆・新盆（初盆）の花を花のサブスクで用意する方法｜flowerデリ',
-  description: '2027年のお盆は8月13〜16日（月遅れ盆）です。当サイトでは、お盆・新盆（初盆）のお供えの花を花のサブスクで用意する方法を解説しています。お供えに向く花・避ける花、落ち着いた色合いを選べるサービス、配送時期の調整方法もご紹介します。',
+  description: '2027年のお盆は8月13〜16日（月遅れ盆）です。当サイトでは、お盆・新盆（初盆）のお供えの花を花のサブスクで用意する方法を解説しています。農林水産省の資料にある仏花の花、色味の優しいコース、配送時期の調整方法もご紹介します。',
   alternates: { canonical: "/guides/obon/" },
   openGraph: { images: [{ url: "https://ohana-delivery.com/og-default.png", width: 1200, height: 630, alt: "flowerデリ" }], 
     title: 'お盆・新盆（初盆）の花を花のサブスクで用意する方法｜flowerデリ',
-    description: '2027年のお盆は8月13〜16日です。お盆・新盆のお供えの花を花のサブスクで用意する方法、向く花・避ける花、配送時期の調整方法を解説しています。',
+    description: '2027年のお盆は8月13〜16日です。お盆・新盆のお供えの花を花のサブスクで用意する方法、仏花に使う花、配送時期の調整方法を解説しています。',
     url: "/guides/obon/",
     type: "article",
   },

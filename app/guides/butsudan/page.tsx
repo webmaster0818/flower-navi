@@ -8,7 +8,7 @@ import PageHero from "@/app/components/PageHero";
 const faqItems = [
   {
     q: "仏花に向かない花はありますか？",
-    a: "バラなどトゲのある花は仏花には不向きとされています。また、毒のある花（彼岸花、スズラン等）や香りが強すぎる花も避けるのが一般的です。ただし、故人が好んだ花であれば、トゲを取り除いて供える場合もあります。宗派や地域の慣習によって異なるため、ご不明な点は菩提寺にご確認ください。",
+    a: "避ける花や色の決まりは、宗派や地域、家ごとの習わしで異なります。当サイトでは、避ける花をまとめて示した公的な資料を確認できていません（2026年12月25日時点）。迷う場合は、菩提寺やご家族にご確認ください。",
   },
   {
     q: "月命日に合わせて届けてもらえますか？",
@@ -16,15 +16,15 @@ const faqItems = [
   },
   {
     q: "仏花は1対（2束）必要ですか？",
-    a: "正式には仏壇の左右に1束ずつ、計2束（1対）を供えるのが基本です。ただし、小さな仏壇や現代的な仏壇では1束だけ飾る方も増えています。定期便で届く花を1束とし、もう1束を近くの花屋やスーパーで購入して補う方法もあります。無理のない範囲で供えることが大切です。",
+    a: "仏壇の左右に1束ずつ、計2束（1対）で供える方法と、1束だけ供える方法があります。どちらにするかは、宗派や仏壇の大きさ、花立の数に合わせてお決めください。1対で供える場合は、定期便で届く花を1束とし、もう1束を近くの花屋やスーパーで購入して補う方法もあります。",
   },
   {
     q: "定期便の花はそのまま仏壇に供えられますか？",
-    a: "定期便で届く花は、基本的に花瓶にそのまま飾る用途のアレンジです。仏花として供える場合は、届いた花の中から仏花に適したもの（菊、カーネーション、スターチスなど）を選び、仏壇用の花立に合わせて茎の長さを切りそろえてお供えください。medeluには仏花専用のコースはなく、NATURALコースは「自然色に馴染む色味の優しいブーケ」、ANYROOMコースは「様々な色・形のお花」と案内されています（2026年10月30日公式確認）。",
+    a: "定期便で届く花は、基本的に花瓶にそのまま飾る用途のアレンジです。仏花として供える場合は、届いた花の中から菊や落ち着いた色の花を選び、仏壇用の花立に合わせて茎の長さを切りそろえてお供えください。medeluには仏花専用のコースはなく、NATURALコースは「自然色に馴染む色味の優しいブーケ」、ANYROOMコースは「様々な色・形のお花」と案内されています（2026年10月30日公式確認）。",
   },
   {
     q: "夏場でも仏花は長持ちしますか？",
-    a: "夏場は気温が高く花が傷みやすいため、通常より花持ちが短くなります。対策としては、こまめな水替え（毎日が理想）、切り花延命剤の使用、エアコンの風が直接当たらない涼しい場所に仏壇を置くことが有効です。また、菊やスターチスなど、暑さに比較的強い花を選ぶことも効果的です。定期便であれば新しい花が定期的に届くため、夏場でも新鮮な花をお供えできます。",
+    a: "hanamekuは、切り花の寿命の目安を、春と秋は1週間〜10日、夏は3〜5日、冬は10日〜2週間程度と案内しています。毎日の水換えの際に茎の先を1〜2cmほど切ること、直射日光・高温・風の当たる場所を避けることもすすめています（2026年12月25日公式確認）。",
   },
   {
     q: "お盆やお彼岸用の特別な仏花は届きますか？",
@@ -41,9 +41,9 @@ export default function ButsudanGuidePage() {
         {/* JSONLD_INJECTED_v1 #0 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ガイド\",\"item\":\"https://ohana-delivery.com/guides/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"仏壇花の定期便・サブスクおすすめ\",\"item\":\"https://ohana-delivery.com/guides/butsudan/\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"仏壇花の定期便・サブスクおすすめ\",\"description\":\"仏壇花の定期便・サブスクのおすすめについて、料金・評判・選び方を解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-10-30T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/butsudan/\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"仏壇花の定期便・サブスクおすすめ\",\"description\":\"仏壇花の定期便・サブスクのおすすめについて、料金・評判・選び方を解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-25T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/butsudan/\"}}" }} />
         {/* JSONLD_INJECTED_v1 #2 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"仏花に向かない花はありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"バラなどトゲのある花は仏花には不向きとされています。また、毒のある花（彼岸花、スズラン等）や香りが強すぎる花も避けるのが一般的です。ただし、故人が好んだ花であれば、トゲを取り除いて供える場合もあります。宗派や地域の慣習によって異なるため、ご不明な点は菩提寺にご確認ください。\"}},{\"@type\":\"Question\",\"name\":\"月命日に合わせて届けてもらえますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"定期便サービスの多くは「毎週」「隔週」「月1回」といった配送頻度の選択が可能ですが、特定の日付指定ができるサービスは限られます。月命日に合わせたい場合は、月1回配送を選び、届いた花を月命日まで涼しい場所で保管する方法が現実的です。medeluやbloomeeにはスキップ機能があるため、配送のタイミングを調整しやすくなっています。\"}},{\"@type\":\"Question\",\"name\":\"仏花は1対（2束）必要ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"正式には仏壇の左右に1束ずつ、計2束（1対）を供えるのが基本です。ただし、小さな仏壇や現代的な仏壇では1束だけ飾る方も増えています。定期便で届く花を1束とし、もう1束を近くの花屋やスーパーで購入して補う方法もあります。無理のない範囲で供えることが大切です。\"}},{\"@type\":\"Question\",\"name\":\"定期便の花はそのまま仏壇に供えられますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"定期便で届く花は、基本的に花瓶にそのまま飾る用途のアレンジです。仏花として供える場合は、届いた花の中から仏花に適したもの（菊、カーネーション、スターチスなど）を選び、仏壇用の花立に合わせて茎の長さを切りそろえてお供えください。medeluには仏花専用のコースはなく、NATURALコースは「自然色に馴染む色味の優しいブーケ」、ANYROOMコースは「様々な色・形のお花」と案内されています（2026年10月30日公式確認）。\"}},{\"@type\":\"Question\",\"name\":\"夏場でも仏花は長持ちしますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"夏場は気温が高く花が傷みやすいため、通常より花持ちが短くなります。対策としては、こまめな水替え（毎日が理想）、切り花延命剤の使用、エアコンの風が直接当たらない涼しい場所に仏壇を置くことが有効です。また、菊やスターチスなど、暑さに比較的強い花を選ぶことも効果的です。定期便であれば新しい花が定期的に届くため、夏場でも新鮮な花をお供えできます。\"}},{\"@type\":\"Question\",\"name\":\"お盆やお彼岸用の特別な仏花は届きますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"一般的な花の定期便は、お盆・お彼岸専用の仏花アレンジには対応していません。ただし、通常の定期便で届く花を仏花としてアレンジすることは可能です。お盆やお彼岸に特別な仏花が必要な場合は、通常の定期便に加えて花屋やオンラインショップで仏花セットを別途購入することをおすすめします。\"}}]}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
     <div className="flex flex-col min-h-screen">
       <Header />
 
@@ -109,7 +109,7 @@ export default function ButsudanGuidePage() {
               <nav>
                 <ol className="text-sm text-[#4A4F49] space-y-2">
                   <li><a href="#what-is" className="hover:text-[#2F5B43] transition-colors">1. 仏花の定期便の概要</a></li>
-                  <li><a href="#flowers" className="hover:text-[#2F5B43] transition-colors">2. 仏花に適した花の種類</a></li>
+                  <li><a href="#flowers" className="hover:text-[#2F5B43] transition-colors">2. 仏花に使う花と、日持ちのする花</a></li>
                   <li><a href="#how-to-choose" className="hover:text-[#2F5B43] transition-colors">3. 仏花の定期便を選ぶ4つのポイント</a></li>
                   <li><a href="#comparison" className="hover:text-[#2F5B43] transition-colors">4. 仏花におすすめの定期便サービス3選</a></li>
                   <li><a href="#tips" className="hover:text-[#2F5B43] transition-colors">5. 仏花を長持ちさせる5つの方法</a></li>
@@ -131,10 +131,10 @@ export default function ButsudanGuidePage() {
               仏花の定期便とは、仏壇にお供えする花を定期的に自宅まで届けるサービスです。花屋やスーパーへ買いに行く手間が省け、常に新鮮な花を仏壇にお供えできる点が最大の利点です。
             </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
-              特に、ご高齢で外出が難しい方、仕事が忙しく花屋に立ち寄る時間がない方、遠方に住んでいてご実家の仏壇の花を気にかけている方などに利用されています。近年は花のサブスクリプションサービスの普及に伴い、仏花にも対応したサービスが増えています。
+              特に、ご高齢で外出が難しい方、仕事が忙しく花屋に立ち寄る時間がない方、遠方に住んでいてご実家の仏壇の花を気にかけている方に向いています。
             </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4">
-              一般的な花の定期便サービスでは仏花専用のプランを設けていないことが多いものの、届いた花の中から仏花に適した花を選んでお供えする、落ち着いた色味のコースを選択するといった方法で、仏花としても十分に活用できます。
+              一般的な花の定期便サービスでは仏花専用のプランを設けていないことが多いものの、届いた花の中から選んでお供えする、落ち着いた色味のコースを選択するといった方法があります。
             </p>
             <div className="bg-[#F6F4EF] rounded-md p-5 mt-6">
               <h3 className="text-sm font-bold text-[#1F2420] mb-3">仏花の定期便をおすすめする方</h3>
@@ -168,37 +168,33 @@ export default function ButsudanGuidePage() {
         <section id="flowers" className="py-12 md:py-16 bg-[#F6F4EF]">
           <div className="max-w-3xl mx-auto px-4">
             <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
-              仏花に適した花の種類
+              仏花に使う花と、日持ちのする花
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8">
-              当サイトでは、伝統的に仏花に使われる花の種類と、その理由をご紹介します。仏花選びの参考としてご活用ください。
+              農林水産省の資料で仏花・葬儀の花として示されている花と、hanamekuが日持ちのする花に挙げている花をご紹介します。
             </p>
 
             <div className="grid gap-4 md:grid-cols-2">
               {[
                 {
                   name: "菊（きく）",
-                  desc: "仏花によく使われる花です。白・黄色・紫など色の種類も豊富で、宗派を問わず使えます。小菊やスプレー菊も仏花によく使われます。",
+                  desc: "農林水産省の資料では、仏花の花として小菊（黄色など）が示され、お盆や秋の彼岸が小ギクの需要期とされています。hanamekuは、スプレー咲きのマム（菊）を日持ちのする花に挙げています。",
                 },
                 {
                   name: "カーネーション",
-                  desc: "菊に次いで仏花に多く使われる花です。花持ちが良く、白やピンクなどの柔らかい色合いが仏壇によく合います。トゲがないため扱いやすく、一年を通して安定的に入手できる点も利点です。",
+                  desc: "hanamekuは、つぼみが次々に咲き続けるスプレー咲きのカーネーションを、日持ちのする花に挙げています。",
                 },
                 {
                   name: "スターチス",
-                  desc: "ドライフラワーにできるほど花持ちが良い点が特徴です。紫・ピンク・白など色も豊富で、仏花のアクセントとして重宝します。乾燥しても色が褪せにくいため、長くお供えしたい場合にも適しています。",
+                  desc: "hanamekuは、ドライフラワーになるスターチスを、長い期間楽しめる花に挙げています。",
                 },
                 {
                   name: "百合（ゆり）",
-                  desc: "格式の高い印象があり、法事や葬儀でもよく使われます。白い百合は清楚で厳かな雰囲気を演出します。ただし花粉が多いため、花粉を取り除いてからお供えすることで、仏壇や仏具が汚れにくくなります。",
+                  desc: "農林水産省の資料では、葬儀の花として白い鉄砲ユリが示されています。hanamekuは、つぼみが次々に咲き続けるユリを日持ちのする花に挙げています。",
                 },
                 {
-                  name: "りんどう",
-                  desc: "秋の仏花としてよく使われる花です。紫や青の花が仏壇に落ち着いた雰囲気を添えます。花持ちも比較的良く、秋のお彼岸の時期に適しています。",
-                },
-                {
-                  name: "トルコキキョウ",
-                  desc: "上品で華やかな見た目が特徴です。白や紫のトルコキキョウは仏花にもよく合います。",
+                  name: "トルコギキョウ",
+                  desc: "農林水産省の資料では、ブライダル・葬儀・装飾に使われる花として示されています。",
                 },
               ].map((flower, i) => (
                 <div key={i} className="bg-white rounded-md p-5 border border-[#DEDAD2]">
@@ -209,11 +205,14 @@ export default function ButsudanGuidePage() {
             </div>
 
             <div className="bg-[#F7F1EC] rounded-md p-5 mt-6 border border-[#D9BFB1]">
-              <h3 className="text-sm font-bold text-[#D9BFB1] mb-2">仏花として避けたほうがよい花</h3>
+              <h3 className="text-sm font-bold text-[#1F2420] mb-2">避ける花・色の決まり</h3>
               <p className="text-sm text-[#4A4F49] leading-relaxed">
-                トゲのある花（バラなど）、毒のある花（彼岸花、スズラン、水仙など）、香りが強すぎる花は、一般的に仏花には不向きとされています。ただし、故人がバラを好んでいた場合はトゲを取って供えるなど、心を込めてお供えすることが最も大切です。
+                避ける花や色の決まりは、宗派や地域、家ごとの習わしで異なります。迷う場合は、菩提寺やご家族にご確認ください。
               </p>
             </div>
+            <p className="text-xs text-[#6B6F6A] mt-3">
+              出典：<a href="https://www.maff.go.jp/j/seisan/kaki/flower/attach/pdf/index-128.pdf" target="_blank" rel="noopener noreferrer" className="underline">農林水産省「花きの現状について」（令和8年6月・PDF）</a>、<a href="https://hanameku.jp/shop/information/taking-care" target="_blank" rel="noopener noreferrer" className="underline">hanameku「切り花を長持ちさせるには？」</a>をもとに当サイトが要約（2026年12月25日確認）。
+            </p>
           </div>
         </section>
 
@@ -236,13 +235,13 @@ export default function ButsudanGuidePage() {
                 },
                 {
                   num: "2",
-                  title: "花持ちの良さ ─ 鮮度と品質が重要",
-                  text: "仏花は長く飾るものであるため、花持ちの良さは重要な判断基準です。品質保証制度があるサービスを選ぶと、傷んだ花が届いた場合にも対応を受けられます。",
+                  title: "品質保証 ─ 傷んだ花が届いたときの対応",
+                  text: "傷んだ花が届いたときの対応を、申し込み前に確認してください。品質保証制度があるサービスを選ぶと、傷んだ花が届いた場合にも対応を受けられます。",
                 },
                 {
                   num: "3",
                   title: "花の色味・スタイル ─ 落ち着いた色合いを選ぶ",
-                  text: "仏花には白・黄色・紫・ピンクなど、落ち着いた色合いの花が適しています。華やかすぎるアレンジや原色の花は仏壇には不向きな場合があります。色の傾向でコースを選べるサービスもあり、medeluのNATURALコースは「自然色に馴染む色味の優しいブーケ」と案内されています（2026年10月30日公式確認）。",
+                  text: "色の決まりは宗派や地域で異なります。落ち着いた色でそろえたい場合は、色の傾向でコースを選べるサービスが候補になります。medeluのNATURALコースは「自然色に馴染む色味の優しいブーケ」と案内されています（2026年10月30日公式確認）。",
                 },
                 {
                   num: "4",
@@ -351,7 +350,7 @@ export default function ButsudanGuidePage() {
                     bloomeeは公式サイトで「お花のお届け実績3,000万本以上（自社調べ）」と表記している花のサブスクです。お試しプランは980円からと手頃な価格で、ポスト投函で届くため不在時でも受け取れます。季節の花が届きます（最初の4回は受け取りが必要です）。
                   </p>
                   <p className="text-sm text-[#4A4F49] leading-relaxed mb-4">
-                    仏花として利用する場合、届く花は花屋がアレンジしたものであるため、菊やカーネーションなど仏花に適した花が含まれることもあります。仏花専用のコースはありませんが、bloomeeは一般的な仏花（菊など）に限らず季節の花を織り交ぜたブーケが届き、お供えにも利用されていると案内しています（2026年10月30日公式確認）。届いた花から仏花に適したものを選んでお供えする形になります。ポスト投函の手軽さを重視する方におすすめです。
+                    仏花として利用する場合、届く花は花屋がアレンジしたものであるため、菊やカーネーションが含まれることもあります。仏花専用のコースはありませんが、bloomeeは一般的な仏花（菊など）に限らず季節の花を織り交ぜたブーケが届き、お供えにも利用されていると案内しています（2026年10月30日公式確認）。届いた花から仏花に適したものを選んでお供えする形になります。ポスト投函の手軽さを重視する方におすすめです。
                   </p>
                   <div className="flex flex-wrap gap-2 mb-4">
                     <span className="text-xs bg-[#EDF1EC] text-[#2F5B43] px-3 py-1 rounded-md">お試しプラン980円/回</span>
@@ -446,7 +445,7 @@ export default function ButsudanGuidePage() {
               仏花を長持ちさせる5つの方法
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8">
-              定期便で届いた花を長く美しく保つため、次の5つのポイントの実践をおすすめします。適切なお手入れによって、花の寿命は大きく変わります。
+              定期便で届いた花を長く美しく保つため、次の5つのポイントの実践をおすすめします。
             </p>
 
             <div className="space-y-4">
@@ -454,12 +453,12 @@ export default function ButsudanGuidePage() {
                 {
                   step: "ポイント 1",
                   title: "水切りをしてから飾る",
-                  text: "届いた花は、まず茎の根元を水の中で斜めにカット（水切り）してください。空気が入った導管を切り落とすことで水の吸い上げが良くなり、花持ちが大きく向上します。切れ味の良いハサミやカッターをご使用ください。",
+                  text: "届いた花は、まず茎の根元を水の中で斜めにカット（水切り）してください。hanamekuは、水中で茎を斜めに切る水切りを代表的な水揚げの方法として案内しています。汚れていたり切れにくいハサミは、茎を押しつぶして水が上がりにくくなる原因になるとしています（2026年12月25日公式確認）。",
                 },
                 {
                   step: "ポイント 2",
                   title: "こまめに水を替える",
-                  text: "花立（花瓶）の水は毎日替えるのが理想です。特に夏場は水が腐りやすいため、1日1回は必ず交換してください。水替えの際に花立も軽く洗い、ぬめりを取り除くことで雑菌の繁殖を防げます。",
+                  text: "日比谷花壇は、花瓶の水はできるだけ毎日取り換え、花瓶と茎のぬめりも取るとバクテリアの発生を抑えられると案内しています（2026年12月25日公式確認）。花立も水替えのときに洗ってください。",
                 },
                 {
                   step: "ポイント 3",
@@ -469,12 +468,12 @@ export default function ButsudanGuidePage() {
                 {
                   step: "ポイント 4",
                   title: "直射日光・エアコンの風を避ける",
-                  text: "仏壇の置き場所にもご注意ください。直射日光やエアコンの風が直接当たる場所では、花が早く傷みます。涼しく風通しの良い場所に仏壇を配置するのが理想的です。",
+                  text: "仏壇の置き場所にもご注意ください。hanamekuは、直射日光・高温・エアコンなどの風が当たる場所を避けるよう案内しています。線香の煙に含まれるエチレンも、切り花の老化に影響するとしています（2026年12月25日公式確認）。",
                 },
                 {
                   step: "ポイント 5",
                   title: "傷んだ花はこまめに取り除く",
-                  text: "花束の中に傷み始めた花があれば、早めに取り除いてください。傷んだ花から発生するエチレンガスが、周りの花の傷みを早めるためです。状態の良い花だけを残すことで、残りの花をより長く楽しめます。",
+                  text: "花束の中に傷み始めた花があれば、早めに取り除いてください。hanamekuは、萎れ始めた花から出るエチレンが切り花の老化に悪影響を与えるため、枯れた花から順に取り除くよう案内しています（2026年12月25日公式確認）。",
                 },
               ].map((item, i) => (
                 <div key={i} className="bg-[#F6F4EF] rounded-md p-5 border border-[#DEDAD2] flex items-start gap-4">

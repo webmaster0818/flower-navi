@@ -13,7 +13,7 @@ export default function ChristmasOshogatsuPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ガイド\",\"item\":\"https://ohana-delivery.com/guides/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"クリスマス・お正月に飾る花のサブスク\",\"item\":\"https://ohana-delivery.com/guides/christmas-oshogatsu/\"}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"クリスマス・お正月に飾る花のサブスク・花ギフトおすすめ\",\"description\":\"クリスマス・お正月に飾る花のサブスクのおすすめと選び方を解説しています。\",\"datePublished\":\"2026-07-10T00:00:00+09:00\",\"dateModified\":\"2026-12-24T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/christmas-oshogatsu/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"クリスマス・お正月に飾る花のサブスク・花ギフトおすすめ\",\"description\":\"クリスマス・お正月に飾る花のサブスクのおすすめと選び方を解説しています。\",\"datePublished\":\"2026-07-10T00:00:00+09:00\",\"dateModified\":\"2026-12-25T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/christmas-oshogatsu/\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
 
       <div className="min-h-screen bg-[#FAF8F5] text-[#1F2420]">
@@ -25,7 +25,7 @@ export default function ChristmasOshogatsuPage() {
 
           <PageHero bleed path="/guides/christmas-oshogatsu/">
             <h1 className="text-2xl md:text-3xl font-bold mb-3 leading-snug">クリスマス・お正月に飾る花のサブスク・花ギフトおすすめ【2026年】</h1>
-            <p className="text-sm text-gray-600 mb-6">最終更新日：2026年12月24日 ／ flowerデリ編集部</p>
+            <p className="text-sm text-gray-600 mb-6">最終更新日：2026年12月25日 ／ flowerデリ編集部</p>
           </PageHero>
 
           <div className="bg-white rounded-md border border-[#DEDAD2] p-5 mb-8">
@@ -56,16 +56,17 @@ export default function ChristmasOshogatsuPage() {
                   <tr><th className="p-3 text-left">サービス</th><th className="p-3 text-left">年末年始の予定</th><th className="p-3 text-left">公式の確認日</th></tr>
                 </thead>
                 <tbody>
-                  <tr className="border-t border-[#DEDAD2]"><td className="p-3 font-medium"><a href="/services/hibiya-kadan/" className="text-[#2F5B43] underline">日比谷花壇（通販）</a></td><td className="p-3">12月30日〜1月8日はお届け不可（商品により異なる）。1月1日〜3日の問い合わせへの返答は1月4日以降</td><td className="p-3 whitespace-nowrap">12月24日</td></tr>
-                  <tr className="border-t border-[#DEDAD2]"><td className="p-3 font-medium"><a href="/services/hanameku/" className="text-[#2F5B43] underline">ハナメク</a></td><td className="p-3">12月29日〜1月3日は休業。ライトプランは1月1日・8日のお届けを休み、1月15日に変更</td><td className="p-3 whitespace-nowrap">12月24日</td></tr>
-                  <tr className="border-t border-[#DEDAD2]"><td className="p-3 font-medium"><a href="/services/tasuhana/" className="text-[#2F5B43] underline">タスハナ</a></td><td className="p-3">12月26日〜1月4日は休業。問い合わせへの連絡は1月5日から順次</td><td className="p-3 whitespace-nowrap">12月24日</td></tr>
-                  <tr className="border-t border-[#DEDAD2]"><td className="p-3 font-medium"><a href="/services/hanaprime/" className="text-[#2F5B43] underline">ハナプライム</a></td><td className="p-3">1月2日〜4日は定期便のお届けなし。年始のお届けは1月5日から（地域により6日から）</td><td className="p-3 whitespace-nowrap">12月23日</td></tr>
+                  <tr className="border-t border-[#DEDAD2]"><td className="p-3 font-medium"><a href="/services/hibiya-kadan/" className="text-[#2F5B43] underline">日比谷花壇（通販）</a></td><td className="p-3">12月30日〜1月8日はお届け不可（商品により異なる）。1月1日〜3日の問い合わせへの返答は1月4日以降</td><td className="p-3 whitespace-nowrap">12月25日</td></tr>
+                  <tr className="border-t border-[#DEDAD2]"><td className="p-3 font-medium"><a href="/services/hanameku/" className="text-[#2F5B43] underline">ハナメク</a></td><td className="p-3">12月29日〜1月3日は休業。ライトプランは1月1日・8日のお届けを休み、1月15日に変更</td><td className="p-3 whitespace-nowrap">12月25日</td></tr>
+                  <tr className="border-t border-[#DEDAD2]"><td className="p-3 font-medium"><a href="/services/tasuhana/" className="text-[#2F5B43] underline">タスハナ</a></td><td className="p-3">12月26日〜1月4日は休業。問い合わせへの連絡は1月5日から順次</td><td className="p-3 whitespace-nowrap">12月25日</td></tr>
+                  <tr className="border-t border-[#DEDAD2]"><td className="p-3 font-medium"><a href="/services/hanaprime/" className="text-[#2F5B43] underline">ハナプライム</a></td><td className="p-3">1月2日〜4日は定期便のお届けなし。年始のお届けは1月5日から（地域により6日から）</td><td className="p-3 whitespace-nowrap">12月25日</td></tr>
+                  <tr className="border-t border-[#DEDAD2]"><td className="p-3 font-medium"><a href="/services/nihon-sogo-engei/" className="text-[#2F5B43] underline">日本総合園芸</a></td><td className="p-3">12月31日〜1月4日は休業。年内の注文への対応は、12月25日までに決済・入金を確認できた分まで。以降は1月5日から順次</td><td className="p-3 whitespace-nowrap">12月25日</td></tr>
                   <tr className="border-t border-[#DEDAD2]"><td className="p-3 font-medium"><a href="/services/aoyama-flower-market/" className="text-[#2F5B43] underline">青山フラワーマーケット</a></td><td className="p-3">12月31日〜1月6日のお届け分は延期（配送に2日かかる地域は1月1日〜7日）</td><td className="p-3 whitespace-nowrap">12月11日</td></tr>
                   <tr className="border-t border-[#DEDAD2]"><td className="p-3 font-medium"><a href="/services/nekohana/" className="text-[#2F5B43] underline">ネコハナ</a></td><td className="p-3">バラの配送は12月29日〜1月9日が休止</td><td className="p-3 whitespace-nowrap">11月30日</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-500 mt-2">確認日はいずれも2026年です。公式のお知らせへのリンクは、各サービスのページに掲載しています。</p>
+            <p className="text-xs text-gray-500 mt-2">確認日はいずれも2026年です。公式のお知らせへのリンクは、各サービスのページに掲載しています。日本総合園芸の出典：<a href="https://nihon-sogo-engei.com/news/news-25824/" target="_blank" rel="noopener noreferrer" className="underline">年末年始休業のお知らせ</a>。</p>
           </section>
 
           <section className="mb-8">
