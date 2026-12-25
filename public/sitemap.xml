@@ -144,7 +144,7 @@
   </url>
   <url>
     <loc>https://ohana-delivery.com/guides/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -156,7 +156,7 @@
   </url>
   <url>
     <loc>https://ohana-delivery.com/guides/butsudan/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -449,13 +449,13 @@
   </url>
   <url>
     <loc>https://ohana-delivery.com/service-guides/hanameku-kaiyaku/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ohana-delivery.com/service-guides/nihon-sogo-engei-kaiyaku/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -563,7 +563,7 @@
   </url>
   <url>
     <loc>https://ohana-delivery.com/know-guides/summer-care/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -574,10 +574,10 @@
     <priority>0.8</priority>
   </url>
   <url><loc>https://ohana-delivery.com/guides/keirou-no-hi/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ohana-delivery.com/guides/christmas-oshogatsu/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ohana-delivery.com/guides/obon/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ohana-delivery.com/compare/osonae/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ohana-delivery.com/guides/ohigan/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ohana-delivery.com/guides/christmas-oshogatsu/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ohana-delivery.com/guides/obon/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ohana-delivery.com/compare/osonae/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ohana-delivery.com/guides/ohigan/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ohana-delivery.com/regions/shinagawa/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url>
     <loc>https://ohana-delivery.com/services/hananohi/</loc>
@@ -719,13 +719,13 @@
   <url><loc>https://ohana-delivery.com/guides/habotan/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ohana-delivery.com/guides/doudantsutsuji/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ohana-delivery.com/guides/yukiyanagi/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ohana-delivery.com/guides/kabin-araikata/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ohana-delivery.com/guides/kabin-araikata/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ohana-delivery.com/guides/edamono-mizuage/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ohana-delivery.com/guides/margaret/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ohana-delivery.com/guides/matsu/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ohana-delivery.com/guides/smoketree/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ohana-delivery.com/guides/smoketree/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ohana-delivery.com/guides/fuyu/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ohana-delivery.com/guides/lilac/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ohana-delivery.com/guides/lilac/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ohana-delivery.com/guides/viburnum/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ohana-delivery.com/guides/hanashobu/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ohana-delivery.com/guides/ume/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
