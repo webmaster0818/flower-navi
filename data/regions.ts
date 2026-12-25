@@ -404,6 +404,7 @@ export const regions: Region[] = [
       { label: "料金を総額で比較", href: "/compare/ryokin/" },
       { label: "東京の花のサブスク", href: "/regions/tokyo/" },
       { label: "一人暮らし向け", href: "/personas/hitorigurashi-josei/" },
+      { label: "ブルーミー（bloomee）の口コミ・評判", href: "/services/bloomee/" },
     ],
   },
   {
@@ -553,6 +554,7 @@ export const regions: Region[] = [
       { label: "medeluの料金・プラン", href: "/services/medelu/" },
       { label: "hanamekuの料金・プラン", href: "/services/hanameku/" },
       { label: "ポスト投函できる定期便の比較", href: "/compare/post-delivery/" },
+      { label: "ブルーミー（bloomee）の口コミ・評判", href: "/services/bloomee/" },
     ],
     sources: [
       { label: "hanameku 公式 ご利用ガイド（送料とお届け可能地域）", url: "https://hanameku.jp/shop/guide", checkedAt: "2026年11月24日" },
@@ -813,6 +815,7 @@ export const regions: Region[] = [
       { label: "medeluの料金・プラン", href: "/services/medelu/" },
       { label: "hanamekuの料金・プラン", href: "/services/hanameku/" },
       { label: "ポスト投函できる定期便の比較", href: "/compare/post-delivery/" },
+      { label: "ブルーミー（bloomee）の口コミ・評判", href: "/services/bloomee/" },
     ],
     sources: [
       { label: "hanameku 公式 ご利用ガイド（送料とお届け可能地域）", url: "https://hanameku.jp/shop/guide", checkedAt: "2026年11月24日" },
@@ -920,6 +923,7 @@ export const regions: Region[] = [
       { label: "神戸の花のサブスク", href: "/regions/kobe/" },
       { label: "medeluの料金・プラン", href: "/services/medelu/" },
       { label: "ポスト投函できる定期便の比較", href: "/compare/post-delivery/" },
+      { label: "ブルーミー（bloomee）の口コミ・評判", href: "/services/bloomee/" },
     ],
     sources: [
       { label: "hanameku 公式 ご利用ガイド（送料とお届け可能地域）", url: "https://hanameku.jp/shop/guide", checkedAt: "2026年11月24日" },

@@ -63,7 +63,7 @@ const serviceData = [
     frequency: "最初の4回は毎週、その後は毎週 / 隔週",
     minOrders: "4回",
     quality: "あり（定期便は2週間以内の連絡で返金・交換）",
-    url: "/services/bloomee",
+    url: "/services/bloomee/",
     officialUrl: "https://t.felmat.net/fmcl?ak=U4061N.1.A75607J.A135745L",
     highlight: "公式サイトに「お花のお届け実績3,000万本以上（自社調べ）」と表記されています。お試し・グリーンプランはポスト投函で届きます。",
     bestFor: "4本以上の小さな花束をポストで受け取りたい方、4回目以降は週単位で停止・再開したい方",
@@ -86,7 +86,7 @@ const serviceData = [
     frequency: "毎週 / 隔週",
     minOrders: "なし",
     quality: "あり",
-    url: "/services/medelu",
+    url: "/services/medelu/",
     officialUrl: "https://t.felmat.net/fmcl?ak=Z65995.1.I106600F.A135745L",
     highlight: "ポスト投函はMini・Liteが対応し（2026年10月17日公式確認）、送料無料です。748円から始められ、ポスト投函サービスの中でも費用を抑えやすいサービスです。",
     bestFor: "送料無料でポスト投函を利用したい方、費用対効果を重視する方",
@@ -109,7 +109,7 @@ const serviceData = [
     frequency: "毎週 / 14日ごと（ライト）、月1回 / 14日ごと（セルフアレンジ）",
     minOrders: "なし",
     quality: "あり",
-    url: "/services/hanameku",
+    url: "/services/hanameku/",
     officialUrl: "https://t.felmat.net/fmcl?ak=W58911.1.O99396Q.A135745L",
     highlight: "ライトプランはポスト投函、セルフアレンジプランは宅配便で届きます。ライトプランは配送料込みの1,210円です。",
     bestFor: "ポスト投函と宅配便を使い分けたい方、配送頻度を柔軟に選びたい方",
@@ -132,7 +132,7 @@ const serviceData = [
     frequency: "1週・2週・4週ごと（2026年10月17日公式確認）",
     minOrders: "なし",
     quality: "到着後1日以内の連絡で無料交換（2026年10月28日公式確認）",
-    url: "/services/and-plants",
+    url: "/services/and-plants/",
     officialUrl: "https://t.felmat.net/fmcl?ak=U10465Q.1.G147840L.A135745L",
     highlight: "宅配便のみの対応ですが、プロのフローリストによるアレンジが届きます。送料無料で、6〜8本（2026年10月17日公式確認）とボリュームがあります。",
     bestFor: "在宅で受け取れる方、本数の多いプランを選びたい方",
@@ -155,7 +155,7 @@ const serviceData = [
     frequency: "月3回（切り花）・月1〜2回・毎週/隔週などコースにより異なる（2026年10月17日公式確認）",
     minOrders: "なし",
     quality: "花傷み・花折れは連絡で対応（宅配便は到着日中に連絡）（2026年10月27日公式確認）",
-    url: "/services/nihon-sogo-engei",
+    url: "/services/nihon-sogo-engei/",
     officialUrl: "https://nihon-sogo-engei.com/teikibin/",
     highlight: "自社配達便または宅配便で届きます。熟練のスタッフが旬の花・枝ものから選んだ花材が、生け方の手引書付きで届きます（2026年10月27日公式確認）。",
     bestFor: "ポスト投函ではなく自社配達便・宅配便で受け取りたい方、花材を自分で生けたい方",
@@ -797,19 +797,19 @@ export default function PostDeliveryComparisonPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a
-                href="/services/bloomee"
+                href="/services/bloomee/"
                 className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors"
               >
                 bloomeeの詳細を見る
               </a>
               <a
-                href="/services/medelu"
+                href="/services/medelu/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 medeluの詳細を見る
               </a>
               <a
-                href="/services/hanameku"
+                href="/services/hanameku/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 hanamekuの詳細を見る

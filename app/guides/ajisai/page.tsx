@@ -28,6 +28,7 @@ export default function Page() {
         <><strong>茎を大きく斜めに切り、中の白いワタをかき出します</strong>（青山フラワーマーケット・日比谷花壇・FLOWER）。</>,
         <><strong>葉はできるだけ取り除きます</strong>（日比谷花壇・FLOWER）。</>,
         <><strong>花瓶の水は多めにします。</strong>hanamekuは花瓶の5〜7割、FLOWERは5〜8割を目安としています。</>,
+        <><strong>日持ちは、適切に手入れをした場合で3週間が目安です</strong>（クリザール）。</>,
         <><strong>しおれたときは、花の部分を逆さまにして水に3〜4時間沈めます</strong>（FLOWER）。</>,
       ]}
       sections={[
@@ -73,7 +74,7 @@ export default function Page() {
       faq={faq}
       related={<>アジサイの品種では<Link href="/guides/annabelle/" className={a}>アナベルの切り花の手入れ</Link>、ほかの花の水揚げは<Link href="/guides/mizuage/" className={a}>花の水揚げの方法</Link>、花の種類ごとの水の量は<Link href="/guides/kabin-mizu/" className={a}>花瓶の水の量</Link>、延命剤の分量は<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>、同じ水を好む花は<Link href="/guides/shakuyaku/" className={a}>芍薬の切り花の手入れ</Link>をご覧ください。花が届くサービスの内容は<Link href="/services/aoyama-flower-market/" className={a}>青山フラワーマーケットの定期便</Link>と<Link href="/services/flower/" className={a}>FLOWER</Link>をご覧ください。</>}
       headline="紫陽花の切り花を長持ちさせる手入れ｜水揚げ・ワタ取り・しおれたときの戻し方"
-      description="紫陽花（アジサイ）の切り花の手入れを、クリザール・青山フラワーマーケット・日比谷花壇・FLOWER・hanamekuの公式ページで2026年12月4日に確認しました。茎のワタの取り方、花瓶の水の量、しおれた紫陽花の戻し方、日持ちの目安をまとめています。"
+      description="紫陽花（アジサイ）の切り花の手入れを、クリザール・青山フラワーマーケット・日比谷花壇・FLOWER・hanamekuの公式ページで2026年12月4日に確認しました。茎のワタの取り方、花瓶の水の量、しおれた紫陽花の戻し方、適切な手入れで3週間とされる日持ちをまとめています。"
     />
   );
 }

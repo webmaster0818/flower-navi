@@ -444,7 +444,7 @@ export default function BeginnerGuidePage() {
 
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a
-                    href="/services/bloomee"
+                    href="/services/bloomee/"
                     className="inline-block text-center bg-white text-[#2F5B43] font-bold text-sm px-6 py-3 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
                   >
                     bloomeeの詳細レビューを見る
@@ -527,7 +527,7 @@ export default function BeginnerGuidePage() {
 
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a
-                    href="/services/medelu"
+                    href="/services/medelu/"
                     className="inline-block text-center bg-white text-[#2F5B43] font-bold text-sm px-6 py-3 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
                   >
                     medeluの詳細レビューを見る
@@ -794,13 +794,13 @@ export default function BeginnerGuidePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a
-                href="/services/bloomee"
+                href="/services/bloomee/"
                 className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors"
               >
                 bloomeeの詳細を見る
               </a>
               <a
-                href="/services/medelu"
+                href="/services/medelu/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 medeluの詳細を見る
@@ -808,7 +808,7 @@ export default function BeginnerGuidePage() {
             </div>
             <div className="mt-4 flex justify-center gap-4">
               <a
-                href="/compare/cheap"
+                href="/compare/cheap/"
                 className="inline-block text-sm text-[#4A4F49] hover:text-[#2F5B43] transition-colors underline"
               >
                 安い花のサブスクランキングを見る

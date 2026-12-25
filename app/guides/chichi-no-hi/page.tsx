@@ -45,7 +45,7 @@ const articleLd = {
   headline: "父の日に花を贈るなら定期便のギフト｜bloomee 4週分・LIFFT ギフトチケット",
   description: "父の日に花の定期便を贈る方法を、bloomeeとLIFFTの公式サイトで2026年12月2日に確認した料金・届く時期・注意点からまとめています。",
   datePublished: "2026-12-02T00:00:00+09:00",
-  dateModified: "2026-12-02T00:00:00+09:00",
+  dateModified: "2026-12-25T00:00:00+09:00",
   author: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com/about/" },
   publisher: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://ohana-delivery.com/guides/chichi-no-hi/" },
@@ -182,7 +182,7 @@ export default function ChichiNoHiGuidePage() {
             </ol>
             <p className="mt-6 text-sm text-[#4A4F49] leading-relaxed">
               母の日・敬老の日の贈り方は<Link href="/guides/mothers-day/" className={a}>母の日に花のサブスクを贈る</Link>・<Link href="/guides/keirou-no-hi/" className={a}>敬老の日に贈る花のサブスク</Link>、贈り物全般は<Link href="/guides/present/" className={a}>花の定期便をプレゼントに</Link>をご覧ください。
-              届いた花の手入れは<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>にまとめています。
+              bloomee の定期便についての利用者の声は<Link href="/services/bloomee/" className={a}>ブルーミー（bloomee）の口コミ・評判</Link>、届いた花の手入れは<Link href="/guides/enmeizai/" className={a}>切り花延命剤の使い方</Link>にまとめています。
             </p>
           </div>
         </section>
