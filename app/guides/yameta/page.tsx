@@ -293,7 +293,7 @@ export default function YametaGuidePage() {
               ※ 2026年10月30日時点の各社公式情報にもとづいています。ご利用前に、公式サイトにて最新情報をご確認ください。
             </p>
             <p className="text-sm text-[#4A4F49] mt-6 leading-relaxed">
-              表のとおり、いつでも解約できることを重視する場合は、<a href="/services/medelu" className="text-[#2F5B43] underline">medelu</a>が適しています。bloomeeには初回4回の最低受け取り回数があるため、試しに始める場合はまずmedeluを利用し、継続を決めた段階でbloomeeに乗り換える方法をおすすめします。
+              表のとおり、いつでも解約できることを重視する場合は、<a href="/services/medelu/" className="text-[#2F5B43] underline">medelu</a>が適しています。bloomeeには初回4回の最低受け取り回数があるため、試しに始める場合はまずmedeluを利用し、継続を決めた段階でbloomeeに乗り換える方法をおすすめします。
             </p>
           </div>
         </section>
@@ -311,10 +311,10 @@ export default function YametaGuidePage() {
               それでも満足できない場合は、無理に続ける必要はありません。スーパーで花を選ぶ、観葉植物に切り替えるなど、ご自身に合った方法で花のある暮らしをお楽しみください。
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
-              <a href="/services/medelu" className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
+              <a href="/services/medelu/" className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
                 費用を抑えたい方向け medeluを見る
               </a>
-              <a href="/services/hitohana" className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
+              <a href="/services/hitohana/" className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
                 色を選べる HitoHanaを見る
               </a>
             </div>
@@ -344,9 +344,9 @@ export default function YametaGuidePage() {
             <p className="text-xs text-gray-500">当サイトはアフィリエイトプログラムに参加しています。リンク先のサービスで購入等が行われた場合、当サイトが紹介手数料を受け取ることがあります。</p>
             <p className="text-xs text-gray-500 mt-2">掲載情報は2026年10月30日時点のものです。ご利用前に、公式サイトにて最新情報をご確認ください。</p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">&copy; 2026 flowerデリ All rights reserved.</p>
           </div>

@@ -43,7 +43,7 @@ const comparisonData = [
     nameJa: "メデル",
     plans: planRows("medelu"),
     highlight: "全プランが送料込みです（北海道・東北へのLite以上は遠隔地送料140〜240円が加算（2026年10月17日公式確認））。生産者と市場から直接仕入れた花を届けるサービスで（2026年10月21日公式確認）、748円/回から始められます。",
-    url: "/services/medelu",
+    url: "/services/medelu/",
     color: "#2F5B43",
   },
   {
@@ -51,7 +51,7 @@ const comparisonData = [
     nameJa: "アンドプランツ",
     plans: planRows("andplants"),
     highlight: "送料込み1,980円/回から利用できます。フローリストが厳選した季節の花がおまかせで届きます。クール便オプションは別料金（1回550円）です（2026年10月28日公式確認）。",
-    url: "/services/and-plants",
+    url: "/services/and-plants/",
     color: "#6B8E5B",
   },
   {
@@ -59,7 +59,7 @@ const comparisonData = [
     nameJa: "ハナメク",
     plans: planRows("hanameku"),
     highlight: "税込・配送料込みの価格です。ライトプランは1,210円/回で、ポスト投函のため受け取りやすいプランです。",
-    url: "/services/hanameku",
+    url: "/services/hanameku/",
     color: "#8B6F5C",
   },
 ];
@@ -294,14 +294,14 @@ export default function SouryouMuryouPage() {
               本数の多いプランも選びたい場合は<strong>AND PLANTS（1,980円/回）</strong>、本数を重視する場合は<strong>hanamekuのセルフアレンジプラン（1,958円/回）</strong>をおすすめします。なお、hanamekuのセルフアレンジプランは、北海道・北東北・関西・中国・四国・九州へのお届けでは220〜550円の追加送料がかかります。
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
-              <a href="/services/medelu" className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
+              <a href="/services/medelu/" className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
                 medeluの詳細を見る
               </a>
-              <a href="/services/and-plants" className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
+              <a href="/services/and-plants/" className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
                 AND PLANTSの詳細を見る
               </a>
             </div>
-            <a href="/compare/cheap" className="inline-block mt-4 text-sm text-[#4A4F49] hover:text-[#2F5B43] transition-colors underline">
+            <a href="/compare/cheap/" className="inline-block mt-4 text-sm text-[#4A4F49] hover:text-[#2F5B43] transition-colors underline">
               安い花のサブスクの総合比較を見る
             </a>
           </div>
@@ -327,9 +327,9 @@ export default function SouryouMuryouPage() {
             <p className="text-xs text-gray-500">当サイトはアフィリエイトプログラムに参加しています。リンク先のサービスで購入等が行われた場合、当サイトが紹介手数料を受け取ることがあります。</p>
             <p className="text-xs text-gray-500 mt-2">掲載情報は2026年10月30日時点のものです。最新の料金・サービス内容は各公式サイトでご確認ください。</p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">&copy; 2026 flowerデリ All rights reserved.</p>
           </div>

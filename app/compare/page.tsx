@@ -101,8 +101,8 @@ export default function CompareIndexPage() {
           <div className="max-w-3xl mx-auto px-4 text-center">
             <h2 className="text-lg md:text-xl font-bold text-[#1F2420] mb-4">人気のサービスから選ぶ</h2>
             <div className="flex flex-wrap justify-center gap-3">
-              <Link href="/services/medelu" className="bg-[#2F5B43] text-white font-bold px-6 py-3 rounded-lg text-sm hover:opacity-90 transition">medelu（748円・送料無料）</Link>
-              <Link href="/services/bloomee" className="bg-white border border-[#2F5B43] text-[#2F5B43] font-bold px-6 py-3 rounded-lg text-sm hover:bg-[#F6F4EF] transition">bloomee</Link>
+              <Link href="/services/medelu/" className="bg-[#2F5B43] text-white font-bold px-6 py-3 rounded-lg text-sm hover:opacity-90 transition">medelu（748円・送料無料）</Link>
+              <Link href="/services/bloomee/" className="bg-white border border-[#2F5B43] text-[#2F5B43] font-bold px-6 py-3 rounded-lg text-sm hover:bg-[#F6F4EF] transition">bloomee</Link>
               <Link href="/compare/ryokin/" className="bg-white border border-[#2F5B43] text-[#2F5B43] font-bold px-6 py-3 rounded-lg text-sm hover:bg-[#F6F4EF] transition">料金比較表を見る</Link>
             </div>
           </div>

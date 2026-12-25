@@ -416,19 +416,19 @@ export default function MothersDayGuidePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a
-                href="/services/bloomee"
+                href="/services/bloomee/"
                 className="inline-block bg-[#B0694F] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#B07068] transition-colors"
               >
                 bloomeeの詳細を見る
               </a>
               <a
-                href="/services/and-plants"
+                href="/services/and-plants/"
                 className="inline-block bg-white text-[#B0694F] font-bold text-base px-8 py-4 rounded-md border-2 border-[#B0694F] hover:bg-[#F7F1EC] transition-colors"
               >
                 AND PLANTSの詳細を見る
               </a>
               <a
-                href="/services/hitohana"
+                href="/services/hitohana/"
                 className="inline-block bg-white text-[#B0694F] font-bold text-base px-8 py-4 rounded-md border-2 border-[#B0694F] hover:bg-[#F7F1EC] transition-colors"
               >
                 HitoHanaの詳細を見る
@@ -470,9 +470,9 @@ export default function MothersDayGuidePage() {
               bloomee・AND PLANTS・HitoHanaの料金は2026年10月14日に公式サイトで確認した値です。ご利用前に、公式サイトにて最新情報をご確認ください。
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">
               &copy; 2026 flowerデリ All rights reserved.

@@ -266,7 +266,7 @@ export default function KanyouShokubutsuPage() {
                 <p className="text-sm text-[#4A4F49] leading-relaxed mb-3">
                   同じ植物を長く育てたい方に適しています。観葉植物とお花の両方を扱う<strong>AND PLANTS（アンドプランツ）</strong>のように、サイズやおまかせ選定を選べるサービスがあります（料金は公式サイトにてご確認ください）。
                 </p>
-                <Link href="/services/and-plants" className="text-sm text-[#2F5B43] font-medium underline">AND PLANTSの詳細を見る</Link>
+                <Link href="/services/and-plants/" className="text-sm text-[#2F5B43] font-medium underline">AND PLANTSの詳細を見る</Link>
               </div>
               <div className="rounded-md border border-[#DEDAD2] p-6">
                 <p className="text-xs font-bold text-[#2F5B43] mb-2">② レンタル型（定額で交換・メンテナンス）</p>
@@ -308,8 +308,8 @@ export default function KanyouShokubutsuPage() {
           <div className="max-w-3xl mx-auto px-4 text-center">
             <h2 className="text-lg md:text-xl font-bold text-[#1F2420] mb-4">観葉植物・お花を扱うサービスを確認する</h2>
             <div className="flex flex-wrap justify-center gap-3">
-              <Link href="/services/and-plants" className="bg-[#2F5B43] text-white font-bold px-6 py-3 rounded-lg text-sm hover:opacity-90 transition">AND PLANTS（観葉植物・お花）</Link>
-              <Link href="/services/hitohana" className="bg-white border border-[#2F5B43] text-[#2F5B43] font-bold px-6 py-3 rounded-lg text-sm hover:bg-[#F6F4EF] transition">HitoHana</Link>
+              <Link href="/services/and-plants/" className="bg-[#2F5B43] text-white font-bold px-6 py-3 rounded-lg text-sm hover:opacity-90 transition">AND PLANTS（観葉植物・お花）</Link>
+              <Link href="/services/hitohana/" className="bg-white border border-[#2F5B43] text-[#2F5B43] font-bold px-6 py-3 rounded-lg text-sm hover:bg-[#F6F4EF] transition">HitoHana</Link>
               <Link href="/compare/ryokin/" className="bg-white border border-[#2F5B43] text-[#2F5B43] font-bold px-6 py-3 rounded-lg text-sm hover:bg-[#F6F4EF] transition">花のサブスク料金を比較</Link>
             </div>
             <p className="text-sm text-[#4A4F49] mt-5">サービスを絞り込みたい方は、 <Link href="/compare/kanyou-shokubutsu/" className="text-[#2F5B43] font-bold underline">観葉植物のサブスクおすすめ比較</Link> もご覧ください。</p>

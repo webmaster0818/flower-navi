@@ -185,9 +185,9 @@ export default function DanseiGuidePage() {
             </h2>
             <div className="space-y-4">
               {[
-                { name: "medelu", nameJa: "メデル", price: "748円〜", reason: "Mini 748円（税込・送料込み・3〜4本）から、ポスト投函で受け取れます。回数の条件に関する記載はありません。「MODERN」コースはシックな色合いの花が中心です（公式）。", url: "/services/medelu" },
-                { name: "HitoHana", nameJa: "ひとはな", price: "1,320円〜", reason: "6色とおまかせから毎回色を指定でき、部屋に合わせやすいサービスです。Lite 1,320円/回（特商法の1回あたり金額）で、回数の条件はありません。受け取りは宅急便です（ポスト投函ではありません）。", url: "/services/hitohana" },
-                { name: "AND PLANTS", nameJa: "アンドプランツ", price: "1,980円〜", reason: "Standard 1,980円（送料込み・6〜8本）で、解約はいつでも可能です。観葉植物も扱っており、植物と組み合わせやすいサービスです。受け取りは対面です（ポスト投函はありません）。", url: "/services/and-plants" },
+                { name: "medelu", nameJa: "メデル", price: "748円〜", reason: "Mini 748円（税込・送料込み・3〜4本）から、ポスト投函で受け取れます。回数の条件に関する記載はありません。「MODERN」コースはシックな色合いの花が中心です（公式）。", url: "/services/medelu/" },
+                { name: "HitoHana", nameJa: "ひとはな", price: "1,320円〜", reason: "6色とおまかせから毎回色を指定でき、部屋に合わせやすいサービスです。Lite 1,320円/回（特商法の1回あたり金額）で、回数の条件はありません。受け取りは宅急便です（ポスト投函ではありません）。", url: "/services/hitohana/" },
+                { name: "AND PLANTS", nameJa: "アンドプランツ", price: "1,980円〜", reason: "Standard 1,980円（送料込み・6〜8本）で、解約はいつでも可能です。観葉植物も扱っており、植物と組み合わせやすいサービスです。受け取りは対面です（ポスト投函はありません）。", url: "/services/and-plants/" },
               ].map((item, i) => (
                 <div key={i} className="bg-white rounded-md p-5 border border-[#DEDAD2]">
                   <div className="flex items-center gap-3 mb-3">
@@ -270,10 +270,10 @@ export default function DanseiGuidePage() {
               まずは<strong>medelu</strong>の748円プランから始めるか、色を選べる<strong>HitoHana</strong>で好みの花をお試しください。花1本でも、部屋の印象は大きく変わります。
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
-              <a href="/services/medelu" className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
+              <a href="/services/medelu/" className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
                 748円から始める medeluを見る
               </a>
-              <a href="/services/hitohana" className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
+              <a href="/services/hitohana/" className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
                 色が選べる HitoHanaを見る
               </a>
             </div>
@@ -303,9 +303,9 @@ export default function DanseiGuidePage() {
             <p className="text-xs text-gray-500">当サイトはアフィリエイトプログラムに参加しています。リンク先のサービスで購入等が行われた場合、当サイトが紹介手数料を受け取ることがあります。</p>
             <p className="text-xs text-gray-500 mt-2">料金・条件は2026年10月14日に各公式サイトで確認したものです。ご利用前に、公式サイトにて最新情報をご確認ください。</p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">&copy; 2026 flowerデリ All rights reserved.</p>
           </div>

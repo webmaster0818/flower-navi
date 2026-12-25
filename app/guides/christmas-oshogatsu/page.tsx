@@ -110,9 +110,9 @@ export default function ChristmasOshogatsuPage() {
               <p className="text-xs text-gray-500">当サイトはアフィリエイトプログラムに参加しています。リンク先のサービスで購入等が行われた場合、当サイトが紹介手数料を受け取ることがあります。</p>
               <p className="text-xs text-gray-500 mt-2">年末年始の予定は表の確認日、そのほかの掲載情報は2026年10月24日時点のものです。最新の料金・サービス内容・配送日程は、各公式サイトにてご確認ください。</p>
               <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-                <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-                <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-                <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+                <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+                <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+                <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
               </div>
               <p className="text-xs text-gray-500 mt-4">&copy; 2026 flowerデリ All rights reserved.</p>
             </div>

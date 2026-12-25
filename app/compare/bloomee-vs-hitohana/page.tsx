@@ -232,10 +232,10 @@ export default function BloomeeVsHitohanaPage() {
               ただし、ポスト投函で手軽に受け取りたい方や、まずは少ない予算で花のサブスクを体験したい方には<strong>bloomee</strong>が適しています。目的や生活スタイルに合わせてお選びください。
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
-              <a href="/services/hitohana" className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
+              <a href="/services/hitohana/" className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
                 HitoHanaの詳細を見る
               </a>
-              <a href="/services/bloomee" className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
+              <a href="/services/bloomee/" className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
                 bloomeeの詳細を見る
               </a>
             </div>
@@ -265,9 +265,9 @@ export default function BloomeeVsHitohanaPage() {
             <p className="text-xs text-gray-500">当サイトはアフィリエイトプログラムに参加しています。リンク先のサービスで購入等が行われた場合、当サイトが紹介手数料を受け取ることがあります。</p>
             <p className="text-xs text-gray-500 mt-2">掲載情報は2026年10月17日時点のものです。最新の料金・サービス内容は各公式サイトでご確認ください。</p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">&copy; 2026 flowerデリ All rights reserved.</p>
           </div>

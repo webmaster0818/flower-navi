@@ -90,8 +90,8 @@ export default function OsonaePage() {
             <div className="border-2 border-[#2F5B43] rounded-md p-6">
               <p className="font-bold text-[#2F5B43] mb-3">目的別に見たお供えの花の選び方</p>
               <ul className="space-y-2 text-sm text-[#3F443E] leading-relaxed">
-                <li>・<strong>お供え専用商品を確実に用意したい場合や、申し込みやすさを重視する場合</strong>は、当サイト提携の <Link href="/services/bloomee" className="text-[#2F5B43] underline">bloomee</Link>（仏花・お供え専用アレンジ／白を選択可／弔事カード可・<strong>4,060円〜</strong>）または <Link href="/services/and-plants" className="text-[#2F5B43] underline">AND PLANTS</Link>（お供え胡蝶蘭・立て札無料）が適しています。</li>
-                <li>・<strong>お供えの品揃えを重視する場合</strong>は <Link href="/services/hitohana" className="text-[#2F5B43] underline">HitoHana</Link> が胡蝶蘭からスタンド花まで最も充実しています（※当サイトは現時点で未提携のため、内容は公式サイトにてご確認ください）。</li>
+                <li>・<strong>お供え専用商品を確実に用意したい場合や、申し込みやすさを重視する場合</strong>は、当サイト提携の <Link href="/services/bloomee/" className="text-[#2F5B43] underline">bloomee</Link>（仏花・お供え専用アレンジ／白を選択可／弔事カード可・<strong>4,060円〜</strong>）または <Link href="/services/and-plants/" className="text-[#2F5B43] underline">AND PLANTS</Link>（お供え胡蝶蘭・立て札無料）が適しています。</li>
+                <li>・<strong>お供えの品揃えを重視する場合</strong>は <Link href="/services/hitohana/" className="text-[#2F5B43] underline">HitoHana</Link> が胡蝶蘭からスタンド花まで最も充実しています（※当サイトは現時点で未提携のため、内容は公式サイトにてご確認ください）。</li>
                 <li>・<strong>仏壇の花を日常的に絶やさないようにしたい場合</strong>は、日常の切り花定期便で落ち着いた色を選ぶ方法もあります。ただし<strong>白限定のコースや弔事カードはない</strong>ため、お供え専用の用途には上記のサービスが適しています。</li>
                 <li>・お供えの<Link href="/guides/butsudan/" className="text-[#2F5B43] underline">花の選び方</Link>、<Link href="/guides/obon/" className="text-[#2F5B43] underline">お盆</Link>・<Link href="/guides/ohigan/" className="text-[#2F5B43] underline">お彼岸</Link>の時期と手配時期の目安もあわせてご確認ください。</li>
               </ul>
@@ -109,7 +109,7 @@ export default function OsonaePage() {
             <div className="grid gap-4">
               <div className="bg-[#F6F4EF] rounded-md border border-[#DEDAD2] p-5">
                 <p className="font-bold text-[#1F2420] text-sm">1. medelu（メデル）｜定期便 月748円〜（税込・送料込）</p>
-                <p className="mt-2 text-sm text-[#4A4F49] leading-relaxed">日常の定期便として、今回確認した範囲で最も安いサービスです。お供え専用商品ではありませんが、NATURAL系など落ち着いた色のコースを仏花として利用できます。<Link href="/services/medelu" className="text-[#2F5B43] underline">medeluの詳細を見る</Link></p>
+                <p className="mt-2 text-sm text-[#4A4F49] leading-relaxed">日常の定期便として、今回確認した範囲で最も安いサービスです。お供え専用商品ではありませんが、NATURAL系など落ち着いた色のコースを仏花として利用できます。<Link href="/services/medelu/" className="text-[#2F5B43] underline">medeluの詳細を見る</Link></p>
               </div>
               <div className="bg-[#F6F4EF] rounded-md border border-[#DEDAD2] p-5">
                 <p className="font-bold text-[#1F2420] text-sm">2. hanameku（ハナメク）｜定期便 月1,210円〜（税込・送料込）</p>
@@ -117,7 +117,7 @@ export default function OsonaePage() {
               </div>
               <div className="bg-[#F6F4EF] rounded-md border border-[#DEDAD2] p-5">
                 <p className="font-bold text-[#1F2420] text-sm">3. お供え専用商品を単発で頼む場合｜3,960円〜</p>
-                <p className="mt-2 text-sm text-[#4A4F49] leading-relaxed">確認した範囲での最安は、日本総合園芸の白ユリ花束3,960円〜（税込・当サイト未提携）です。申し込みやすさを重視する場合は、当サイト提携の<Link href="/services/bloomee" className="text-[#2F5B43] underline">bloomee</Link>の仏花・お供え専用アレンジ4,060円〜（税込・多くが送料無料・白を選択可）です。</p>
+                <p className="mt-2 text-sm text-[#4A4F49] leading-relaxed">確認した範囲での最安は、日本総合園芸の白ユリ花束3,960円〜（税込・当サイト未提携）です。申し込みやすさを重視する場合は、当サイト提携の<Link href="/services/bloomee/" className="text-[#2F5B43] underline">bloomee</Link>の仏花・お供え専用アレンジ4,060円〜（税込・多くが送料無料・白を選択可）です。</p>
               </div>
             </div>
             <p className="mt-4 text-xs text-[#6B6F6A] leading-relaxed">

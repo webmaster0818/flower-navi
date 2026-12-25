@@ -567,19 +567,19 @@ export default function FiveHundredYenPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a
-                href="/services/medelu"
+                href="/services/medelu/"
                 className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors"
               >
                 1位 medeluの詳細を見る
               </a>
               <a
-                href="/services/hanameku"
+                href="/services/hanameku/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 2位 hanamekuの詳細を見る
               </a>
               <a
-                href="/services/bloomee"
+                href="/services/bloomee/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 3位 bloomeeの詳細を見る
@@ -587,7 +587,7 @@ export default function FiveHundredYenPage() {
               <p className="mt-2 text-xs"><a href="/services/bloomee/" className="text-[#2F5B43] underline">ブルーミーの値段・料金プランと口コミの詳細 →</a></p>
             </div>
             <a
-              href="/compare/cheap"
+              href="/compare/cheap/"
               className="inline-block mt-4 text-sm text-[#4A4F49] hover:text-[#2F5B43] transition-colors underline"
             >
               安い花のサブスク総合ランキングも見る
@@ -636,9 +636,9 @@ export default function FiveHundredYenPage() {
               4社の最安プランの花代・送料・本数・回数の条件は、2026年12月6日に各公式サイトで確認したものです。ご利用前に、公式サイトにて最新情報をご確認ください。
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">
               &copy; 2026 flowerデリ All rights reserved.

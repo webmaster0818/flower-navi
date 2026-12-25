@@ -52,7 +52,7 @@ const giftServices = [
     giftPlan: "最初の4回以降は週単位で停止・再開",
     addressRequired: "必要（申し込み時に入力）",
     messageCard: "送り主の名前を登録可",
-    url: "/services/bloomee",
+    url: "/services/bloomee/",
     officialUrl: "https://t.felmat.net/fmcl?ak=U4061N.1.A75607J.A135745L",
     highlight: "お届け先住所の入力画面で「プレゼントとして送る」を選ぶと、送り主の名前を登録できます（2026年10月20日公式確認）。",
     bestFor: "手軽な価格で贈りたい場合、母の日や誕生日のプレゼント",
@@ -68,7 +68,7 @@ const giftServices = [
     giftPlan: "回数の条件なし（任意で解約）",
     addressRequired: "必要（注文時に指定）",
     messageCard: "定期便は対応なし（2026年10月20日公式確認）",
-    url: "/services/and-plants",
+    url: "/services/and-plants/",
     officialUrl: "https://t.felmat.net/fmcl?ak=U10465Q.1.G147840L.A135745L",
     highlight: "自社拠点でフローリストが制作した花が届きます。送料込みで6〜8本（2026年10月17日公式確認）。初回クーポンあり。",
     bestFor: "おしゃれな花を贈りたい場合、インテリアに関心のある方へのプレゼント、結婚祝いや新築祝い",
@@ -673,13 +673,13 @@ export default function PresentGuidePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a
-                href="/services/bloomee"
+                href="/services/bloomee/"
                 className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors"
               >
                 1位 bloomeeの詳細を見る
               </a>
               <a
-                href="/services/and-plants"
+                href="/services/and-plants/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 2位 AND PLANTSの詳細を見る
@@ -742,9 +742,9 @@ export default function PresentGuidePage() {
               掲載情報は2026年10月30日時点のものです。ご利用前に、公式サイトにて最新情報をご確認ください。
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">
               &copy; 2026 flowerデリ All rights reserved.

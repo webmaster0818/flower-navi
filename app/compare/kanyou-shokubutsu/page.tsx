@@ -490,7 +490,7 @@ export default function KanyouShokubutsuPage() {
                   highlight: "観葉植物と切り花の両方を扱うサービスです。観葉植物は定期便ではなく単品購入で、最大10個の質問から植物を提案する「パーソナル植物診断」と、品種ごとのケアカードがあります（2026年10月28日公式確認）。到着後2週間以内であれば、初期不良による傷みや、ケアカードに従って管理したのに枯れた場合などに交換・返金の対象となります（2026年10月19日公式確認）。",
                   features: ["パーソナル植物診断", "到着後2週間以内の交換・返金対応", "ケアカード付き", "切り花の定期便も提供"],
                   color: "#2F5B43",
-                  url: "/services/and-plants",
+                  url: "/services/and-plants/",
                 },
                 {
                   rank: 2,
@@ -510,7 +510,7 @@ export default function KanyouShokubutsuPage() {
                   highlight: "花の定期便で知られるHitoHanaは、観葉植物の単品購入にも対応しています。個人向けはサブスクではなく購入で、到着時の傷み・破損は到着から7日以内の連絡で返品・交換の対象です。法人向けには、月2回の訪問メンテナンスが付くレンタル「HitoHana Rental Green」があります（2026年10月29日公式確認）。",
                   features: ["価格帯・サイズから選べる", "ギフト対応あり", "到着から7日以内の返品・交換", "法人向けレンタルグリーンあり"],
                   color: "#8B6F5C",
-                  url: "/services/hitohana",
+                  url: "/services/hitohana/",
                 },
               ].map((item) => (
                 <div key={item.rank} className={`bg-white rounded-md overflow-hidden ${item.rank === 1 ? "border-2 border-[#2F5B43]" : "border border-[#DEDAD2]"}`}>
@@ -719,10 +719,10 @@ export default function KanyouShokubutsuPage() {
               花のサブスクと観葉植物サブスクを併用すると、グリーンの落ち着いた雰囲気と花の華やかさの両方を楽しめます。まずは一つのサービスから試し、植物のある暮らしをご検討ください。
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
-              <a href="/services/and-plants" className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
+              <a href="/services/and-plants/" className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors">
                 AND PLANTSの詳細を見る
               </a>
-              <a href="/services/medelu" className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
+              <a href="/services/medelu/" className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
                 花のサブスク medeluを見る
               </a>
             </div>
@@ -752,9 +752,9 @@ export default function KanyouShokubutsuPage() {
             <p className="text-xs text-gray-500">当サイトはアフィリエイトプログラムに参加しています。リンク先のサービスで購入等が行われた場合、当サイトが紹介手数料を受け取ることがあります。</p>
             <p className="text-xs text-gray-500 mt-2">掲載情報は各項目に記載の確認日時点のものです。最新の料金・サービス内容は各公式サイトでご確認ください。</p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">&copy; 2026 flowerデリ All rights reserved.</p>
           </div>

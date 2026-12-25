@@ -56,7 +56,7 @@ const rankingData = [
     frequency: "毎週 / 隔週",
     minOrders: "なし",
     quality: "あり",
-    url: "/services/medelu",
+    url: "/services/medelu/",
     officialUrl: "https://t.felmat.net/fmcl?ak=Z65995.1.I106600F.A135745L",
     highlight: "748円から、送料無料です。ポスト投函のため不在時も受け取れます。回数の条件がなく、始めやすいサービスです。",
     bestFor: "費用を抑えたい一人暮らしの方、初めて花のサブスクを試す方",
@@ -77,7 +77,7 @@ const rankingData = [
     frequency: "毎週 / 隔週",
     minOrders: "4回",
     quality: "あり（定期便は2週間以内の連絡で返金・交換）",
-    url: "/services/bloomee",
+    url: "/services/bloomee/",
     officialUrl: "https://t.felmat.net/fmcl?ak=U4061N.1.A75607J.A135745L",
     highlight: "お届け実績3,000万本以上（公式・自社調べ）です。お試しプラン・グリーンプランはポスト投函で届きます。",
     bestFor: "4本以上の小さな花束から始めたい方、4回目以降は週単位で停止・再開したい方",
@@ -98,7 +98,7 @@ const rankingData = [
     frequency: "毎週 / 隔週（セルフアレンジプランは月1回 / 隔週）",
     minOrders: "初回は解約不可",
     quality: "あり",
-    url: "/services/hanameku",
+    url: "/services/hanameku/",
     officialUrl: "https://t.felmat.net/fmcl?ak=W58911.1.O99396Q.A135745L",
     highlight: "ライトプランは1,210円（税込・配送料込み）です。市場直送（公式表記）で、ライトプランはポスト投函、セルフアレンジプランは宅配便で届きます。",
     bestFor: "鮮度を重視する方、月1回から始めたい方",
@@ -641,19 +641,19 @@ export default function HitorigurashiGuidePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a
-                href="/services/medelu"
+                href="/services/medelu/"
                 className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors"
               >
                 1位 medeluの詳細を見る
               </a>
               <a
-                href="/services/bloomee"
+                href="/services/bloomee/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 2位 bloomeeの詳細を見る
               </a>
               <a
-                href="/services/hanameku"
+                href="/services/hanameku/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 3位 hanamekuの詳細を見る
@@ -704,9 +704,9 @@ export default function HitorigurashiGuidePage() {
               掲載情報は2026年10月17日時点のものです。ご利用前に、公式サイトにて最新情報をご確認ください。
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">
               &copy; 2026 flowerデリ All rights reserved.

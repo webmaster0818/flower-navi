@@ -359,7 +359,7 @@ export default function ButsudanGuidePage() {
                     <span className="text-xs bg-[#EDF1EC] text-[#2F5B43] px-3 py-1 rounded-md">不具合は返金または代品発送（2026年10月27日公式確認）</span>
                   </div>
                   <a
-                    href="/services/bloomee"
+                    href="/services/bloomee/"
                     className="inline-block text-sm text-[#2F5B43] font-medium hover:underline"
                   >
                     bloomeeの詳細レビューを見る →
@@ -395,7 +395,7 @@ export default function ButsudanGuidePage() {
                     <span className="text-xs bg-[#EDF1EC] text-[#2F5B43] px-3 py-1 rounded-md">NATURAL/ANYROOMコース推奨</span>
                   </div>
                   <a
-                    href="/services/medelu"
+                    href="/services/medelu/"
                     className="inline-block text-sm text-[#2F5B43] font-medium hover:underline"
                   >
                     medeluの詳細レビューを見る →
@@ -427,7 +427,7 @@ export default function ButsudanGuidePage() {
                     <span className="text-xs bg-[#EDF1EC] text-[#2F5B43] px-3 py-1 rounded-md">自社配達便・宅配便</span>
                   </div>
                   <a
-                    href="/services/nihon-sogo-engei"
+                    href="/services/nihon-sogo-engei/"
                     className="inline-block text-sm text-[#2F5B43] font-medium hover:underline"
                   >
                     花の定期便の詳細レビューを見る →
@@ -546,19 +546,19 @@ export default function ButsudanGuidePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a
-                href="/services/medelu"
+                href="/services/medelu/"
                 className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors"
               >
                 medeluの詳細を見る
               </a>
               <a
-                href="/services/nihon-sogo-engei"
+                href="/services/nihon-sogo-engei/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 花の定期便の詳細を見る
               </a>
               <a
-                href="/services/bloomee"
+                href="/services/bloomee/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 bloomeeの詳細を見る
@@ -608,9 +608,9 @@ export default function ButsudanGuidePage() {
               掲載情報は2026年10月30日時点のものです。ご利用前に、公式サイトにて最新情報をご確認ください。
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">
               &copy; 2026 flowerデリ All rights reserved.

@@ -226,9 +226,9 @@ export default function PrivacyPolicyPage() {
               当サイトはアフィリエイトプログラムに参加しています。掲載情報は記事執筆時点のものです。ご利用前に、公式サイトにて最新情報をご確認ください。
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <Link href="/terms-of-service" className="hover:text-white transition-colors">利用規約</Link>
-              <Link href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</Link>
-              <Link href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</Link>
+              <Link href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</Link>
+              <Link href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</Link>
+              <Link href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</Link>
             </div>
             <p className="text-xs text-gray-500 mt-4">
               &copy; 2026 flowerデリ All rights reserved.

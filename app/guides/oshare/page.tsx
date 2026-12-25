@@ -57,7 +57,7 @@ const rankingData = [
     minOrders: "なし",
     quality: "到着後1日以内の連絡で無料交換（2026年10月28日公式確認）",
     style: "フローリストのおまかせ",
-    url: "/services/and-plants",
+    url: "/services/and-plants/",
     officialUrl: "https://t.felmat.net/fmcl?ak=U10465Q.1.G147840L.A135745L",
     highlight: "プロのフローリストが花を選定。お花専用のダンボールで配送。観葉植物も取り扱い。送料無料。",
     bestFor: "本数の多いプランを選びたい方、観葉植物にも関心がある方",
@@ -83,7 +83,7 @@ const rankingData = [
     minOrders: "4回",
     quality: "あり（定期便は2週間以内の連絡で返金・交換）",
     style: "季節のブーケ",
-    url: "/services/bloomee",
+    url: "/services/bloomee/",
     officialUrl: "https://t.felmat.net/fmcl?ak=U4061N.1.A75607J.A135745L",
     highlight: "お届け実績3,000万本以上（公式・自社調べ）。ベーシックは8本以上・約25〜30cmで手渡し。",
     bestFor: "毎回異なる季節の花を楽しみたい方、SNSに花の写真を投稿したい方",
@@ -110,7 +110,7 @@ const rankingData = [
     minOrders: "なし",
     quality: "花傷み・花折れは連絡で対応（宅配便は到着日中に連絡）（2026年10月27日公式確認）",
     style: "花瓶生け用の花材",
-    url: "/services/nihon-sogo-engei",
+    url: "/services/nihon-sogo-engei/",
     officialUrl: "https://nihon-sogo-engei.com/teikibin/",
     highlight: "花瓶生け用の花材を月3回届けるコース。自社配達便・宅配便に対応（2026年10月23日公式確認）。",
     bestFor: "届いた花材を自分で生けたい方、月3回のお届けを希望する方",
@@ -697,19 +697,19 @@ export default function OshareGuidePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a
-                href="/services/and-plants"
+                href="/services/and-plants/"
                 className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors"
               >
                 1位 AND PLANTSの詳細を見る
               </a>
               <a
-                href="/services/bloomee"
+                href="/services/bloomee/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 2位 bloomeeの詳細を見る
               </a>
               <a
-                href="/services/nihon-sogo-engei"
+                href="/services/nihon-sogo-engei/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 3位 日本総合園芸の詳細を見る
@@ -760,9 +760,9 @@ export default function OshareGuidePage() {
               掲載情報は2026年10月30日時点のものです。ご利用前に、公式サイトにて最新情報をご確認ください。
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">
               &copy; 2026 flowerデリ All rights reserved.

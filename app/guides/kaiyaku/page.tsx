@@ -51,7 +51,7 @@ const cancellationData = [
     pauseOption: "あり（スキップ・お休み）",
     deadline: "次回お届け予定日の前週木曜日まで（2026年10月30日公式確認）",
     difficulty: "注意事項あり",
-    url: "/services/bloomee",
+    url: "/services/bloomee/",
     officialUrl: "https://t.felmat.net/fmcl?ak=U4061N.1.A75607J.A135745L",
     steps: [
       "マイページ（https://bloomeelife.com/mypage）にログインする",
@@ -77,7 +77,7 @@ const cancellationData = [
     pauseOption: "あり（スキップ / 休止）",
     deadline: "決済日（お届け週の前週金曜日）の前日の木曜日まで（2026年10月17日公式確認）",
     difficulty: "簡単",
-    url: "/services/medelu",
+    url: "/services/medelu/",
     officialUrl: "https://t.felmat.net/fmcl?ak=R9186L.1.31353750.A135745L",
     steps: [
       "medelu公式サイトのマイページにログインする",
@@ -100,7 +100,7 @@ const cancellationData = [
     pauseOption: "あり（スキップ・決済完了前の注文のみ）",
     deadline: "決済完了前まで（決済はお届けの約1週間前）（2026年10月28日公式確認）",
     difficulty: "簡単",
-    url: "/services/and-plants",
+    url: "/services/and-plants/",
     officialUrl: "https://t.felmat.net/fmcl?ak=U10465Q.1.G147840L.A135745L",
     steps: [
       "AND PLANTS公式サイトでアカウントを作成・ログインし、マイページを開く（定期購買の内容の変更はマイページから行います）",
@@ -121,7 +121,7 @@ const cancellationData = [
     pauseOption: "あり（スキップ）",
     deadline: "お届け予定日の10日前まで（公式FAQ・ご利用ガイド）。ライトプランの商品ページは9日前まで（2026年12月5日公式確認）",
     difficulty: "簡単",
-    url: "/services/hanameku",
+    url: "/services/hanameku/",
     officialUrl: "https://t.felmat.net/fmcl?ak=W58911.1.O99396Q.A135745L",
     steps: [
       "hanameku公式サイトのマイページにログインする",
@@ -144,7 +144,7 @@ const cancellationData = [
     pauseOption: "あり（休会フォーム・お届け日の1週間前まで）（2026年10月27日公式確認）",
     deadline: "継続的な中止は月単位。クレジット決済コースは配達週の前週水曜日まで、1回だけの中止は配達日の3日前まで（2026年10月27日公式確認）",
     difficulty: "注意事項あり",
-    url: "/services/nihon-sogo-engei",
+    url: "/services/nihon-sogo-engei/",
     officialUrl: "https://nihon-sogo-engei.com/teikibin/",
     steps: [
       "公式サイトの「コース変更・休会・退会」ページで「退会」を選ぶ（2026年10月27日公式確認）",
@@ -741,13 +741,13 @@ export default function KaiyakuGuidePage() {
                 花サブスク5社の比較（トップページ）
               </a>
               <a
-                href="/compare/cheap"
+                href="/compare/cheap/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 安い花サブスクランキング
               </a>
               <a
-                href="/guides/beginner"
+                href="/guides/beginner/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 初心者向けガイド
@@ -798,9 +798,9 @@ export default function KaiyakuGuidePage() {
               掲載情報は2026年10月30日時点のものです。ご利用前に、各公式サイトにて最新情報をご確認ください。
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">
               &copy; 2026 flowerデリ All rights reserved.

@@ -619,7 +619,7 @@ export default function SeasonalFlowersPage() {
                     <span className="bg-[#EDF1EC] text-[#2F5B43] px-3 py-1 rounded-md">最低受取回数の記載なし</span>
                   </div>
                   <div className="flex flex-col sm:flex-row gap-3">
-                    <a href="/services/medelu" className="inline-block text-center bg-white text-[#2F5B43] font-bold text-sm px-6 py-3 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
+                    <a href="/services/medelu/" className="inline-block text-center bg-white text-[#2F5B43] font-bold text-sm px-6 py-3 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
                       medeluの詳細を見る
                     </a>
                     <a href="https://t.felmat.net/fmcl?ak=Z65995.1.I106600F.A135745L" target="_blank" rel="noopener noreferrer nofollow" className="inline-block text-center bg-[#2F5B43] text-white font-bold text-sm px-6 py-3 rounded-md hover:bg-[#234534] transition-colors">
@@ -647,7 +647,7 @@ export default function SeasonalFlowersPage() {
                     <span className="bg-[#EDF1EC] text-[#2F5B43] px-3 py-1 rounded-md">定期便は2週間以内の連絡で返金・交換</span>
                   </div>
                   <div className="flex flex-col sm:flex-row gap-3">
-                    <a href="/services/bloomee" className="inline-block text-center bg-white text-[#2F5B43] font-bold text-sm px-6 py-3 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
+                    <a href="/services/bloomee/" className="inline-block text-center bg-white text-[#2F5B43] font-bold text-sm px-6 py-3 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
                       bloomeeの詳細を見る
                     </a>
                     <a href="https://t.felmat.net/fmcl?ak=U4061N.1.A75607J.A135745L" target="_blank" rel="noopener noreferrer nofollow" className="inline-block text-center bg-[#2F5B43] text-white font-bold text-sm px-6 py-3 rounded-md hover:bg-[#234534] transition-colors">
@@ -675,7 +675,7 @@ export default function SeasonalFlowersPage() {
                     <span className="bg-[#EDF1EC] text-[#2F5B43] px-3 py-1 rounded-md">宅配便で配送</span>
                   </div>
                   <div className="flex flex-col sm:flex-row gap-3">
-                    <a href="/services/and-plants" className="inline-block text-center bg-white text-[#2F5B43] font-bold text-sm px-6 py-3 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
+                    <a href="/services/and-plants/" className="inline-block text-center bg-white text-[#2F5B43] font-bold text-sm px-6 py-3 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors">
                       AND PLANTSの詳細を見る
                     </a>
                     <a href="https://t.felmat.net/fmcl?ak=U10465Q.1.G147840L.A135745L" target="_blank" rel="noopener noreferrer nofollow" className="inline-block text-center bg-[#2F5B43] text-white font-bold text-sm px-6 py-3 rounded-md hover:bg-[#234534] transition-colors">
@@ -747,19 +747,19 @@ export default function SeasonalFlowersPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a
-                href="/services/medelu"
+                href="/services/medelu/"
                 className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors"
               >
                 medeluの詳細を見る
               </a>
               <a
-                href="/services/bloomee"
+                href="/services/bloomee/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 bloomeeの詳細を見る
               </a>
               <a
-                href="/compare/cheap"
+                href="/compare/cheap/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 料金の安い順に比較する
@@ -816,9 +816,9 @@ export default function SeasonalFlowersPage() {
               掲載情報は2026年10月30日時点のものです。ご利用前に、各公式サイトにて最新情報をご確認ください。
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">
               &copy; 2026 flowerデリ All rights reserved.

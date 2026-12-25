@@ -60,7 +60,7 @@ const rankingData = [
     frequency: "毎週 / 隔週",
     minOrders: "なし",
     quality: "あり",
-    url: "/services/medelu",
+    url: "/services/medelu/",
     officialUrl: "https://t.felmat.net/fmcl?ak=Z65995.1.I106600F.A135745L",
     highlight: "送料込み748円で、当サイトで比較している5サービスの中で最も安い価格です。生産者と市場から直接仕入れた花が届き（2026年10月21日公式確認）、受け取り回数の条件がないため気軽に試せます。",
     bestFor: "費用を抑えて始めたい方、送料込みの費用対効果を重視する方",
@@ -80,7 +80,7 @@ const rankingData = [
     frequency: "毎週 / 14日ごと",
     minOrders: "初回（1回目）は解約不可",
     quality: "あり",
-    url: "/services/hanameku",
+    url: "/services/hanameku/",
     officialUrl: "https://t.felmat.net/fmcl?ak=W58911.1.O99396Q.A135745L",
     highlight: "1,210円（税込・送料込）から始められます。ポスト投函のため受け取りやすいサービスです。",
     bestFor: "1,210円（送料込み）でポストに受け取りたい方",
@@ -100,7 +100,7 @@ const rankingData = [
     frequency: "毎週 / 隔週",
     minOrders: "4回",
     quality: "あり（定期便は2週間以内の連絡で返金・交換）",
-    url: "/services/bloomee",
+    url: "/services/bloomee/",
     officialUrl: "https://t.felmat.net/fmcl?ak=U4061N.1.A75607J.A135745L",
     highlight: "お届け実績3,000万本以上（公式・自社調べ）です。お試し・グリーンプランはポスト投函で届きます。",
     bestFor: "ポスト投函で受け取りたい方、4回以上継続する前提で始められる方",
@@ -120,7 +120,7 @@ const rankingData = [
     frequency: "1週・2週・4週ごと（2026年10月17日公式確認）",
     minOrders: "なし",
     quality: "あり",
-    url: "/services/and-plants",
+    url: "/services/and-plants/",
     officialUrl: "https://t.felmat.net/fmcl?ak=U10465Q.1.G147840L.A135745L",
     highlight: "プロのフローリストによるアレンジが届きます。送料無料で、6〜8本（2026年10月17日公式確認）とボリュームがあります。",
     bestFor: "デザイン性の高いアレンジを求める方、インテリアにこだわる方",
@@ -140,7 +140,7 @@ const rankingData = [
     frequency: "月3回（切り花）・月1〜2回・毎週/隔週などコースにより異なる（2026年10月17日公式確認）",
     minOrders: "なし",
     quality: "あり",
-    url: "/services/nihon-sogo-engei",
+    url: "/services/nihon-sogo-engei/",
     officialUrl: "https://nihon-sogo-engei.com/teikibin/",
     highlight: "40コース以上の定期便を案内しています（公式表記）。花瓶生け・水盤生けのコースは花材が届き、自分で生けて飾ります（2026年10月23日公式確認）。",
     bestFor: "届いた花材を自分で生けたい方、自社配達便の地域にお住まいの方",
@@ -776,19 +776,19 @@ export default function CheapRankingPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
               <a
-                href="/services/medelu"
+                href="/services/medelu/"
                 className="inline-block bg-[#2F5B43] text-white font-bold text-base px-8 py-4 rounded-md hover:bg-[#234534] transition-colors"
               >
                 1位 medeluの詳細を見る
               </a>
               <a
-                href="/services/hanameku"
+                href="/services/hanameku/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 2位 hanamekuの詳細を見る
               </a>
               <a
-                href="/services/bloomee"
+                href="/services/bloomee/"
                 className="inline-block bg-white text-[#2F5B43] font-bold text-base px-8 py-4 rounded-md border-2 border-[#2F5B43] hover:bg-[#EDF1EC] transition-colors"
               >
                 3位 bloomeeの詳細を見る
@@ -840,9 +840,9 @@ export default function CheapRankingPage() {
               掲載情報は2026年10月14日〜28日に各公式サイトで確認したものです。最新の料金・サービス内容は各公式サイトでご確認ください。
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-400">
-              <a href="/terms-of-service" className="hover:text-white transition-colors">利用規約</a>
-              <a href="/privacy-policy" className="hover:text-white transition-colors">プライバシーポリシー</a>
-              <a href="/content-policy" className="hover:text-white transition-colors">記事の制作ポリシー</a>
+              <a href="/terms-of-service/" className="hover:text-white transition-colors">利用規約</a>
+              <a href="/privacy-policy/" className="hover:text-white transition-colors">プライバシーポリシー</a>
+              <a href="/content-policy/" className="hover:text-white transition-colors">記事の制作ポリシー</a>
             </div>
             <p className="text-xs text-gray-500 mt-4">
               &copy; 2026 flowerデリ All rights reserved.
