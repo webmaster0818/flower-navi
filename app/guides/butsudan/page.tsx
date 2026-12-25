@@ -24,7 +24,7 @@ const faqItems = [
   },
   {
     q: "夏場でも仏花は長持ちしますか？",
-    a: "hanamekuは、切り花の寿命の目安を、春と秋は1週間〜10日、夏は3〜5日、冬は10日〜2週間程度と案内しています。毎日の水換えの際に茎の先を1〜2cmほど切ること、直射日光・高温・風の当たる場所を避けることもすすめています（2026年12月25日公式確認）。",
+    a: "夏は水が傷みやすいため、水換えの回数を増やしてください。日比谷花壇は、花瓶の水はできるだけ毎日取り換え、夏場は水が腐りやすいのでこまめに水替えをするよう案内しています（2026年12月7日公式確認）。",
   },
   {
     q: "お盆やお彼岸用の特別な仏花は届きますか？",
@@ -168,29 +168,21 @@ export default function ButsudanGuidePage() {
         <section id="flowers" className="py-12 md:py-16 bg-[#F6F4EF]">
           <div className="max-w-3xl mx-auto px-4">
             <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
-              仏花に使う花と、日持ちのする花
+              仏花・葬儀に使われる花
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8">
-              農林水産省の資料で仏花・葬儀の花として示されている花と、hanamekuが日持ちのする花に挙げている花をご紹介します。
+              農林水産省の資料で、仏花や葬儀の花として示されている花をご紹介します。
             </p>
 
             <div className="grid gap-4 md:grid-cols-2">
               {[
                 {
                   name: "菊（きく）",
-                  desc: "農林水産省の資料では、仏花の花として小菊（黄色など）が示され、お盆や秋の彼岸が小ギクの需要期とされています。hanamekuは、スプレー咲きのマム（菊）を日持ちのする花に挙げています。",
-                },
-                {
-                  name: "カーネーション",
-                  desc: "hanamekuは、つぼみが次々に咲き続けるスプレー咲きのカーネーションを、日持ちのする花に挙げています。",
-                },
-                {
-                  name: "スターチス",
-                  desc: "hanamekuは、ドライフラワーになるスターチスを、長い期間楽しめる花に挙げています。",
+                  desc: "農林水産省の資料では、仏花の花として小菊（黄色など）が示され、お盆や秋の彼岸が小ギクの需要期とされています。",
                 },
                 {
                   name: "百合（ゆり）",
-                  desc: "農林水産省の資料では、葬儀の花として白い鉄砲ユリが示されています。hanamekuは、つぼみが次々に咲き続けるユリを日持ちのする花に挙げています。",
+                  desc: "農林水産省の資料では、葬儀の花として白い鉄砲ユリが示されています。",
                 },
                 {
                   name: "トルコギキョウ",
@@ -211,7 +203,7 @@ export default function ButsudanGuidePage() {
               </p>
             </div>
             <p className="text-xs text-[#6B6F6A] mt-3">
-              出典：<a href="https://www.maff.go.jp/j/seisan/kaki/flower/attach/pdf/index-128.pdf" target="_blank" rel="noopener noreferrer" className="underline">農林水産省「花きの現状について」（令和8年6月・PDF）</a>、<a href="https://hanameku.jp/shop/information/taking-care" target="_blank" rel="noopener noreferrer" className="underline">hanameku「切り花を長持ちさせるには？」</a>をもとに当サイトが要約（2026年12月25日確認）。
+              出典：<a href="https://www.maff.go.jp/j/seisan/kaki/flower/attach/pdf/index-128.pdf" target="_blank" rel="noopener noreferrer" className="underline">農林水産省「花きの現状について」（令和8年6月・PDF）</a>をもとに当サイトが要約（2026年12月25日確認）。
             </p>
           </div>
         </section>
@@ -453,7 +445,7 @@ export default function ButsudanGuidePage() {
                 {
                   step: "ポイント 1",
                   title: "水切りをしてから飾る",
-                  text: "届いた花は、まず茎の根元を水の中で斜めにカット（水切り）してください。hanamekuは、水中で茎を斜めに切る水切りを代表的な水揚げの方法として案内しています。汚れていたり切れにくいハサミは、茎を押しつぶして水が上がりにくくなる原因になるとしています（2026年12月25日公式確認）。",
+                  text: "届いた花は、まず茎の根元を水の中で斜めにカット（水切り）してください。日比谷花壇は、水につけながら切るか、切ったらすぐ水につけるよう案内しています（2026年12月25日公式確認）。",
                 },
                 {
                   step: "ポイント 2",
@@ -468,12 +460,12 @@ export default function ButsudanGuidePage() {
                 {
                   step: "ポイント 4",
                   title: "直射日光・エアコンの風を避ける",
-                  text: "仏壇の置き場所にもご注意ください。hanamekuは、直射日光・高温・エアコンなどの風が当たる場所を避けるよう案内しています。線香の煙に含まれるエチレンも、切り花の老化に影響するとしています（2026年12月25日公式確認）。",
+                  text: "仏壇の置き場所にもご注意ください。直射日光やエアコンの風が当たる位置なら、花立の向きや置き場所を変えてください。",
                 },
                 {
                   step: "ポイント 5",
                   title: "傷んだ花はこまめに取り除く",
-                  text: "花束の中に傷み始めた花があれば、早めに取り除いてください。hanamekuは、萎れ始めた花から出るエチレンが切り花の老化に悪影響を与えるため、枯れた花から順に取り除くよう案内しています（2026年12月25日公式確認）。",
+                  text: "花束の中に傷み始めた花があれば、早めに取り除いてください。水替えのときに、傷んだ花や葉が残っていないかを確かめてください。",
                 },
               ].map((item, i) => (
                 <div key={i} className="bg-[#F6F4EF] rounded-md p-5 border border-[#DEDAD2] flex items-start gap-4">
