@@ -84,7 +84,7 @@ const faqItems = [
   },
   {
     q: "ブルーミーに初回のキャンペーンやクーポンはありますか？",
-    a: "2026年12月15日時点の公式キャンペーンページには、新規ユーザー向けの「初回お届け無料クーポン」（有効期限 2026年12月27日23時59分）が掲載されています。登録時に合言葉をクーポン欄へ入力すると、初回のお届け内容が確定した時点で登録しているプランが初回無料になります。無料になった初回も、最初の4回のうちの1回に数えられます（公式お問い合わせページ）。",
+    a: "新規ユーザー向けの「初回お届け無料クーポン」は、有効期限の2026年12月27日23時59分を過ぎました（期限は2026年12月15日に公式キャンペーンページで確認）。期限の延長や次のクーポンの有無は当サイトで確認できていないため、登録の前に公式キャンペーンページをご確認ください。このクーポンは、登録時に合言葉をクーポン欄へ入力すると、初回が無料になる方式でした。無料になった初回も、最初の4回のうちの1回に数えられます（公式お問い合わせページ）。",
   },
   {
     q: "初回無料や再送のお届けは「最初の4回」に数えられますか？",
@@ -113,7 +113,7 @@ export default function BloomeePage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ブルーミー（bloomee）の口コミ・評判\",\"item\":\"https://ohana-delivery.com/services/bloomee/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"ブルーミー（bloomee）の口コミ・評判\",\"description\":\"ブルーミー（bloomee）の口コミ・評判について、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-15T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/bloomee/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"ブルーミー（bloomee）の口コミ・評判\",\"description\":\"ブルーミー（bloomee）の口コミ・評判について、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-28T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/bloomee/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <Header />
@@ -511,9 +511,9 @@ export default function BloomeePage() {
             <p className="text-xs text-[#6B6F6A] leading-relaxed">
               出典：<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="underline">bloomee公式サイト（料金表・よくある質問）</a>・<a href="https://bloomeelife.com/contacts/law" target="_blank" rel="noopener noreferrer nofollow" className="underline">特定商取引法に基づく表記</a>（いずれも2026年11月22日確認）。料金は変更される場合があるため、お申し込み前に公式サイトでご確認ください。
             </p>
-            <h3 className="text-base font-bold text-[#1F2420] mt-6 mb-2">新規ユーザー向けの初回お届け無料クーポン（2026年12月27日まで）</h3>
+            <h3 className="text-base font-bold text-[#1F2420] mt-6 mb-2">新規ユーザー向けの初回お届け無料クーポン（2026年12月27日で期限終了）</h3>
             <p className="text-sm text-[#4A4F49] leading-relaxed mb-2">
-              公式キャンペーンページには「初回お届け無料クーポン」（有効期限 2026年12月27日23時59分）が掲載され、登録時にクーポン（合言葉）欄へ入力する方式です。初回のお届け内容が確定した時点で登録しているプランが、初回無料になります。無料になった初回も「最初の4回」の1回に数えられます。マイページの合計金額には通常料金が表示されると案内されています。
+              2026年12月15日に公式キャンペーンページで確認した「初回お届け無料クーポン」は、有効期限の2026年12月27日23時59分を過ぎました。期限の延長や次のクーポンの有無は確認できていないため、登録の前に下の公式キャンペーンページをご確認ください。このクーポンは、登録時にクーポン（合言葉）欄へ入力し、初回のお届け内容が確定した時点で登録しているプランが無料になる方式でした。無料になった初回も「最初の4回」の1回に数えられます。
             </p>
             <p className="text-xs text-[#6B6F6A] leading-relaxed">
               出典：<a href="https://bloomeelife.com/lp_series/campaign/new2020" target="_blank" rel="noopener noreferrer nofollow" className="underline">bloomee公式 新規ユーザー向けキャンペーン</a>・<a href="https://bloomeelife.com/" target="_blank" rel="noopener noreferrer nofollow" className="underline">よくある質問</a>・<a href="https://bloomeelife.com/contacts/new" target="_blank" rel="noopener noreferrer nofollow" className="text-[#2F5B43] underline">公式お問い合わせページ</a>（2026年12月15日確認）。
