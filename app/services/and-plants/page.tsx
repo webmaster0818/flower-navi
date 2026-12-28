@@ -9,7 +9,8 @@ import { CompareSection, OfficialPlans, ReviewEvidence, ReviewVerdict } from "@/
 import PageHero from "@/app/components/PageHero";
 
 /* 料金は単一データソース(services.ts)を参照（公式確認済み・ページ間のズレ防止） */
-const S = SERVICES.find((s) => s.id === "andplants")!;
+// 2026-12-29 公式の定期便ページ・返品交換規定・特定商取引法に基づく表記を再確認（料金・条件は変更なし）。確認日はこのページだけ上書きする。
+const S = { ...SERVICES.find((s) => s.id === "andplants")!, verifiedAt: "2026年12月29日" };
 const RE = findReviewEvidence("andplants");
 
 /* ─── FAQ Data ─── */
@@ -28,7 +29,7 @@ const faqItems = [
   },
   {
     q: "AND PLANTSの花の定期便の料金はいくらですか？",
-    a: "2026年10月14日に公式サイトで確認した料金は、スタンダード1,980円（6〜8本）、ミディアム2,980円（8〜10本）、ラージ4,980円（14〜18本）で、いずれも1回あたり送料込みの表記です（クール便オプションは別料金）。",
+    a: "2026年12月29日に公式サイトで確認した料金は、スタンダード1,980円（6〜8本）、ミディアム2,980円（8〜10本）、ラージ4,980円（14〜18本）で、いずれも1回あたり送料込みの表記です（クール便オプションは別料金）。",
   },
   {
     q: "AND PLANTSの花の定期便に回数縛りはありますか？",
@@ -44,27 +45,39 @@ const faqItems = [
   },
   {
     q: "AND PLANTSの初回クーポンはありますか？",
-    a: "花の定期便ページに「初回500円オフクーポンあり」の案内があります。別途、公式LINEを友だち追加してアンケートに回答すると500円OFFクーポンがもらえるという案内もあります（2026年10月15日確認）。適用条件は申込画面でご確認ください。",
+    a: "花の定期便ページに「初回500円オフクーポンあり」の案内があります。別途、公式LINEを友だち追加してアンケートに回答すると500円OFFクーポンがもらえるという案内もあります（2026年12月29日確認）。適用条件は申込画面でご確認ください。",
   },
   {
     q: "AND PLANTSの花の定期便の支払い方法を教えてください。",
-    a: "公式の花の定期便ページでは、クレジットカード・PayPal・Google Pay・Shop Payが案内されています。月額ではなく、お届けの約1週間前にその回の分が決済される都度払いです（2026年10月15日確認）。",
+    a: "公式の花の定期便ページでは、クレジットカード・PayPal・Google Pay・Shop Payが案内されています。月額ではなく、お届けの約1週間前にその回の分が決済される都度払いです（2026年12月29日確認）。",
   },
   {
     q: "夏でも花は傷まずに届きますか？",
-    a: "公式ページでは、配送先の気温を見て主に真夏・真冬にクール便を適用すると案内されています（クール便は別途有料。料金は公式ページに記載なし）。生花の交換申請は到着後1日以内のため、届いたらすぐに状態をご確認ください（2026年10月15日確認）。",
+    a: "公式ページでは、配送先の気温を見て主に真夏・真冬にクール便を適用すると案内されています（クール便は別途有料。料金は公式ページに記載なし）。生花の交換申請は到着後1日以内のため、届いたらすぐに状態をご確認ください（2026年12月29日確認）。",
   },
   {
     q: "AND PLANTSの花の定期便はプレゼントにできますか？",
-    a: "配送先をギフトのお相手、請求先をご自身の住所にすれば贈ることができます。ただし、定期便にはラッピングとメッセージカードは付けられません（2026年10月15日 公式ページで確認）。",
+    a: "配送先をギフトのお相手、請求先をご自身の住所にすれば贈ることができます。ただし、定期便にはラッピングとメッセージカードは付けられません（2026年12月29日 公式ページで確認）。",
   },
   {
     q: "届く曜日は選べますか？",
-    a: "エリアにより異なりますが、金曜日〜日曜日から選べます。2回目以降は初回と同じ曜日のお届けになります（2026年10月15日 公式ページで確認）。",
+    a: "エリアにより異なりますが、金曜日〜日曜日から選べます。2回目以降は初回と同じ曜日のお届けになります（2026年12月29日 公式ページで確認）。",
   },
   {
     q: "AND PLANTSは年末年始も届きますか？",
     a: "公式のお知らせによると、生花の到着は年内が2026年12月28日（月）・29日（火）まで、年始が2027年1月7日（木）・8日（金）からです。一部の商品は年内12月25日〜27日まで、年始1月8日〜11日からとなります。観葉植物は年内12月28日・29日まで、年始1月6日・7日からです。定期便に限った日程の記載はないため、お届け予定日はマイページで確認してください。12月30日〜1月3日は休業で、問い合わせには1月4日から順次対応します（2026年12月16日公式確認）。",
+  },
+  {
+    q: "アンドプランツは高いですか？",
+    a: "口コミには「価格がやや高い」という声があり、公式マガジンの評判記事も、悪い口コミの一つに「値段が高い」を挙げています。観葉植物の代金には、鉢代と植え替えの作業代が含まれます。S〜XLサイズは送料無料です（北海道は＋2,500円）。ほかの店と比べるときは、植物だけの値段ではなく、鉢・植え替え・送料を足した総額で比べてください。花の定期便は1回1,980円から（送料込み）です（2026年12月29日 公式サイトで確認）。",
+  },
+  {
+    q: "アンドプランツは北海道や沖縄、離島にも届きますか？",
+    a: "特定商取引法に基づく表記では、沖縄県と一部の離島へは植物・生花を届けられないとしています（グッズとドライフラワーは届けられます）。北海道へは、S〜XLサイズの観葉植物に2,500円の追加送料がかかります（2026年12月29日確認）。",
+  },
+  {
+    q: "注文したあとに、キャンセルやお届け日の変更はできますか？",
+    a: "公式の返品・交換規定では、キャンセルは購入後1時間以内に問い合わせた場合に受け付けるとしています（即日発送の対応商品を除く）。お届け日や配送先の変更は、観葉植物・ケアグッズ・ドライフラワーが到着日の3日前まで、生花が4日前までです（即日発送の対応商品は変更不可）。花の定期便のスキップは、決済が済む前の注文に限られます（2026年12月29日確認）。",
   },
   {
     q: "AND PLANTSとAND FLOWERの違いは何ですか？",
@@ -84,11 +97,11 @@ const faqItems = [
   },
   {
     q: "アンドプランツの公式サイトにはどんな良い口コミ・悪い口コミが載っていますか？",
-    a: "公式マガジンの評判記事（2026年10月30日付）は、公式サイトに寄せられた声として、悪い口コミに「値段が高い」「樹形を選べないと怖い」「開封したら倒れていた」、良い口コミに「植え替え済みで楽」「梱包が丁寧」「ペットがいても楽しめる」を挙げています。事業者が選んだ観葉植物の口コミで、花の定期便の評価ではありません（2026年12月3日確認）。",
+    a: "公式マガジンの評判記事（2026年10月30日付）は、公式サイトに寄せられた声として、悪い口コミに「値段が高い」「樹形を選べないと怖い」「開封したら倒れていた」、良い口コミに「植え替え済みで楽」「梱包が丁寧」「ペットがいても楽しめる」を挙げています。事業者が選んだ観葉植物の口コミで、花の定期便の評価ではありません（2026年12月29日確認）。",
   },
   {
     q: "アンドプランツの支払い方法と支払いのタイミングは？",
-    a: "特定商取引法に基づく表記では、クレジットカード（Visa・MasterCard・American Express・JCB）、Apple Pay、PayPal、Google Pay、Shop Pay、ペイディ、LINE Pay、PayPay、メルペイ、楽天ペイが案内され、クレジットカードは商品のお届け完了時に課金されます（2026年12月3日確認）。花の定期便のページで案内されていた支払い方法と決済時期は「花の定期便の支払い方法」の質問のとおりで、サイト全体の表記とは異なります。",
+    a: "特定商取引法に基づく表記では、クレジットカード（Visa・MasterCard・American Express・JCB）、Apple Pay、PayPal、Google Pay、Shop Pay、ペイディ、LINE Pay、PayPay、メルペイ、楽天ペイが案内され、クレジットカードは商品のお届け完了時に課金されます（2026年12月29日確認）。花の定期便のページで案内されていた支払い方法と決済時期は「花の定期便の支払い方法」の質問のとおりで、サイト全体の表記とは異なります。",
   },
   {
     q: "定期便を申し込まずにAND FLOWERの花を買えますか？",
@@ -111,7 +124,7 @@ export default function AndPlantsPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"AND PLANTS（アンドプランツ）の評判・口コミ・料金プラン\",\"item\":\"https://ohana-delivery.com/services/and-plants/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"AND PLANTS（アンドプランツ）の評判・口コミ・料金プラン\",\"description\":\"AND PLANTS（アンドプランツ）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-16T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/and-plants/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"AND PLANTS（アンドプランツ）の評判・口コミ・料金プラン\",\"description\":\"AND PLANTS（アンドプランツ）の評判・口コミ・料金プランについて、料金・評判・選び方をご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-29T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/and-plants/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <Header />
@@ -287,12 +300,13 @@ export default function AndPlantsPage() {
               観葉植物の通販としての特徴（アンドプランツの口コミが多く寄せられている分野）
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-6">
-              アンドプランツの口コミの大半は観葉植物の購入者によるものです。公式サイトで確認できる主な特徴は次のとおりです（2026年10月14日確認）。
+              アンドプランツの口コミの大半は観葉植物の購入者によるものです。公式サイトで確認できる主な特徴は次のとおりです（2026年12月29日確認）。
             </p>
             <ul className="text-sm md:text-base text-[#3F443E] space-y-2 mb-4">
               <li>・鉢代・植え替え作業代は観葉植物の代金に含まれています（公式トップ）</li>
-              <li>・観葉植物S/M/Lサイズは送料無料（北海道・沖縄は＋2,500円）。テーブル・ハンギングサイズの送料は880円です（特定商取引法に基づく表記）</li>
+              <li>・観葉植物S/M/L/XLサイズは送料無料（北海道は＋2,500円）。テーブル・ハンギングサイズの送料は1点ごとに880円です。沖縄県と一部の離島へは、植物と生花を届けていません（特定商取引法に基づく表記）</li>
               <li>・観葉植物・グッズは、到着後14日以内であれば写真を添えて交換を相談できます（返品・交換規定）</li>
+              <li>・発送前に届く写真は、状態を確認するためのものです。写真を見たあとに、イメージの違いを理由とした個体の変更やキャンセルはできません。樹形にこだわる場合は、対象商品で有料の「樹形選択サービス」を選べます（返品・交換規定）</li>
             </ul>
             <p className="text-sm text-[#4A4F49] leading-relaxed">
               観葉植物を選ぶ際は、料金や他社との違いを<a href="/guides/kanyou-shokubutsu-ryokin/" className="text-[#2F5B43] underline">観葉植物の通販・レンタルの料金ガイド</a>や<a href="/compare/kanyou-shokubutsu/" className="text-[#2F5B43] underline">観葉植物の比較ページ</a>でもご確認いただけます。
@@ -404,6 +418,7 @@ export default function AndPlantsPage() {
                   <li className="flex items-start gap-2"><span className="text-[#D9BFB1] mt-1 shrink-0">--</span><span>料金を最優先で抑えたい方（medeluやハナメクの方が安価です）</span></li>
                   <li className="flex items-start gap-2"><span className="text-[#D9BFB1] mt-1 shrink-0">--</span><span>ポスト投函で受け取りたい方</span></li>
                   <li className="flex items-start gap-2"><span className="text-[#D9BFB1] mt-1 shrink-0">--</span><span>届いた花をすぐ確認できない方（生花の交換申請は1日以内）</span></li>
+                  <li className="flex items-start gap-2"><span className="text-[#D9BFB1] mt-1 shrink-0">--</span><span>沖縄県や一部の離島で受け取りたい方（植物・生花は配送の対象外）</span></li>
                 </ul>
               </div>
             </div>
