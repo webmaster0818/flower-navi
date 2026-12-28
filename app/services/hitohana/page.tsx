@@ -90,7 +90,7 @@ export default function HitoHanaPage() {
         {/* JSONLD_INJECTED_v1 #0 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"HitoHana（ヒトハナ）の評判・口コミ・料金プラン\",\"item\":\"https://ohana-delivery.com/services/hitohana/\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"HitoHana（ヒトハナ）花のサブスクの料金・頻度・スキップ・解約・口コミ\",\"description\":\"HitoHana（ヒトハナ）のお花の定期便の料金表・お届け頻度・スキップと解約の締切・ギフト・他社との違いを、公式サイトの確認にもとづいてご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-04T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/hitohana/\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"HitoHana（ヒトハナ）花のサブスクの料金・頻度・スキップ・解約・口コミ\",\"description\":\"HitoHana（ヒトハナ）のお花の定期便の料金表・お届け頻度・スキップと解約の締切・ギフト・他社との違いを、公式サイトの確認にもとづいてご説明します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-28T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/services/hitohana/\"}}" }} />
         {/* JSONLD_INJECTED_v1 #2 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
     <div className="flex flex-col min-h-screen">
@@ -122,14 +122,14 @@ export default function HitoHanaPage() {
         <PageHero path="/services/hitohana/" services={[{ slug: "hitohana", name: "HitoHana（ヒトハナ）" }]}>
           <div className="max-w-5xl mx-auto px-4 text-center">
             <p className="text-sm text-[#2F5B43] font-medium mb-3 tracking-wide">
-              花のサブスク個別レビュー｜2026年11月22日更新
+              花のサブスク個別レビュー｜2026年12月28日更新
             </p>
             <h1 className="text-2xl md:text-4xl font-bold text-[#1F2420] mb-4 leading-tight">
-              ヒトハナ（HitoHana）花のサブスク<br className="hidden md:block" />
+              ひとはな（HitoHana・ヒトハナ）花のサブスク<br className="hidden md:block" />
               運営会社・料金表・頻度・スキップ・解約を公式確認
             </h1>
             <p className="text-sm md:text-base text-[#4A4F49] mb-6 max-w-2xl mx-auto leading-relaxed">
-              ヒトハナ（HitoHana）は、<strong>株式会社Beer and Tech（埼玉県さいたま市大宮区・代表取締役 森田憲久）が運営する</strong>花と植物の通販サイトで、観葉植物・フラワーギフト・胡蝶蘭と「お花の定期便」を扱っています（運営会社は公式の特定商取引法に基づく表記と国税庁 法人番号公表サイトで2026年10月21日に確認）。
+              ひとはな（HitoHana・ヒトハナ）は、<strong>株式会社Beer and Tech（埼玉県さいたま市大宮区・代表取締役 森田憲久）が運営する</strong>花と植物の通販サイトで、観葉植物・フラワーギフト・胡蝶蘭と「お花の定期便」を扱っています（運営会社は公式の特定商取引法に基づく表記と国税庁 法人番号公表サイトで2026年10月21日に確認）。
               当サイトでは、色とボリュームを選べる花のサブスク（お花の定期便）の料金・お届け頻度・スキップと解約の締切・ギフト・口コミの傾向と、bloomee・medeluなど他社との違いを、2026年10月18日に公式サイトで確認した情報にもとづいてご説明します。
             </p>
             <div className="flex flex-wrap justify-center gap-4 md:gap-6 mb-6">

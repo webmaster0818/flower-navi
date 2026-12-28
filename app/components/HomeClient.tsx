@@ -117,11 +117,11 @@ const services = [
     ],
     shipping: "込み（北海道・東北のLite以上は遠隔地送料あり）",
     deliveryMethod: "ポスト投函（Mini・Lite）／宅配（Lite+・Basic）",
-    cancellation: "最低回数の公式記載なし（決済日前日の木曜までに解約）",
+    cancellation: "最低回数の縛りなし（公式に明記。決済日前日の木曜までに解約）",
     pros: [
       "Mini 748円（税込・送料込み）から始められる",
       "部屋のテイストに合わせてコースを選べる",
-      "最低回数の公式記載なし。スキップは3回先まで",
+      "最低回数の縛りなし（公式に明記）。スキップは3回先まで",
       "枯れていたら送料を含め全額返金（到着当日中に写真で申請）",
     ],
     cons: [
@@ -401,7 +401,7 @@ export default function HomeClient() {
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-6">
               送料込みの1回あたりの料金で比べると、最も安いのは{shortName(COMPARE_ROWS[0].name)}の{COMPARE_ROWS[0].cheapest.name} {COMPARE_ROWS[0].cheapest.price.toLocaleString("ja-JP")}円です。
               bloomeeは花代980円が最安ですが送料385円が別にかかり、送料込みでは1,365円になります。
-              回数の条件は、medelu・AND PLANTSが最低回数の記載なし、bloomeeが最初の4回の受け取りが前提、hanamekuが初回（1回目）の解約不可です。
+              回数の条件は、medelu・AND PLANTSが回数の縛りなし、bloomeeが最初の4回の受け取りが前提、hanamekuが初回（1回目）の解約不可です。
             </p>
             <div className="grid sm:grid-cols-2 gap-3 text-sm">
               {[
