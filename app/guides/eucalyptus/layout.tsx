@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
-const title = "ユーカリの切り花の手入れ｜水の量・新芽の扱い・日持ちの目安を公式で確認【2026年】｜flowerデリ";
-const description = "ユーカリの切り花の手入れを、hanamekuとFLOWERの公式ページで2026年12月5日に確認しました。浅水で生ける案内、枯れやすい新芽の扱い、水揚げの方法、季節ごとの日持ちの目安、ペットへの注意をまとめています。";
+const title = "ユーカリの切り花の水の量は浅水｜日持ちの目安とスワッグにした場合の期間・新芽の扱い【2026年】｜flowerデリ";
+const description = "ユーカリの切り花は浅水で生けます（hanameku・FLOWERの案内）。日持ちの目安は春〜夏で3週間ほど、秋〜冬で1か月くらいです（hanameku）。スワッグにした場合の日持ち、枯れやすい新芽の扱い、水揚げの方法、ペットへの注意も公式ページで確認してまとめています。";
 
 export const metadata: Metadata = {
   title,

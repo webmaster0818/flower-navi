@@ -130,6 +130,13 @@ export const SRC1205B = {
 } as const;
 
 // 2026-12-05（20:00 の回）に開いて確認した公式ページ（guides/flower-knife・eucalyptus・dracaena・clematis・habotan で使用）
+// 2026-12-29 に開いて確認した公式の読みもの・商品ページ（guides/eucalyptus・kasumisou で使用。スワッグ・ドライフラワーの日持ち）
+export const SRC1229 = {
+  apSwag: "https://andplants.jp/blogs/magazine/whats-swag",
+  apDry: "https://andplants.jp/blogs/magazine/dryflower-howtomake",
+  apDryBouquet: "https://andplants.jp/products/dryflower-vase-yellow",
+} as const;
+
 export const SRC1205C = {
   afmKnife: `${AFM}008.html`,
   afmScissors: `${AFM}006.html`,
