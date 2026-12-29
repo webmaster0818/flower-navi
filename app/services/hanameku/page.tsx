@@ -102,7 +102,7 @@ export default function HanamekuPage() {
             </p>
             <h1 className="text-2xl md:text-4xl font-bold text-[#1F2420] mb-4 leading-tight">
               ハナメク（hanameku）の口コミ・評判<br className="hidden md:block" />
-              良い口コミ・悪い口コミと1,210円の料金・解約を検証
+              良い口コミ・悪い口コミと1,210円の料金・初回解約不可の注意点
             </h1>
             <p className="text-sm md:text-base text-[#4A4F49] mb-8 max-w-2xl mx-auto leading-relaxed">
               当サイトでは、1,210円（税込・送料込）でポストに届く花の定期便「ハナメク（hanameku）」の口コミ・評判を、SNS投稿を引用したレビュー記事の出典を明記して整理しています。料金・初回解約不可のルール・締切・品質保証は、{S.verifiedAt}に公式サイトで確認した値にもとづいてご説明します。

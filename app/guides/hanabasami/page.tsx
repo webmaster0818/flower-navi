@@ -8,6 +8,8 @@ import PageHero from "@/app/components/PageHero";
 // 茎の切り方はクリザール（管理ポイント）・青山フラワーマーケット（定期便FAQ）・LIFFT（定期便FAQ）の公式案内から。
 // 当サイトは使用・試用していないため、切れ味などの評価は書かない。いずれも提携先ではない（購入リンクは公式ページへの出典リンクのみ）。
 const V = "2026年12月2日";
+// アルスの4製品（価格・全長・刃長・質量・材質）は 2026-12-29 に再確認し、変更なし。
+const VA = "2026年12月29日";
 const ARS_CAT = "https://www.ars-shop.net/c/bun/bun-hanabasami";
 const SAKAGEN = "https://www.sakagen.co.jp/product/ikebana/";
 const CHRYSAL_TIPS = "https://www.chrysal.com/ja/tips/what-are-best-cut-flower-care-tips-consumers";
@@ -40,7 +42,7 @@ const faqItems = [
   },
   {
     q: "いちばん安い花ばさみはどれですか？",
-    a: "本ページで比較したアルスの4本では、クラフトチョキ FW-330H の2,695円（税込）が最も安く、重さも50gで最も軽量です。最も高いのは業務用花はさみフルール FP-17 の4,565円（税込）です（アルス公式オンラインショップ・2026年12月2日確認）。送料は購入金額や地域によって異なります。",
+    a: "本ページで比較したアルスの4本では、クラフトチョキ FW-330H の2,695円（税込）が最も安く、重さも50gで最も軽量です。最も高いのは業務用花はさみフルール FP-17 の4,565円（税込）です（アルス公式オンラインショップ・2026年12月29日確認）。送料は購入金額や地域によって異なります。",
   },
 ];
 
@@ -116,7 +118,7 @@ export default function HanabasamiGuidePage() {
         <section className="py-12 md:py-16 bg-[#F6F4EF]">
           <div className="max-w-5xl mx-auto px-4">
             <h2 className={h2}>アルスの花ばさみ4本の比較表</h2>
-            <p className="text-xs text-[#6B6F6A] mb-6">※アルス公式オンラインショップの各商品ページを当サイトが{V}に確認した内容です。価格は税込の販売価格で、送料は含みません。</p>
+            <p className="text-xs text-[#6B6F6A] mb-6">※アルス公式オンラインショップの各商品ページを当サイトが{VA}に確認した内容です。価格は税込の販売価格で、送料は含みません。</p>
             <div className="overflow-x-auto">
               <table className="w-full text-xs md:text-sm border border-[#DEDAD2] bg-white rounded-md overflow-hidden">
                 <thead className="bg-[#F3EDE4]">
@@ -146,7 +148,7 @@ export default function HanabasamiGuidePage() {
               </table>
             </div>
             <p className="mt-4 text-xs text-[#6B6F6A] leading-relaxed">
-              出典：<a href={ARS_CAT} {...ext} className={a}>アルス公式オンラインショップ 花鋏</a>と各商品ページ（{V}確認）。同じ一覧には、このほか限定カラーや革ケースとのセット、ガーデニング用のはさみも掲載されています。
+              出典：<a href={ARS_CAT} {...ext} className={a}>アルス公式オンラインショップ 花鋏</a>と各商品ページ（{VA}確認）。同じ一覧には、このほか限定カラーや革ケースとのセット、ガーデニング用のはさみも掲載されています。
             </p>
           </div>
         </section>

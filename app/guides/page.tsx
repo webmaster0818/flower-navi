@@ -21,7 +21,7 @@ const groups: { heading: string; note: string; items: { href: string; label: str
     items: [
       { href: "/guides/beginner/", label: "花サブスク初心者ガイド", desc: "サービスの選び方から申し込み、最初の受け取りまでの流れを解説します。" },
       { href: "/guides/merit-demerit/", label: "メリット・デメリット", desc: "メリット7つとデメリット5つを挙げ、向いている方と向いていない方を整理します。" },
-      { href: "/guides/shoboi/", label: "「しょぼい」「ひどい」という評判の検証", desc: "実際に届く花の本数と品質を検証し、期待との差が生じる要因を説明します。" },
+      { href: "/guides/shoboi/", label: "「しょぼい」「ひどい」という評判の検証", desc: "届く花の本数と送料込みの料金を公式サイトの値で並べ、期待との差が生じる要因を説明します。" },
       { href: "/guides/yameta/", label: "やめた理由5選", desc: "飽きた、費用に見合わない、花が好みでないといった理由を取り上げ、続けるかどうかの判断基準をまとめています。" },
       { href: "/guides/kaiyaku/", label: "解約方法まとめ", desc: "主要サービスの解約手順と、締め日・違約金に関する注意点を解説します。" },
     ],

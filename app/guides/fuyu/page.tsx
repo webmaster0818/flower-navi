@@ -40,7 +40,7 @@ export default function Page() {
             ["FLOWER", "直射日光やエアコンの風が直接当たる場所を避け、なるべく涼しい場所に飾ると長く楽しめる（ライラックの案内）"],
           ]} />
           <p>4社とも「暖房の風や熱を避ける」点で一致しています。そのうえで、温度は低めのほうがよいとしつつ、凍るほどの寒さは避けるよう案内しているのがハイポネックスです。夜間に暖房を切る部屋では、窓際など冷え込みやすい場所から花瓶を離しておくと安心です。</p>
-          <p className="text-xs text-[#6B6F6A]">出典：<Src href={S.hyponex}>ハイポネックス「切り花を長持ちさせるには？」</Src>／<Src href={S.hibiyaSweetpea}>日比谷花壇「季節の花と緑を楽しむ 12月 スイートピー」</Src>・<Src href={S.hibiyaPansy}>「2月 パンジー」</Src>（いずれも2016〜2017年掲載のページ）／<Src href={S.chrysalHome}>クリザール「ご家庭で切り花を長く楽しむための管理ポイントは？」</Src>／<Src href={S.flowerLilac}>FLOWER「やさしく香るライラックのお世話方法をご紹介」</Src></p>
+          <p className="text-xs text-[#6B6F6A]">出典：<Src href={S.hyponex}>ハイポネックス「切り花を長持ちさせるには？」</Src>／<Src href={S.hibiyaSweetpea}>日比谷花壇「自宅に飾る12月のスイートピー」</Src>・<Src href={S.hibiyaPansy}>「自宅に飾る2月のパンジー」</Src>／<Src href={S.chrysalHome}>クリザール「ご家庭で切り花を長く楽しむための管理ポイントは？」</Src>／<Src href={S.flowerLilac}>FLOWER「やさしく香るライラックのお世話方法をご紹介」</Src></p>
         </> },
         { title: "生ける水の温度と水換えの間隔", body: <>
 <CareTable head={["項目", "公式の記載"]} rows={[

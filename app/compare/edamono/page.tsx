@@ -7,7 +7,10 @@ import PageHero from "@/app/components/PageHero";
 // SiKiTO：枝もの定期便ページ（FAQ 含む）と S/M/L の商品ページ。FLOWER：季節の枝もの定期便ページ（flowr.is/subscription/branch）。
 // 青山花茂：季節の枝もの定期便ページと「送料・お支払い方法」（通常商品の地域別送料。定期便に同じ送料がかかるとは書かれていないため参考値として扱う）。
 // 年間の支払額は当サイトの計算（4週に1回＝年13回、月1回＝年12回）。どの社も当サイトの提携先ではない（申し込みリンクなし）。
+// 2026-12-29：青山花茂の定期便ページと送料ページを再確認し、対象地域（沖縄・離島は不可）・スキップの締切・途中解約・窓口電話を訂正。
+// 同日、SiKiTO と FLOWER は確認していない（V のまま）。
 const V = "2026年12月1日";
+const VH = "2026年12月29日";
 const SIKITO = "https://sikito.com/pages/edamono-sbsc-service";
 const SIKITO_S = "https://sikito.com/products/edamono-subsc-75";
 const SIKITO_M = "https://sikito.com/products/edamono-subsc-all";
@@ -44,11 +47,11 @@ const faqItems = [
   },
   {
     q: "北海道や沖縄にも届きますか？",
-    a: "SiKiTOは、都内から配送に3日以上かかる離島地域（沖縄を含む）は対象外で、北海道は12月中旬〜3月上旬頃のお届けを停止しています。FLOWERは沖縄・離島エリアが対象外です（FLOWER公式サイトトップのよくある質問）。青山花茂の枝もの定期便は対象地域を「全国」としています（いずれも2026年12月1日確認）。",
+    a: "SiKiTOは、都内から配送に3日以上かかる離島地域（沖縄を含む）は対象外で、北海道は12月中旬〜3月上旬頃のお届けを停止しています。FLOWERは沖縄・離島エリアが対象外です（FLOWER公式サイトトップのよくある質問）。青山花茂の枝もの定期便も、沖縄県と離島は申し込みを受け付けていません。北海道の除外は案内されていません（SiKiTO・FLOWERは2026年12月1日、青山花茂は2026年12月29日確認）。",
   },
   {
     q: "1回だけ試すことはできますか？",
-    a: "SiKiTOは最低契約期間がなく、「1回だけのお試しもOK」と案内しています。FLOWERは「違約金なし・いつでも解約OK」とし、スキップと解約は次回発送の3日前の正午まで受け付けています。青山花茂の枝もの定期便ページには、解約の締切の記載はありませんでした。申し込み前に問い合わせ窓口（電話 03-3400-0871・受付10時〜17時）で確認してください。",
+    a: "SiKiTOは最低契約期間がなく、「1回だけのお試しもOK」と案内しています。FLOWERは「違約金なし・いつでも解約OK」とし、スキップと解約は次回発送の3日前の正午まで受け付けています。青山花茂も最低契約期間がなく、途中で解約できます。解約は電話（03-6433-9187・受付9時〜17時・日曜定休）か問い合わせフォームで連絡します（2026年12月29日確認）。",
   },
   {
     q: "枝ものを飾る花器は何を選べばよいですか？",
@@ -60,9 +63,9 @@ const articleLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "枝もの定期便の比較｜SiKiTO・FLOWER・青山花茂の料金・長さ・送料・解約",
-  description: "枝もの定期便3サービスの料金・枝の長さ・頻度・追加料金・締切を2026年12月1日に公式サイトで確認し、1年間の支払額を試算して比較しています。",
+  description: "枝もの定期便3サービスの料金・枝の長さ・頻度・追加料金・締切を2026年12月に公式サイトで確認し、1年間の支払額を試算して比較しています。",
   datePublished: "2026-12-01T00:00:00+09:00",
-  dateModified: "2026-12-01T00:00:00+09:00",
+  dateModified: "2026-12-29T00:00:00+09:00",
   author: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com/about/" },
   publisher: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://ohana-delivery.com/compare/edamono/" },
@@ -98,13 +101,13 @@ export default function EdamonoComparePage() {
             <nav className="text-xs text-[#8a8a8a] mb-4">
               <Link href="/" className="hover:underline">ホーム</Link> / <Link href="/compare/" className="hover:underline">比較</Link> / <span className="text-[#4A4F49]">枝もの定期便</span>
             </nav>
-            <p className="text-sm text-[#2F5B43] font-medium mb-3 tracking-wide">枝もの定期便の比較｜{V}公式確認</p>
+            <p className="text-sm text-[#2F5B43] font-medium mb-3 tracking-wide">枝もの定期便の比較｜2026年12月公式確認</p>
             <h1 className="text-2xl md:text-4xl font-bold text-[#1F2420] mb-4 leading-tight">
               枝もの定期便の比較<br className="hidden md:block" />
               SiKiTO・FLOWER・青山花茂の料金・長さ・送料・解約
             </h1>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed">
-              桜やドウダンツツジなどの枝もの（枝物）を自宅に届ける定期便を、当サイトが{V}に各社の公式サイトで確認しました。
+              桜やドウダンツツジなどの枝もの（枝物）を自宅に届ける定期便を、当サイトが2026年12月に各社の公式サイトで確認しました。
               1回の料金だけでなく、<strong>枝の長さ・お届け頻度・地域や季節による追加料金・スキップと解約の締切</strong>をそろえ、1年間続けた場合の支払額を試算しています。
             </p>
           </div>
@@ -113,7 +116,7 @@ export default function EdamonoComparePage() {
         <section className="py-10 md:py-14 bg-white">
           <div className="max-w-3xl mx-auto px-4">
             <div className="border-2 border-[#2F5B43] rounded-md p-6">
-              <p className="font-bold text-[#2F5B43] mb-3">枝もの定期便3サービスの違い（{V}公式確認）</p>
+              <p className="font-bold text-[#2F5B43] mb-3">枝もの定期便3サービスの違い（2026年12月公式確認）</p>
               <ul className="space-y-2 text-sm text-[#3F443E] leading-relaxed">
                 <li>・<strong>1回の料金が最も安い</strong>のは SiKiTO の Sプラン（75cm程度）3,500円（送料・税込）です。FLOWER は3,520円（税込・送料無料）で、差は20円です。</li>
                 <li>・<strong>地域と季節の追加料金</strong>が分かれ目です。SiKiTO は北海道・青森県・中国・四国・九州で1回200円、FLOWER は5〜10月頃のクール便で1回330円が加わります。</li>
@@ -128,7 +131,7 @@ export default function EdamonoComparePage() {
         <section className="py-12 md:py-16 bg-[#F6F4EF]">
           <div className="max-w-5xl mx-auto px-4">
             <h2 className={h2}>枝もの定期便の料金・長さ・頻度の比較表</h2>
-            <p className="text-xs text-[#6B6F6A] mb-6">※各社の公式サイトを当サイトが{V}に確認した内容です。料金は1回のお届けあたりの金額です。最新の内容は各社の公式サイトにてご確認ください。</p>
+            <p className="text-xs text-[#6B6F6A] mb-6">※各社の公式サイトを当サイトが確認した内容です（SiKiTO・FLOWERは{V}、青山花茂は{VH}）。料金は1回のお届けあたりの金額です。最新の内容は各社の公式サイトにてご確認ください。</p>
             <div className="overflow-x-auto">
               <table className="w-full text-xs md:text-sm border border-[#DEDAD2] bg-white rounded-md overflow-hidden">
                 <thead className="bg-[#F3EDE4]">
@@ -156,7 +159,7 @@ export default function EdamonoComparePage() {
               </table>
             </div>
             <p className="mt-4 text-xs text-[#6B6F6A] leading-relaxed">
-              出典：<a href={SIKITO} {...ext} className={a}>SiKiTO 枝もの定期便</a>・<a href={SIKITO_S} {...ext} className={a}>Sプラン</a>・<a href={SIKITO_M} {...ext} className={a}>Mプラン</a>・<a href={SIKITO_L} {...ext} className={a}>Lプラン</a>／<a href={FLOWER} {...ext} className={a}>FLOWER 季節の枝もの定期便</a>／<a href={HANAMO} {...ext} className={a}>青山花茂 季節の枝もの定期便</a>（いずれも{V}確認）。
+              出典：<a href={SIKITO} {...ext} className={a}>SiKiTO 枝もの定期便</a>・<a href={SIKITO_S} {...ext} className={a}>Sプラン</a>・<a href={SIKITO_M} {...ext} className={a}>Mプラン</a>・<a href={SIKITO_L} {...ext} className={a}>Lプラン</a>／<a href={FLOWER} {...ext} className={a}>FLOWER 季節の枝もの定期便</a>／<a href={HANAMO} {...ext} className={a}>青山花茂 季節の枝もの定期便</a>（SiKiTO・FLOWERは{V}、青山花茂は{VH}確認）。
             </p>
           </div>
         </section>
@@ -201,7 +204,7 @@ export default function EdamonoComparePage() {
             </div>
             <ul className="mt-4 space-y-2 text-xs text-[#6B6F6A] leading-relaxed">
               <li>※1回あたりでは SiKiTO が最安ですが、「4週に1回」は1年に13回となるため、年間の支払額では FLOWER（月1回）を上回ります。届く回数が1回多い点もあわせてご判断ください。</li>
-              <li>※青山花茂の枝もの定期便ページには「税込・送料別」とあり、送料の金額は記載されていません。同社の「送料・お支払い方法」ページにある通常商品の地域別送料（東京都1,100円・本州〔東京都・中国地方を除く〕1,980円・中国・四国2,200円・北海道・九州2,750円・沖縄県3,300円、いずれも税込）が定期便に適用されるかは、申し込み時にご確認ください（<a href={HANAMO_POST} {...ext} className={a}>送料・お支払い方法</a>・{V}確認）。</li>
+              <li>※青山花茂の枝もの定期便ページには「税込・送料別」とあり、送料の金額は記載されていません。同社の「送料・お支払い方法」ページにある通常商品の地域別送料（東京都1,100円・本州〔東京都・中国地方を除く〕1,980円・中国・四国2,200円・北海道・九州2,750円、いずれも税込）が定期便に適用されるかは、申し込み時にご確認ください（<a href={HANAMO_POST} {...ext} className={a}>送料・お支払い方法</a>・{VH}確認）。</li>
             </ul>
           </div>
         </section>
@@ -238,9 +241,11 @@ export default function EdamonoComparePage() {
                 <li>・東京・北青山の生花店で、いけばな花材の専門部門を持つ青山花茂本店のサービスです。ベーシック（レギュラー80cm程度・ロング100〜120cm程度）とプレミアム（100〜120cm程度）の2プランがあります。</li>
                 <li>・お届けは<strong>水曜か土曜</strong>で、頻度は隔週（第1・第3週）か月1回（第1週）です。最短で申し込み日の7日後から届きます。時間帯は午前中か午後から選べます（午前中に届けられない地域あり）。</li>
                 <li>・品種は指定できません。お届け例として、ベーシックではアオモジ・雪柳・桃・ドウダンツツジ・馬酔木（アセビ）など、プレミアムでは南天（実付）・花木瓜・石化柳・雲龍柳などが挙げられています。</li>
-                <li>・料金は税込・送料別です。定期便ページには送料の金額とスキップ・解約の締切の記載がないため、申し込み前に確認が必要です。</li>
+                <li>・<strong>スキップの連絡はお届け予定日の3日前17時まで</strong>です。過ぎると、花代の全額か半額（発送日以降は送料も）をキャンセル料として請求される場合があります。</li>
+                <li>・最低契約期間はなく、途中で解約できます。解約とコースの変更は、電話（03-6433-9187・9時〜17時・日曜定休）か問い合わせフォームで連絡します。</li>
+                <li>・料金は税込・送料別で、支払いはクレジットカードです。定期便ページには送料の金額の記載がないため、申し込み前に確認が必要です。<strong>沖縄県と離島は申し込めません</strong>。</li>
               </ul>
-              <p className="mt-2 text-xs text-[#6B6F6A]">出典：<a href={HANAMO} {...ext} className={a}>青山花茂 季節の枝もの定期便</a>（{V}確認）</p>
+              <p className="mt-2 text-xs text-[#6B6F6A]">出典：<a href={HANAMO} {...ext} className={a}>青山花茂 季節の枝もの定期便</a>（{VH}確認）</p>
             </div>
           </div>
         </section>
@@ -251,8 +256,8 @@ export default function EdamonoComparePage() {
             <ul className="space-y-3 text-sm text-[#3F443E] leading-relaxed">
               <li>・<strong>テーブルや棚に飾る80cm前後の枝を、費用を抑えて続けたい</strong>：SiKiTO の追加送料がかからない地域（北海道・青森県・中国・四国・九州以外）なら、SiKiTO S と FLOWER の1回の料金はほぼ同額です。夏場に届く回数が多い場合は、クール便の追加料金がない SiKiTO が有利です。</li>
               <li>・<strong>床置きで存在感のある枝を飾りたい</strong>：SiKiTO M（115cm程度・4,500円）が、100cmを超えるプランの中で最も安価です（送料込み）。</li>
-              <li>・<strong>いけばなに使われる枝や希少な品種に触れたい</strong>：青山花茂のプレミアムプランです。送料と解約の条件を事前に確認してください。</li>
-              <li>・<strong>沖縄・離島にお住まい</strong>：SiKiTO と FLOWER は対象外です。対象地域を「全国」としているのは青山花茂です。</li>
+              <li>・<strong>いけばなに使われる枝や希少な品種に触れたい</strong>：青山花茂のプレミアムプランです。料金とは別にかかる送料の金額を、事前に確認してください。</li>
+              <li>・<strong>沖縄・離島にお住まい</strong>：3社とも対象外です。お住まいの地域の生花店で枝ものを扱っているかをご確認ください。</li>
             </ul>
             <p className="mt-6 text-sm text-[#4A4F49] leading-relaxed">
               切り花の定期便と組み合わせる場合は、<Link href="/compare/ryokin/" className={a}>花の定期便の料金比較表（送料込み）</Link>や、
@@ -273,7 +278,7 @@ export default function EdamonoComparePage() {
               ))}
             </div>
             <p className="mt-8 text-xs text-[#6B6F6A] leading-relaxed">
-              本ページで紹介している3サービスは、いずれも当サイトの提携先ではありません（申し込みリンクは設けていません）。掲載内容は{V}に各社の公式サイトで確認したものです。料金・お届け条件は変更されることがあります。ご利用前に、各社の公式サイトにて最新情報をご確認ください。
+              本ページで紹介している3サービスは、いずれも当サイトの提携先ではありません（申し込みリンクは設けていません）。掲載内容は各社の公式サイトで確認したものです（SiKiTO・FLOWERは{V}、青山花茂は{VH}）。料金・お届け条件は変更されることがあります。ご利用前に、各社の公式サイトにて最新情報をご確認ください。
             </p>
           </div>
         </section>
