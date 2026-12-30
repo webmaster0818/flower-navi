@@ -306,6 +306,8 @@ export const SRC1216 = {
   naroManual: "https://www.naro.go.jp/publicity_report/publication/files/edcb9923a9466fcdda29000057daa99e.pdf",
   naroVaseLife: "https://www.naro.go.jp/publicity_report/publication/archive/files/NIFS15-02.pdf",
   naroStress: "https://www.naro.go.jp/publicity_report/press/laboratory/nivfs/135407.html",
+  mlitHeat: "https://www.mlit.go.jp/kisha/kisha03/04/040625_.html",
+  envPollinator: "https://www.env.go.jp/press/102177.html",
   chibaFlower: "https://www.h.chiba-u.jp/lab/fc/naturetherapy/pdf/flower2015.pdf",
   maffAff: "https://www.maff.go.jp/j/pr/aff/2106/spe1_04.html",
   niigataLily: "https://www.pref.niigata.lg.jp/site/nogyo-navi/flower-lily.html",
