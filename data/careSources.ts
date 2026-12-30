@@ -137,6 +137,13 @@ export const SRC1229 = {
   apDryBouquet: "https://andplants.jp/products/dryflower-vase-yellow",
 } as const;
 
+// 2026-12-30 に開いて確認した公式ページ（guides/gloriosa・clematis で使用）
+export const SRC1230 = {
+  mhlwGloriosa: "https://www.mhlw.go.jp/topics/syokuchu/poison/higher_04.html",
+  mhlwPlantPoisoning: "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/yuudoku/index.html",
+  pureflowerCut: "https://www.pure-flower.com/care/care10",
+} as const;
+
 export const SRC1205C = {
   afmKnife: `${AFM}008.html`,
   afmScissors: `${AFM}006.html`,

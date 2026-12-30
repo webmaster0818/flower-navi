@@ -1,6 +1,6 @@
 import Link from "next/link";
 import CareGuide, { CareTable, Src, careLink as a } from "@/app/components/CareGuide";
-import { SRC1205C as S } from "@/data/careSources";
+import { SRC1205C as S, SRC1230 as P } from "@/data/careSources";
 
 // 2026-12-05 新設（kwexp 20:00 の回・競合 hanalabo.net の棚卸しから「クレマチス 切り花」月208）。
 // 手入れの方法は、hanameku と FLOWER の公式ページを 2026-12-05 に開いて確認した記載だけを載せる。
@@ -20,6 +20,7 @@ export default function Page() {
       path="/guides/clematis/"
       crumb="クレマチスの切り花の手入れ"
       date="2026-12-05"
+      modified="2026-12-30"
       dateLabel={V}
       h1={["クレマチスの切り花の手入れ", "水揚げ・水の量・日持ちの目安を公式で確認"]}
       intro={<>クレマチスはキンポウゲ科クレマチス属の植物で、和名は鉄線（テッセン）・風車（カザグルマ）です（hanameku）。一重咲き・八重咲き、ベル型などさまざまな形があります。当サイトは{V}に、<strong>hanamekuの花材紹介ページと、FLOWERのクレマチスの商品ページ2件のお手入れ方法</strong>で、クレマチスの手入れと日持ちの目安を確認しました。</>}
@@ -41,12 +42,13 @@ export default function Page() {
           <p className="text-xs text-[#6B6F6A]">出典：<Src href={S.hanamekuClematis}>hanameku「クレマチス」のご紹介</Src>／<Src href={S.flowerClematis}>FLOWER「クレマチス『デュランディ』」</Src>・<Src href={S.flowerClematis10}>「【今月のお買い得】クレマチス（10本）」</Src>のお手入れ方法</p>
         </> },
         { title: "しおれたときの水揚げ", body: <>
-<p>クレマチスは水が下がりやすいことがあります（FLOWER）。2社が紹介している方法は次のとおりです。</p>
+<p>クレマチスは水が下がりやすいことがあります（FLOWER）。3社が紹介している方法は次のとおりです。</p>
 <CareTable head={["方法", "手順", "出典"]} rows={[
             ["紙で巻いて水切り", "花が柔らかく元気がないときに、紙で巻いて水切りする", "FLOWER"],
             ["根元を叩いて割る", "切り口から3cmほどの範囲をハンマーやハサミの柄で叩き、茎の先がほうきのようになるまで割る。その後、新聞紙にややきつめに包み、深めの水に1時間以上生ける", "hanameku"],
+            ["湯揚げ", "花や葉に湯気が当たらないよう、根元を10cmほど残して新聞紙で包む。茎を少し切り、茎先3〜4cmを熱い湯にひと呼吸ほど浸けて、鮮やかな緑色になったらすぐ花瓶の水に移す。新聞紙に包んだまま1〜2時間置く", <Src key="p" href={P.pureflowerCut}>ピュアフラワー（2026年12月30日確認）</Src>],
           ]} />
-          <p>hanamekuは、根元を叩く方法を、水切りをしても花が下がってしまうときの方法として紹介しています。</p>
+          <p>hanamekuは、根元を叩く方法を、水切りをしても花が下がってしまうときの方法として紹介しています。ピュアフラワーは、湯揚げが効果のある花の一つにクレマチス（てっせん）を挙げています。熱い湯を使うため、やけどに注意してください。</p>
         </> },
         { title: "置き場所と日持ちの目安", body: <>
 <CareTable head={["項目", "hanamekuの案内", "FLOWERの案内"]} rows={[

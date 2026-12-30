@@ -38,7 +38,7 @@ const guides = [
   ["dansei", "男性におすすめ"],
   ["butsudan", "仏花の定期便"],
   ["furusato-nouzei", "ふるさと納税で"],
-  ["shoboi", "しょぼいと言われる理由の検証"],
+  ["shoboi", "しょぼいと言われる理由"],
   ["yameta", "やめた理由"],
 ];
 
