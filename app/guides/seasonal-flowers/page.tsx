@@ -583,6 +583,9 @@ export default function SeasonalFlowersPage() {
                 </ul>
               </div>
             </div>
+            <p className="mt-6 text-xs text-[#6B6F6A] leading-relaxed">
+              出典：日比谷花壇「<a href="https://www.hibiyakadan.com/ext/column/cl-cut-flower/basic-care.html" target="_blank" rel="noopener noreferrer" className="underline">『切り花』を飾る：基本のお手入れ</a>」「<a href="https://www.hibiyakadan.com/ext/column/cl-cut-flower/basic-types.html" target="_blank" rel="noopener noreferrer" className="underline">お花の特徴に合わせたお手入れ</a>」／ハイポネックス「<a href="https://www.hyponex.co.jp/plantia/plantia-16997/" target="_blank" rel="noopener noreferrer" className="underline">切り花を長持ちさせるには？おすすめの方法や水揚げ、お手入れのコツ</a>」（2026年12月3日・6日確認、いずれも要約）
+            </p>
           </div>
         </section>
 
