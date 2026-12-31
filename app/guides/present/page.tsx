@@ -81,28 +81,28 @@ const occasions = [
   {
     name: "母の日",
     timing: "毎年5月の第2日曜日",
-    description: "花の定期便は、母の日のギフトとして選ばれる機会が増えています。一度きりの花束と異なり、毎月届く花のサブスクであれば、感謝の気持ちを長く伝えられます。遠方に住むお母様にも配送で届くため、帰省できない場合にも適しています。",
+    description: "花の定期便は、母の日のギフトとしても贈れます。一度きりの花束と異なり、続けて花が届きます。遠方に住むお母様にも配送で届くため、帰省できない場合にも適しています。",
     recommend: "bloomee（「プレゼントとして送る」で申し込み）またはAND PLANTS（届け先を贈り先の住所に設定）",
     budget: "LIFFTの定期便ギフトチケットは3か月10,450円・6か月20,350円（税込）（2026年10月23日公式確認）",
   },
   {
     name: "誕生日",
     timing: "相手の誕生日に合わせて開始",
-    description: "誕生日プレゼントに花の定期便を贈ると、誕生月だけでなく、その後も毎月花が届く体験を贈ることができます。物ではなく体験を贈りたい方に選ばれています。",
+    description: "誕生日プレゼントに花の定期便を贈ると、誕生月だけでなく、その後も毎月花が届く体験を贈ることができます。花を飾る習慣のある方への贈り物に向いています。",
     recommend: "AND PLANTS（スタンダード6〜8本〜ラージ14〜18本）またはbloomee（「プレゼントとして送る」で申し込み）",
     budget: "LIFFTの定期便ギフトチケットは3か月10,450円・6か月20,350円（税込）（2026年10月23日公式確認）",
   },
   {
     name: "結婚祝い",
     timing: "結婚報告後、新居への引越し後",
-    description: "新生活を彩る花の定期便は、結婚祝いに適しています。新居のインテリアに合う花が届くため、新生活の始まりを華やかに演出できます。カタログギフトと並ぶ新しい選択肢として注目されています。",
+    description: "新生活を彩る花の定期便は、結婚祝いに適しています。新居のインテリアに合う花が届くため、新生活の始まりを華やかに演出できます。花瓶を持っているか、受け取れる曜日はいつかを、申し込む前に確かめておくと安心です。",
     recommend: "AND PLANTS（色・花材はフローリストのおまかせ）",
     budget: "LIFFTの定期便ギフトチケットは3か月10,450円・6か月20,350円（税込）（2026年10月23日公式確認）",
   },
   {
     name: "退職祝い",
     timing: "退職日前後",
-    description: "退職後の新生活を応援する気持ちを込めて、花の定期便を贈る方が増えています。退職後は自宅で過ごす時間が増えるため、定期的に届く花が生活に彩りを添えます。法人からの贈り物にも、個人のプレゼントにも適しています。",
+    description: "退職後の新生活を応援する気持ちを込めて、花の定期便を贈る方法があります。法人からの贈り物にも、個人のプレゼントにも適しています。",
     recommend: "bloomee（「プレゼントとして送る」で申し込み）またはAND PLANTS（届け先を贈り先の住所に設定）",
     budget: "LIFFTの定期便ギフトチケットは3か月10,450円・6か月20,350円（税込）（2026年10月23日公式確認）",
   },
@@ -117,7 +117,7 @@ export default function PresentGuidePage() {
         {/* JSONLD_INJECTED_v1 #0 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ガイド\",\"item\":\"https://ohana-delivery.com/guides/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"花のサブスクをプレゼントに贈る方法\",\"item\":\"https://ohana-delivery.com/guides/present/\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"花のサブスクをプレゼントに贈る方法\",\"description\":\"花のサブスクをプレゼントに贈る方法を解説します。料金・評判・選び方をまとめています。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-16T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/present/\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"花のサブスクをプレゼントに贈る方法\",\"description\":\"花のサブスクをプレゼントに贈る方法を解説します。料金・評判・選び方をまとめています。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-31T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/present/\"}}" }} />
         {/* JSONLD_INJECTED_v1 #2 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"花のサブスクをプレゼントとして贈ることはできますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい、届け先を相手の住所にして申し込めば、プレゼントとして贈ることができます。bloomeeは、お届け先住所の入力画面で「プレゼントとして送る」を選ぶと、送り主の名前を登録できます。AND PLANTSは、注文時の配送先を相手の住所、請求先をご自身の住所にします（2026年10月20日公式確認）。日本総合園芸のギフトでの申し込み方法は、公式サイトでご確認ください。\"}},{\"@type\":\"Question\",\"name\":\"母の日に花の定期便を贈る場合、いつまでに申し込めばよいですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"母の日当日に届けたい場合は、少なくとも1週間前までに申し込むことをおすすめします。bloomeeのお試しプラン・グリーンプランは水〜金曜日のお届けで、日付と時間は指定できません。ベーシックプランは水〜日曜日の中から日付と時間帯を指定できます。AND PLANTSは金〜日曜日の中から配送日を選べます（2026年10月20日公式確認）。日本総合園芸は、自社配達便が毎月決まった曜日（当社指定）のお届け、宅配便は当社指定の曜日から希望日を選ぶ方式です（2026年10月27日公式確認）。\"}},{\"@type\":\"Question\",\"name\":\"bloomeeをプレゼントとして申し込むには、どうすればよいですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"お届け先住所の入力画面で「プレゼントとして送る」を選び、贈り先の住所を入力します。送り主の名前も登録できます。2か所以上に届けたい場合は、届け先ごとに異なるメールアドレスで登録します。最初の4回分のお届けが約束されており、それ以降は週単位で停止・再開できます（2026年10月20日公式確認）。なお、以前のギフトサービス「bloomee gift」は2023年12月19日に提供を終了しています。\"}},{\"@type\":\"Question\",\"name\":\"花の定期便をプレゼントする場合、相手の住所を知らなくても贈れますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"届け先を相手の住所にして申し込む方法では、相手の住所が必要です。bloomee・AND PLANTSとも、申し込み時に届け先の住所を入力します。なお、LIFFTは定期便のギフトチケット（1か月3,850円・3か月10,450円・6か月20,350円、税込）を販売しています（2026年10月20日公式確認）。受け取り方法は、LIFFTの公式サイトでご確認ください。\"}},{\"@type\":\"Question\",\"name\":\"プレゼントする期間（回数）は選べますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"届け先を相手の住所にして申し込む方法では、贈る期間は贈り主が停止・解約する時期で決まります。bloomeeは最初の4回分のお届けが約束されており、それ以降は週単位で停止・再開できます。AND PLANTSは解約がいつでも可能です（2026年10月20日公式確認）。期間の決まったギフトを贈りたい場合、LIFFTは1か月・3か月・6か月のギフトチケットを販売しています。\"}},{\"@type\":\"Question\",\"name\":\"プレゼント用にメッセージカードを付けることはできますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"AND PLANTSの定期便は、ラッピングとメッセージカードに対応していません。bloomeeは「プレゼントとして送る」を選ぶと、送り主の名前を登録できます（2026年10月20日公式確認）。bloomeeの定期便にはギフト専用のパッケージはありません（2026年10月30日公式確認）。メッセージカードの可否は、各社の公式サイトでご確認ください。\"}},{\"@type\":\"Question\",\"name\":\"花の定期便のギフトにかかる費用はどれくらいですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ギフトの費用はサービスとプラン、贈る期間によって異なります。bloomeeの定期便を贈る場合は、お試しプラン（花代980円＋送料385円/回）なら最初の4回で5,460円が目安です。AND PLANTSは1回1,980円（送料無料）からで、3か月（隔週6回）なら約11,880円です。予算に応じてプランと回数を選べるため、3,000円台から数万円台まで幅広く対応できます。\"}},{\"@type\":\"Question\",\"name\":\"贈られた側が、届く花のテイストや頻度を変更することはできますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"届け先を相手の住所にして申し込む方法では、申し込んだ贈り主のアカウントで管理するため、プランや頻度の変更は贈り主が行います。AND PLANTSの注文内容の変更は、決済日前の注文に限りマイページで行えます（2026年10月20日公式確認）。贈り先の好みは、申し込み前に確認しておくと安心です。\"}}]}" }} />
     <div className="flex flex-col min-h-screen">
@@ -156,7 +156,7 @@ export default function PresentGuidePage() {
               母の日・誕生日におすすめのギフト対応サービス
             </h1>
             <p className="text-sm md:text-base text-[#4A4F49] mb-8 max-w-2xl mx-auto leading-relaxed">
-              花のサブスクは、プレゼントとしても選ばれる機会が増えています。
+              花のサブスクは、届け先を相手の住所にして申し込むと、プレゼントとしても贈れます。
               当サイトでは、ギフトに対応している花の定期便サービスの比較、贈り方の手順、シーン別のおすすめをご説明します。
             </p>
             <div className="flex flex-wrap justify-center gap-4 md:gap-6">
@@ -169,7 +169,7 @@ export default function PresentGuidePage() {
                 <p className="text-xl font-bold text-[#2F5B43]">届け先を相手の住所に</p>
               </div>
               <div className="bg-white rounded-md px-5 py-3">
-                <p className="text-xs text-[#6B6F6A] mb-1">人気のシーン</p>
+                <p className="text-xs text-[#6B6F6A] mb-1">贈る場面の例</p>
                 <p className="text-xl font-bold text-[#2F5B43]">母の日・誕生日</p>
               </div>
             </div>
@@ -183,7 +183,7 @@ export default function PresentGuidePage() {
               <p className="text-sm font-bold text-[#1F2420] mb-3">目次</p>
               <nav>
                 <ol className="text-sm text-[#4A4F49] space-y-2">
-                  <li><a href="#intro" className="hover:text-[#2F5B43] transition-colors">1. 花の定期便がプレゼントに選ばれる理由</a></li>
+                  <li><a href="#intro" className="hover:text-[#2F5B43] transition-colors">1. 花の定期便をプレゼントに贈る利点</a></li>
                   <li><a href="#comparison-table" className="hover:text-[#2F5B43] transition-colors">2. ギフト対応サービスの比較表</a></li>
                   <li><a href="#service-detail" className="hover:text-[#2F5B43] transition-colors">3. おすすめギフト対応サービスの詳細</a></li>
                   <li><a href="#occasions" className="hover:text-[#2F5B43] transition-colors">4. シーン別のおすすめ（母の日・誕生日・結婚祝い・退職祝い）</a></li>
@@ -201,14 +201,14 @@ export default function PresentGuidePage() {
         <section id="intro" className="py-12 md:py-16 bg-white">
           <div className="max-w-3xl mx-auto px-4">
             <h2 className="text-xl md:text-2xl font-bold text-[#1F2420] mb-6 pb-3 border-b-2 border-[#2F5B43]">
-              花の定期便がプレゼントに選ばれる理由
+              花の定期便をプレゼントに贈る利点
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-6">
-              花の定期便（花のサブスク）をプレゼントに選ぶ方が増えています。
-              一度きりの花束と異なり、毎月届く花のサブスクは、長く楽しめる体験を贈れる点が大きな魅力です。
+              花の定期便（花のサブスク）は、一度きりの花束と異なり、贈る期間のあいだ続けて花が届きます。
+              届く頻度と回数は、サービスとプランによって異なります。
             </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-6">
-              特に母の日のギフトとして注目されており、遠方に住むお母様へ毎月花を届ける手段として選ばれています。
+              遠方に住むご家族へは、配送エリアを確認したうえで、届け先を相手の住所にして申し込みます。
               誕生日や結婚祝い、退職祝いなど、さまざまなお祝いの場面に利用できるギフトです。
             </p>
 

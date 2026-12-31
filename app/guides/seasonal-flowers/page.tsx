@@ -47,7 +47,7 @@ const monthlyData = [
     label: "1月",
     season: "winter",
     flowers: ["バラ", "スイートピー", "ラナンキュラス", "アネモネ"],
-    tip: "暖房で乾燥しやすい季節のため、加湿器の近くに飾ることをおすすめします。茎が短い花は、グラスや小瓶に生けるとまとまりよく飾れます。",
+    tip: "暖房の風が当たらない場所に飾ります（日比谷花壇・2026年12月6日確認）。茎が短い花は、グラスや小瓶に生けるとまとまりよく飾れます。",
     recommend: "medeluやbloomeeは季節の花を毎週または隔週で届けます。bloomeeは北海道への冬季の配送を一時停止する期間があります（2026年10月30日公式確認）。",
   },
   {
@@ -64,14 +64,14 @@ const monthlyData = [
     season: "spring",
     flowers: ["チューリップ", "ラナンキュラス", "スイートピー", "フリージア"],
     tip: "春の花は繊細なものが多いため、直射日光は避けてください。スイートピーは甘い香りが特長のため、リビングや寝室に飾ることをおすすめします。",
-    recommend: "花の種類が最も豊富になる時期です。どのサブスクでも華やかなアレンジが届きやすく、初めての方が利用を始める月としておすすめします。",
+    recommend: "チューリップやスイートピーなど、春の花が届く時期です。初めての方が利用を始める月としておすすめします。",
   },
   {
     month: 4,
     label: "4月",
     season: "spring",
     flowers: ["バラ", "ガーベラ", "カーネーション", "スターチス"],
-    tip: "気温が上がり始めるため、水替えは毎日行ってください。茎にぬめりがある場合は水切りを行います。花瓶の水を少なめ（茎が3cm浸かる程度）にすると、茎が腐りにくくなります。",
+    tip: "気温が上がり始めるため、水替えは毎日行ってください。茎にぬめりがある場合は水切りを行います。水の量は花の種類によって異なり、日比谷花壇はガーベラを浅水、バラを深水としています（2026年12月3日確認）。",
     recommend: "medeluであれば748円（送料込み）から始められます。",
   },
   {
@@ -95,7 +95,7 @@ const monthlyData = [
     label: "7月",
     season: "summer",
     flowers: ["ひまわり", "ユリ", "トルコキキョウ", "グラジオラス"],
-    tip: "盛夏は花の日持ちが短くなります。水に氷を数個入れる、延命剤を必ず使う、エアコンの効いた部屋に飾るなどの工夫が必要です。ひまわりは1本でも十分な存在感があります。",
+    tip: "盛夏は花の日持ちが短くなります。水をこまめに替え、付属の延命剤があれば使い、エアコンの風が直接当たらない涼しい場所に飾ります。ひまわりは1本でも十分な存在感があります。",
     recommend: "夏の鮮度対策を確認してから選ぶことをおすすめします。AND PLANTSは夏季（6月〜9月）は生花をクール便で送ると案内しており、定期便のクール便オプションは1回550円です（2026年10月28日公式確認）。",
   },
   {
@@ -103,7 +103,7 @@ const monthlyData = [
     label: "8月",
     season: "summer",
     flowers: ["ひまわり", "トルコキキョウ", "クルクマ", "アンスリウム"],
-    tip: "最も花が傷みやすい月です。届いたらすぐに水揚げし、茎を斜めにカットしてください。南国系の花（アンスリウム、クルクマなど）は暑さに強く長持ちします。",
+    tip: "気温が高く、花の日持ちが短くなりやすい月です。届いたらすぐに箱から出し、茎を切り戻して水に生けてください。",
     recommend: "旅行や帰省で不在になる場合は、スキップ機能をご活用ください。medeluやhanamekuはスキップの手続きが可能です。",
   },
   {
@@ -111,8 +111,8 @@ const monthlyData = [
     label: "9月",
     season: "autumn",
     flowers: ["リンドウ", "ケイトウ", "コスモス", "ワレモコウ"],
-    tip: "秋の花は落ち着いた色合いが特徴です。和の雰囲気で飾る場合は、陶器の花瓶に生けると季節感が増します。気温が下がり始め、花が長持ちしやすくなります。",
-    recommend: "秋は花の費用対効果が高い季節です。気温が落ち着き花持ちがよくなるため、サブスクを再開する時期にも適しています。",
+    tip: "秋の花は落ち着いた色合いが特徴です。和の雰囲気で飾る場合は、陶器の花瓶に生けると季節感が増します。残暑の時期は、夏と同じように水をこまめに替えます。",
+    recommend: "夏の間にお届けを休んでいた場合は、気温が落ち着いてから再開する方法もあります。",
   },
   {
     month: 10,
@@ -156,7 +156,7 @@ export default function SeasonalFlowersPage() {
         {/* JSONLD_INJECTED_v1 #0 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ガイド\",\"item\":\"https://ohana-delivery.com/guides/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"季節の花を楽しめる定期便\",\"item\":\"https://ohana-delivery.com/guides/seasonal-flowers/\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"季節の花を楽しめる定期便\",\"description\":\"季節の花を楽しめる定期便について解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-17T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/seasonal-flowers/\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"季節の花を楽しめる定期便\",\"description\":\"季節の花を楽しめる定期便について解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-31T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/seasonal-flowers/\"}}" }} />
         {/* JSONLD_INJECTED_v1 #2 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"花のサブスクでは季節に合ったお花が届きますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい、多くの花のサブスクでは、その時期に旬を迎える季節の花を中心にアレンジして届けています。フローリストが市場で仕入れた旬の花を選ぶため、ご自身では選ばない季節の花に触れる機会にもなります。\"}},{\"@type\":\"Question\",\"name\":\"届く花の種類を事前に知ることはできますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"多くのサービスでは、届くまで花の種類がわからない「お任せ」形式が基本です。届いた花の名前は、bloomeeはマイページの「最新のお届け」、medeluは箱のシール・QRコード（Miniを除く）やマイページで確認できます。HitoHanaは次回以降のお届け予定の花をお届け予定日の約1週間前にメールで知らせます（いずれも2026年10月30日公式確認）。届いた花の名前を知ることで、季節の花への理解も深まります。\"}},{\"@type\":\"Question\",\"name\":\"夏場に花のサブスクを利用しても大丈夫ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"夏場でも利用可能ですが、鮮度の管理には注意が必要です。多くのサービスでは、クール便への対応や保水ゼリーの使用など、夏場の配送対策を行っています。届いたらすぐに水揚げし、直射日光を避けた涼しい場所に飾ってください。hanamekuの公式コラムでは、暑さが厳しい夏の切り花の日持ちの目安を3〜5日としています（2026年12月8日確認）。エアコンの風が直接当たる場所は避けてください。\"}},{\"@type\":\"Question\",\"name\":\"季節の花を長持ちさせるコツはありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"基本は毎日の水替えと茎の切り戻し（水切り）です。春の花は涼しい場所に飾り、夏場は水が腐りやすいのでこまめに水を替えます（日比谷花壇）。秋冬の花は比較的日持ちしますが、暖房の風が直接当たる場所は避けてください。付属の延命剤を使用し、傷んだ花びらや葉はこまめに取り除くことも大切です。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクは季節によって届く本数が変わりますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"基本的に、プランごとの本数は季節によって変わりません。ただし、花の種類によって見た目の量感は異なります。たとえば夏のひまわりは1本でも存在感がありますが、冬の小花は数本でも控えめな印象になります。サービスによっては、季節に応じてグリーンや枝物を加えて量感を調整する場合もあります。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクで届く花は自分で選べますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"基本的にはフローリストのおまかせです。AND PLANTSの定期便も、色の指定や花材の選択はフローリストのおまかせです（2026年10月28日公式確認）。季節の花を楽しむという観点では、フローリストに任せることで、ご自身では選ばない花に触れられる点がサブスクの特長です。\"}},{\"@type\":\"Question\",\"name\":\"季節ごとにサブスクのプランを変更できますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい、多くのサービスでプラン変更や配送頻度の変更が可能です。たとえば、夏場は隔週配送にするなど、季節に合わせた調整ができます。月1回のお届けを選べるかはサービスによって異なり、bloomee・medeluは毎週か隔週、hanamekuのセルフアレンジプランは月1回・14日ごとです（2026年10月30日公式確認）。スキップ機能を使えば、旅行や帰省で不在の週は配送を止めることも可能です。\"}},{\"@type\":\"Question\",\"name\":\"花のサブスクは何月に始めるのがおすすめですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"どの月から始めても季節の花を楽しめますが、当サイトでは特に3月と10月をおすすめします。3月は春の花の種類が多く、華やかなアレンジが届きやすい時期です。10月は秋の花が充実し、気温が下がって花が長持ちしやすくなります。なお、サブスクは希望する時期にいつでも始められます。\"}}]}" }} />
     <div className="flex flex-col min-h-screen">
@@ -276,7 +276,7 @@ export default function SeasonalFlowersPage() {
             </h2>
             <p className="text-sm text-[#9A5C45] font-medium mb-6">チューリップ、バラ、ラナンキュラス、スイートピー</p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8">
-              春は花の種類が最も豊富になる季節です。チューリップやラナンキュラスなどの球根花が出回り、
+              チューリップやラナンキュラスなどの球根花が出回り、
               スイートピーやフリージアの香りも楽しめます。
               色の種類も多く、パステルカラーから鮮やかな色まで、幅広いアレンジが届きます。
             </p>
@@ -366,8 +366,8 @@ export default function SeasonalFlowersPage() {
               <h3 className="text-sm font-bold text-[#B84C4C] mb-2">夏の鮮度に関する注意点</h3>
               <ul className="text-sm text-[#4A4F49] space-y-2">
                 <li>・ 届いたらすぐに開封し、水揚げ（茎を水中でカット）をする</li>
-                <li>・ 花瓶の水は毎日交換し、水量は少なめ（茎が3cm浸かる程度）にする</li>
-                <li>・ 付属の延命剤は必ず使用する</li>
+                <li>・ 花瓶の水は毎日交換し、水に浸かる葉は取り除く</li>
+                <li>・ 付属の延命剤があれば使う</li>
                 <li>・ 直射日光とエアコンの風が直接当たる場所を避ける</li>
                 <li>・ 可能であればクール便対応のサービスを選ぶ</li>
                 <li>・ 旅行等で不在の場合はスキップ機能を活用する</li>
@@ -385,7 +385,7 @@ export default function SeasonalFlowersPage() {
             <p className="text-sm text-[#B8602A] font-medium mb-6">コスモス、ダリア、ケイトウ、リンドウ</p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8">
               秋は深みのある色合いの花が中心です。華やかなダリア、可憐なコスモス、独特の質感のケイトウなど、
-              個性的な花がそろいます。気温が下がるため花持ちもよくなり、サブスクの費用対効果が高い季節です。
+              個性的な花がそろいます。気温が下がるにつれて、夏より花が日持ちしやすくなります。
             </p>
 
             <div className="space-y-5">
@@ -420,7 +420,7 @@ export default function SeasonalFlowersPage() {
             <div className="mt-6 bg-white rounded-md p-5 border border-[#F0D0B0]">
               <h3 className="text-sm font-bold text-[#B8602A] mb-2">秋のサブスク活用ポイント</h3>
               <p className="text-sm text-[#4A4F49] leading-relaxed">
-                秋は気温が下がって花の日持ちがよくなるため、月1回の配送でも十分に楽しめます。
+                月1回の配送では、次のお届けまでに花を飾らない期間ができます。続けて飾りたい場合は、隔週や毎週のお届けを選べるか確認してください。
                 ドライフラワーにしやすい花材（ケイトウ、ユーカリ、ワレモコウなど）も多いため、
                 届いた花を飾った後にドライフラワーとして残す方法もおすすめします。
               </p>
@@ -438,7 +438,7 @@ export default function SeasonalFlowersPage() {
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8">
               冬は花の種類がやや少なくなりますが、バラやカーネーションなど定番の花を楽しめる季節です。
               クリスマスやお正月に合わせた特別なアレンジが届くこともあり、行事に合わせた飾り付けを楽しめます。
-              気温が低いため花が最も長持ちする季節でもあります。
+              ハイポネックスは、冬がもっとも切り花を長持ちさせやすい季節としています（2026年12月6日確認）。
             </p>
 
             <div className="space-y-5">
@@ -473,9 +473,8 @@ export default function SeasonalFlowersPage() {
             <div className="mt-6 bg-white rounded-md p-5 border border-[#C8C8E8]">
               <h3 className="text-sm font-bold text-[#5B5BAA] mb-2">冬のサブスク活用ポイント</h3>
               <p className="text-sm text-[#4A4F49] leading-relaxed">
-                冬は花が最も長持ちする季節です。暖房の効いた部屋でも1週間以上持つことが多く、
-                月1回の配送でも十分に楽しめます。ただし、暖房の温風が直接当たる場所は避けてください。
-                玄関先など涼しい場所に飾ると、さらに長持ちします。年末年始にはお正月花が届くサービスもあり、
+                ハイポネックスは、暖房の効いた部屋よりも肌寒い部屋のほうが切り花が長持ちしやすいとしています（2026年12月6日確認）。
+                暖房の温風が直接当たる場所と、花瓶の水が凍るほど寒い場所は避けてください。年末年始にはお正月花が届くサービスもあり、
                 季節の行事に合わせたアレンジを楽しめます。
               </p>
             </div>
@@ -538,7 +537,7 @@ export default function SeasonalFlowersPage() {
               季節別・花を長持ちさせるポイント
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8">
-              季節によって花のお手入れ方法は変わります。季節に合わせた工夫により、花の寿命を数日延ばすことができます。
+              季節によって花のお手入れ方法は変わります。季節ごとに気を付ける点をまとめました。
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -546,7 +545,7 @@ export default function SeasonalFlowersPage() {
               <div className="bg-[#FFF0F5] rounded-md p-5 border border-[#F0C0D0]">
                 <h3 className="text-base font-bold text-[#9A5C45] mb-3">春のお手入れのポイント</h3>
                 <ul className="text-sm text-[#4A4F49] space-y-2">
-                  <li>・ 茎が柔らかい花が多いため水量は少なめにする</li>
+                  <li>・ 水の量は花の種類に合わせる（ガーベラは浅水、バラは深水）</li>
                   <li>・ チューリップは涼しい場所に飾ると長持ち</li>
                   <li>・ 花粉が落ちるユリは雄しべを取り除く</li>
                   <li>・ 水替え時に茎のぬめりを洗い流す</li>
@@ -557,9 +556,8 @@ export default function SeasonalFlowersPage() {
               <div className="bg-[#F0F8FF] rounded-md p-5 border border-[#B0D4F1]">
                 <h3 className="text-base font-bold text-[#2E7DB5] mb-3">夏のお手入れのポイント</h3>
                 <ul className="text-sm text-[#4A4F49] space-y-2">
-                  <li>・ 水替えは毎日行い、可能であれば朝晩2回</li>
-                  <li>・ 氷を花瓶に入れて水温を下げる</li>
-                  <li>・ 延命剤は必ず使用する</li>
+                  <li>・ 水はできるだけ毎日替え、夏場はこまめに替える（日比谷花壇）</li>
+                  <li>・ 付属の延命剤があれば使う</li>
                   <li>・ 水替えの都度、花瓶とハサミを洗剤で洗う（hanamekuの案内・2026年12月4日確認）</li>
                 </ul>
               </div>
@@ -569,8 +567,7 @@ export default function SeasonalFlowersPage() {
                 <h3 className="text-base font-bold text-[#B8602A] mb-3">秋のお手入れのポイント</h3>
                 <ul className="text-sm text-[#4A4F49] space-y-2">
                   <li>・ ドライフラワー向きの花は早めに吊るす</li>
-                  <li>・ 枝物は茎の断面を十字に割ると水揚げがよくなる</li>
-                  <li>・ 花瓶の水量はやや多めでも問題ない</li>
+                  <li>・ 枝物は、枝先に割りを入れて水揚げする</li>
                   <li>・ 台風シーズンは配送日に注意</li>
                 </ul>
               </div>
@@ -580,9 +577,9 @@ export default function SeasonalFlowersPage() {
                 <h3 className="text-base font-bold text-[#5B5BAA] mb-3">冬のお手入れのポイント</h3>
                 <ul className="text-sm text-[#4A4F49] space-y-2">
                   <li>・ 暖房の温風が直接当たらない場所に飾る</li>
-                  <li>・ 加湿器の近くに置くと乾燥を防げる</li>
-                  <li>・ 水替えは2日に1回程度でもよい</li>
-                  <li>・ 凍結に注意（玄関先が氷点下の地域）</li>
+                  <li>・ 暖房の効いた部屋より、肌寒い部屋に飾る（ハイポネックス）</li>
+                  <li>・ 水替えはできるだけ毎日。長持ち剤を使う場合は毎日でなくてもよい（日比谷花壇）</li>
+                  <li>・ 花瓶の水が凍るほど寒い場所は避ける（ハイポネックス）</li>
                 </ul>
               </div>
             </div>

@@ -37,7 +37,7 @@ export default function MothersDayGuidePage() {
         {/* JSONLD_INJECTED_v1 #0 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://ohana-delivery.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ガイド\",\"item\":\"https://ohana-delivery.com/guides/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"母の日に贈るおすすめの花のサブスク\",\"item\":\"https://ohana-delivery.com/guides/mothers-day/\"}]}" }} />
         {/* JSONLD_INJECTED_v1 #1 */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"母の日に贈るおすすめの花のサブスク\",\"description\":\"母の日に贈る花のサブスクについて、おすすめのサービス・料金・選び方を解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-10-24T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/mothers-day/\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"母の日に贈るおすすめの花のサブスク\",\"description\":\"母の日に贈る花のサブスクについて、おすすめのサービス・料金・選び方を解説します。\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-31T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"flowerデリ\",\"url\":\"https://ohana-delivery.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://ohana-delivery.com/guides/mothers-day/\"}}" }} />
         {/* JSONLD_INJECTED_v1 #2 */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"花のサブスクを母の日ギフトとして贈ることはできますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい、届け先をお母さんの住所にして申し込めば贈ることができます。bloomeeは、お届け先住所の入力画面で「プレゼントとして送る」を選ぶと、送り主の名前を登録できます。AND PLANTSは、注文時の配送先をお母さんの住所、請求先をご自身の住所にします（2026年10月20日公式確認）。HitoHanaのギフトでの申し込み方法は、公式サイトでご確認ください。\"}},{\"@type\":\"Question\",\"name\":\"母の日ギフトにおすすめの予算はいくらですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"予算は、1回あたりの料金と贈る回数で決まります。bloomeeのお試しプランは1回1,365円（花代980円＋送料385円）で、最初の4回分のお届けが約束されているため、4回分の5,460円が目安です。AND PLANTSは1回1,980円（送料込み）で、解約はいつでも可能です（2026年10月20日公式確認）。HitoHanaでは1回あたり1,320〜4,950円（Lite〜LL）のプランから選べます。\"}},{\"@type\":\"Question\",\"name\":\"母の日に届くように日付を指定できますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"対応はサービスによって異なります。HitoHanaの定期便はお届け日を選んで申し込めます（選べない日もあります）。bloomeeのお試しプラン・グリーンプランは水〜金曜日のお届けで日付は指定できず、ベーシックプランは水〜日曜日の中から日付と時間帯を指定できます。AND PLANTSは金〜日曜日の中から配送日を選べます（2026年10月20日公式確認）。\"}},{\"@type\":\"Question\",\"name\":\"遠方の母に贈ることはできますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい、花のサブスクは配送先を指定できるため、離れて暮らすお母さんにも届けられます。ほとんどのサービスが日本全国（一部離島を除く）に対応しているため、遠方でも利用できます。事前にお届け先の住所をご確認ください。\"}},{\"@type\":\"Question\",\"name\":\"母がお花のサブスクを気に入らなかった場合、解約できますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"回数の条件がないサービス（medelu、AND PLANTS、HitoHanaなど）であれば、いつでも解約できます。bloomeeは最初の4回分のお届けが約束されており、それ以降は週単位で停止・再開できます（2026年10月20日公式確認）。贈り主が申し込んだ場合、停止・解約の手続きは贈り主が行います。\"}}]}" }} />
     <div className="flex flex-col min-h-screen">
@@ -115,7 +115,7 @@ export default function MothersDayGuidePage() {
               花のサブスクが母の日のギフトに適している理由
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-6">
-              母の日にカーネーションの花束を贈ることは一般的ですが、花束は1〜2週間で枯れてしまいます。花のサブスクであれば毎月新しい花が届くため、感謝の気持ちを長く伝え続けることができます。
+              母の日の花束は一度きりの贈り物ですが、花のサブスクであれば、贈る期間のあいだ新しい花が続けて届きます。届く頻度は、サービスとプランによって異なります。
             </p>
 
             <div className="space-y-4">
@@ -128,7 +128,7 @@ export default function MothersDayGuidePage() {
               <div className="bg-[#F7F1EC] rounded-md p-5 border border-[#F0D8D8]">
                 <h3 className="text-sm font-bold text-[#1F2420] mb-2">数か月にわたって楽しめる</h3>
                 <p className="text-sm text-[#4A4F49] leading-relaxed">
-                  3か月分のギフトであれば、母の日の5月から7月まで花が届きます。花束が1〜2週間で終わるのに対し、サブスクのギフトは長期間にわたって花のある暮らしを楽しんでいただけます。6か月分や1年分のギフトであれば、さらに長く楽しんでいただけます。
+                  3か月分のギフトであれば、母の日の5月から7月まで花が届きます。一度きりの花束と異なり、贈る期間のあいだ、届くたびに新しい花を飾れます。6か月分や1年分のギフトであれば、さらに長く楽しんでいただけます。
                 </p>
               </div>
               <div className="bg-[#F7F1EC] rounded-md p-5 border border-[#F0D8D8]">
@@ -409,7 +409,7 @@ export default function MothersDayGuidePage() {
               花のサブスクで母の日の感謝を長く届けられます
             </h2>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-4 max-w-2xl mx-auto text-left">
-              母の日に花を贈ることは一般的ですが、花のサブスクを贈ることで、<strong>毎月花が届く</strong>という新しい体験をプレゼントできます。一度きりの花束ではなく、数か月にわたって花が届く楽しみを、お母さんに味わっていただけます。
+              花のサブスクを贈ると、<strong>毎月花が届く</strong>という新しい体験をプレゼントできます。一度きりの花束ではなく、数か月にわたって花が届く楽しみを、お母さんに味わっていただけます。
             </p>
             <p className="text-sm md:text-base text-[#4A4F49] leading-relaxed mb-8 max-w-2xl mx-auto text-left">
               手軽な価格で贈る場合は<strong>bloomee</strong>（「プレゼントとして送る」で申し込み）、本数の多いプランから選びたい場合は<strong>AND PLANTS</strong>、花の色を選びたい場合は<strong>HitoHana</strong>が選択肢になります。2026年の母の日は5月10日です。余裕をもって準備することをおすすめします。
