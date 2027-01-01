@@ -52,7 +52,7 @@ const articleLd = {
   headline: "花ばさみのおすすめと選び方｜アルス・坂源の公式の価格・長さ・重さで比較",
   description: "アルスの花ばさみ4本の価格・全長・刃長・重さ・材質と坂源の花鋏の種類を、2026年12月2日に各社の公式サイトで確認して比較しています。",
   datePublished: "2026-12-02T00:00:00+09:00",
-  dateModified: "2026-12-02T00:00:00+09:00",
+  dateModified: "2026-12-29T00:00:00+09:00",
   author: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com/about/" },
   publisher: { "@type": "Organization", name: "flowerデリ", url: "https://ohana-delivery.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://ohana-delivery.com/guides/hanabasami/" },
