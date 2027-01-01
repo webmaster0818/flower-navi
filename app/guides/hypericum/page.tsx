@@ -20,7 +20,7 @@ export default function Page() {
       crumb="ヒペリカムの切り花の手入れ"
       date="2026-12-14"
       dateLabel={V}
-      h1={["ヒペリカムの切り花の手入れ", "実を長持ちさせる水の量と日持ちを公的資料で確認"]}
+      h1={["ヒペリカムの切り花の日持ちと手入れ", "水揚げ・水の量と実を長持ちさせる方法を公的資料で確認"]}
       intro={<>ヒペリカムの切り花は、<strong>常温で2週間程度、高温でも10日間程度</strong>もつとされています。農研機構花き研究所の資料にもとづく日数で、同研究所はヒペリカムを実付き枝物の代表として扱っています。当サイトは{V}に、同研究所の資料と、ヒペリカムを販売するFLOWERの公式ページ2点を開き、家庭での手入れを確認しました。</>}
       summaryTitle={`ヒペリカムの切り花の手入れの要点（${V}確認）`}
       summary={[
@@ -68,7 +68,7 @@ export default function Page() {
       ]}
       faq={faq}
       related={<>枝の太さ別の割りの入れ方は<Link href="/guides/edamono-mizuage/" className={a}>枝ものの水揚げ方法</Link>、同じ時期に飾る枝ものは<Link href="/guides/matsu/" className={a}>松の切り花の手入れ</Link>、季節の花の選び方は<Link href="/guides/seasonal-flowers/" className={a}>季節の花カレンダー</Link>、枝ものが届く定期便は<Link href="/compare/edamono/" className={a}>枝もの定期便の比較</Link>をご覧ください。</>}
-      headline="ヒペリカムの切り花の手入れ｜実を長持ちさせる水の量と日持ちを公的資料で確認"
+      headline="ヒペリカムの切り花の日持ちは常温で2週間程度｜水揚げ・水の量と実を長持ちさせる方法"
       description="ヒペリカムの切り花（実もの）の手入れを、農研機構の資料とFLOWERの公式ページで2026年12月14日に確認しました。枝の切り方と割り、水の量と水換えの間隔、実の褐変を防ぐ延命剤、常温で2週間程度とされる日持ち、実を口にしない理由をまとめています。"
     />
   );
