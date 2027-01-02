@@ -47,7 +47,7 @@ const p: ServiceProfile = {
     <>定期便ページの金額には税込・税抜の表記がありません。一方、利用規約第13条には「本サイト上の表示価格は、すべて消費税などは含まれておりません」と書かれています。<strong>実際の支払額は、申し込み画面の合計金額で確認</strong>してください。</>,
     <>お届けは<strong>毎週・隔週・3週間ごと、毎月〜6か月ごと、毎月の日にち指定</strong>から選べます。曜日は水〜日曜日で、時間帯（9〜13時・12〜16時・15〜19時・18〜21時）も指定できます。</>,
     <>スキップは<strong>お届け予定日の6日前まで</strong>・直近3回分まで、休止と解約は<strong>定期便マイページの【休止・解約】</strong>から手続きします。発送待ちのお届け分があるときは解約できません。<strong>沖縄県と離島には配送していません</strong>。</>,
-    <><strong>年末年始：</strong>2027年1月2日（土）〜4日（月）は定期便が届かず、年始のお届けは<strong>1月5日（火）から</strong>です（地域により1月6日から）。お届け日が重なる回は、キャンセルとして扱われます。問い合わせ窓口は2026年12月31日（木）〜2027年1月1日（金）が休業です（<a href={HOLIDAY} target="_blank" rel="noopener noreferrer nofollow" className={a}>公式の年末年始のお知らせ</a>・2026年12月23日確認）。</>,
+    <><strong>年末年始：</strong>2027年1月2日（土）〜4日（月）は定期便が届かず、年始のお届けは<strong>1月5日（火）から</strong>です（地域により1月6日から）。お届け日が重なる回は、キャンセルとして扱われます（<a href={HOLIDAY} target="_blank" rel="noopener noreferrer nofollow" className={a}>公式の年末年始のお知らせ</a>・2026年12月23日確認）。</>,
     <span key="src" className="text-xs text-[#6B6F68]">出典：<a href={SUB} target="_blank" rel="noopener noreferrer nofollow" className={a}>HanaPrime お花の定期便</a>（料金・本数・よくある質問）・<a href={TERMS} target="_blank" rel="noopener noreferrer nofollow" className={a}>利用規約</a>（第12条 配送不可地域・第13条 価格表示）・<a href={TOKU} target="_blank" rel="noopener noreferrer nofollow" className={a}>特定商取引法の表記</a>・<a href={CO} target="_blank" rel="noopener noreferrer nofollow" className={a}>会社概要</a>・<a href={NEWS} target="_blank" rel="noopener noreferrer nofollow" className={a}>年末年始の発送停止のお知らせ</a>。いずれも{V}確認。</span>,
   ],
   verdictTitle: "ハナプライムの口コミ・評判と、定期便の料金・解約（2026年12月15日確認）",
